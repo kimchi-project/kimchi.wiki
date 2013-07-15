@@ -4,6 +4,7 @@
 * net: define which guests access bridges
 * storage: NFS
 * storage: iSCSI
+* vmtemplate: update method
 * host: shutdown/reboot
 * host: obtain debug report
 * host: view logs
