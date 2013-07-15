@@ -5,6 +5,7 @@
 * storage: NFS
 * storage: iSCSI
 * vmtemplate: update method
+* vmtemplate: iso discovery
 * host: shutdown/reboot
 * host: obtain debug report
 * host: view logs
