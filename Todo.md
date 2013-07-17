@@ -2,7 +2,8 @@
 * take a snapshot
 * restore a snapshot
 * manage snapshots (edit, update, delete)
-* display storage usage 
+* [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
+* [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
 * edit - name, tag, memory, storage, cpu
 * Clone
 * migrate to remote system
