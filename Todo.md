@@ -19,6 +19,7 @@
 * Authorization
 * [SSL](https://github.com/kimchi-project/kimchi/issues/50)
 * Search/Sort/Filter
+* [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
 
 ###Network
 * basic config UI
