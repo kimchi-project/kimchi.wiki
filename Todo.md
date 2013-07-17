@@ -15,9 +15,9 @@
 * iso discovery
 
 ###Framework
-* Authentication
+* [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
 * Authorization
-* SSL
+* [SSL](https://github.com/kimchi-project/kimchi/issues/50)
 * Search/Sort/Filter
 
 ###Network
