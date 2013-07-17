@@ -22,6 +22,8 @@
 1. [SSL](https://github.com/kimchi-project/kimchi/issues/50)
 1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
 1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
+1. List view
+1. Mobile support
 1. Search/Sort/Filter
 1. Authorization
 
