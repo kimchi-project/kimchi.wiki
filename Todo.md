@@ -1,13 +1,15 @@
 ###Guests
 1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
-1. [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
+1. Display network traffic
 1. edit - name, tag, memory, storage, cpu
   * resize luns
 1. take a snapshot
 1. restore a snapshot
 1. manage snapshots (edit, update, delete)
 1. Clone
+1. [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
 1. migrate to remote system
+1. Display disk i/o
 1. add dynamic resources
 1. Convert another hypervisor's image
 
