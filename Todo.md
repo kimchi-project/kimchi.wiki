@@ -1,10 +1,10 @@
 ###Guests
-* take a snapshot
-* restore a snapshot
-* manage snapshots (edit, update, delete)
 * [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
 * [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
 * edit - name, tag, memory, storage, cpu
+* take a snapshot
+* restore a snapshot
+* manage snapshots (edit, update, delete)
 * Clone
 * migrate to remote system
 * add dynamic resources
@@ -12,15 +12,15 @@
 
 ###Templates
 * Create from streamed Internet ISO by selecting distro/version
-* update method (what else is needed here)
 * iso discovery
+* update method (what else is needed here)
 
 ###Framework
-* [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
-* Authorization
 * [SSL](https://github.com/kimchi-project/kimchi/issues/50)
-* Search/Sort/Filter
 * [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
+* [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
+* Search/Sort/Filter
+* Authorization
 
 ###Network
 * basic config UI
