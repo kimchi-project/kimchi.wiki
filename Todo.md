@@ -1,51 +1,51 @@
 ###Guests
 1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
-2. [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
-3. edit - name, tag, memory, storage, cpu
+1. [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
+1. edit - name, tag, memory, storage, cpu
   * resize luns
-4. take a snapshot
-5. restore a snapshot
-6. manage snapshots (edit, update, delete)
-7. Clone
-8. migrate to remote system
-9. add dynamic resources
-10. Convert another hypervisor's image
+1. take a snapshot
+1. restore a snapshot
+1. manage snapshots (edit, update, delete)
+1. Clone
+1. migrate to remote system
+1. add dynamic resources
+1. Convert another hypervisor's image
 
 ###Templates
-* Create from streamed Internet ISO by selecting distro/version
-* iso discovery
-* update method (what else is needed here)
+1. Create from streamed Internet ISO by selecting distro/version
+1. iso discovery
+1. update method (what else is needed here)
 
 ###Framework
-* [SSL](https://github.com/kimchi-project/kimchi/issues/50)
-* [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
-* [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
-* Search/Sort/Filter
-* Authorization
+1. [SSL](https://github.com/kimchi-project/kimchi/issues/50)
+1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
+1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
+1. Search/Sort/Filter
+1. Authorization
 
 ###Network
-* basic config UI
-* static and dynamic config of host devices
-* configure bridges
-* define which guests access bridges
+1. basic config UI
+1. static and dynamic config of host devices
+1. configure bridges
+1. define which guests access bridges
 
 ###Storage
-* NFS
-* iSCSI
+1. NFS
+1. iSCSI
 
 
 ###Host
-* shutdown/reboot
-* obtain debug report
-* view logs
-* software update
-* hardware report
-* backup configuration
-* AJAX shell
-* VNC
+1. shutdown/reboot
+1. obtain debug report
+1. view logs
+1. software update
+1. hardware report
+1. backup configuration
+1. AJAX shell
+1. VNC
 
 
 ###Node
-* ovirt-node installer
-* define peers
-* discover peers
+1. ovirt-node installer
+1. define peers
+1. discover peers
