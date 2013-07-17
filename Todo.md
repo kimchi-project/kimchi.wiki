@@ -14,6 +14,12 @@
 * update method (what else is needed here)
 * iso discovery
 
+###Framework
+* Authentication
+* Authorization
+* SSL
+* Search/Sort/Filter
+
 ###Network
 * basic config UI
 * static and dynamic config of host devices
