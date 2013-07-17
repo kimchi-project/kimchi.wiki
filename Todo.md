@@ -1,15 +1,15 @@
 ###Guests
-* [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
-* [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
-* edit - name, tag, memory, storage, cpu
+1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
+2. [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
+3. edit - name, tag, memory, storage, cpu
   * resize luns
-* take a snapshot
-* restore a snapshot
-* manage snapshots (edit, update, delete)
-* Clone
-* migrate to remote system
-* add dynamic resources
-* Convert another hypervisor's image
+4. take a snapshot
+5. restore a snapshot
+6. manage snapshots (edit, update, delete)
+7. Clone
+8. migrate to remote system
+9. add dynamic resources
+10. Convert another hypervisor's image
 
 ###Templates
 * Create from streamed Internet ISO by selecting distro/version
