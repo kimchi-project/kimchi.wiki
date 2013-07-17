@@ -17,6 +17,8 @@
 1. Create from streamed Internet ISO by selecting distro/version
 1. iso discovery
 1. update method (what else is needed here)
+1. List view
+1. Language selection
 
 ###Framework
 1. [SSL](https://github.com/kimchi-project/kimchi/issues/50)
