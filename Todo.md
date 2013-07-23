@@ -3,6 +3,7 @@
 
 1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
 1. Display network traffic 
+1. create VM with ww language 
 
 **Templates**  
 
