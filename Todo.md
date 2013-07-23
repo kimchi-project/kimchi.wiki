@@ -18,7 +18,7 @@
 1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
 1. List view
 1. [Language selection](https://github.com/kimchi-project/kimchi/issues/26)
-1. static content caching
+1. [static content caching](https://github.com/kimchi-project/kimchi/issues/70)
 
 **Network**  
 
