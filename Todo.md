@@ -1,14 +1,18 @@
 ##September Base
 **Guests**  
 
-1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) To be removed
+1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12)
+ * Remove per mailing list discussion
 1. Display network traffic 
+ * Where would this appear in the UI?  Is this really high priority enough for 1.0?
 1. [create VM with ww language name](https://github.com/kimchi-project/kimchi/issues/54)
 
 **Templates**  
 
 1. Create from streamed Internet ISO by selecting distro/version
-1. iso discovery
+ * Need to check with Anthony if upstream qemu can support this and how to detect support.
+ * I think this should push to 1.1.
+1. Local ISO discovery
 1. update method (what else is needed here)
 
 **Framework**  
@@ -17,16 +21,21 @@
 1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
 1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
 1. List view
+ * This needs elaboration
 1. [Language selection](https://github.com/kimchi-project/kimchi/issues/26)
 1. [static content caching](https://github.com/kimchi-project/kimchi/issues/70)
 
 **Network**  
 
 1. basic config UI
+ * What are the user stories that we want to enable?
 
 **Storage**  
 
 1. NFS
+ * What?  Create NFS Storage Pool?
+1. Basic Storage Pool Management UI (List, Create, Delete)
+1. Basic Storage Volume Management UI (List, Delete)
 
 ##September Extended
 **Guests**  
@@ -40,6 +49,7 @@
 **Framework**  
 
 1. Mobile device support
+ * This is already supposed to be a core design tenet.  What is not currently working and can we fix it for 1.0?
 1. Search/Sort/Filter/tag
 
 **Network**  
