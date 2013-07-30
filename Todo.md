@@ -1,7 +1,7 @@
 ##September Base
 **Guests**  
 
-1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) 
+1. [display storage usage](https://github.com/kimchi-project/kimchi/issues/12) To be removed
 1. Display network traffic 
 1. [create VM with ww language name](https://github.com/kimchi-project/kimchi/issues/54)
 
