@@ -89,6 +89,7 @@
 1. backup configuration
 1. AJAX shell
 1. VNC
+1. Monitoring: CPU/Memory/Network/Storage Capacity/Storage IO
 
 **Node**  
 
