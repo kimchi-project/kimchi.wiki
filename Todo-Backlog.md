@@ -13,7 +13,7 @@
  * Need to check with Anthony if upstream qemu can support this and how to detect support.
  * I think this should push to 1.1.
 1. Local ISO discovery
-1. update method (fix by 4d78ca5)
+1. update method (fix by [4d78ca5](https://github.com/kimchi-project/kimchi/commit/4d78ca5e4edd1f6864613d662fda9ee76282eb2a))
 
 **Framework**  
 
