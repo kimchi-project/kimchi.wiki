@@ -48,13 +48,13 @@
 **Storage**  
 
 1. Basic Storage Pool Management UI (List, Create, Delete)
-    * (complete) REST API to manage storage pools
+    * (Bing Bu) REST API to manage storage pools
     * (MNZ) UI to list storage pools
     * (MNZ) UI to stop/start storage pools
     * (MNZ) UI to create storage pool
     * (MNZ) UI to delete storage pool
 1. Basic Storage Volume Management UI (List, Delete)
-    * (complete) REST API to manage storage volumes
+    * (Bing Bu) REST API to manage storage volumes
     * (MNZ) UI to see volumes in a pool
 
 **Network**  
