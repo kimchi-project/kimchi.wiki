@@ -13,7 +13,7 @@
  * Need to check with Anthony if upstream qemu can support this and how to detect support.
  * I think this should push to 1.1.
 1. Local ISO discovery
-1. update method (what else is needed here)
+1. update method (fix by 4d78ca5)
 
 **Framework**  
 
