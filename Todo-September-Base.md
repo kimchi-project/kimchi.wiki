@@ -2,7 +2,7 @@
 
 **Guests** 
  
-1. Replace mock KPIs with something useful 
+1. [Replace mock KPIs with something useful](https://github.com/kimchi-project/kimchi/issues/12)
     * (Aline) REST API to supply the metrics
     * (HLW) Update guests to show only valid KPIs
 1.  (HLW) Add a List view for more economical use of screen real estate   
