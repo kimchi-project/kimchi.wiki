@@ -33,7 +33,7 @@
 1. [SSL](https://github.com/kimchi-project/kimchi/issues/50)
     * (AL) Pending review and merge
 1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
-    * (Royce - complete?) Enrich error responses 
+    * (Royce - complete) Enrich error responses 
     * (HLW) Update UI to make use of enriched responses
 1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
     * (AL) Use CherryPy sessions to keep up with users who are authenticated
