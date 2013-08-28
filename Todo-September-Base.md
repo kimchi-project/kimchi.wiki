@@ -61,4 +61,4 @@
 
 1. Create guest network
     * (YXH) Private or Physical network: NAT or bridged 
-    * () REST API for GET, POST, PUT 
+    * (Sheldon) REST API for GET, POST, PUT 
