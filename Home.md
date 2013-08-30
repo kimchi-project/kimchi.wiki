@@ -8,4 +8,4 @@ There are lots of ways to work with the team. Find all our channels on the [comm
 The outstanding backlog of requirements are maintained under the [todo](https://github.com/kimchi-project/kimchi/wiki/Todo) pages.
 
 ### Issues
-Outstanding issues are managed via github [issues](https://github.com/kimchi-project/kimchi/issues?state=open)
+Outstanding issues are managed via github [issues](https://github.com/kimchi-project/kimchi/issues?state=open).
