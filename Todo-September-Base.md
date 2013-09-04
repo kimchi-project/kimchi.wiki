@@ -10,13 +10,19 @@
 **Templates**  
 
 1. Create with streamed Internet ISO by selecting distro/version
-    * Need to check with Anthony if upstream qemu can support this and how to detect support.
-    * (Aline) Expose if host QEMU supports streaming
-    * (Royce) Expose known distros via REST API
-    * (XD) Update tempates UI to allow the user to select 
+    * (Aline) Capabilities detection
+    * (Royce) File-based template storage
+    * (Sheldon) API to list known iso templates
+    * (XD) UI to create a template from a known network iso
+    * (XD) UI to create a template from a user provided URL
+
 1. Local ISO discovery
     * (Royce) Shallow scan
+        * [PATCHv3 0/4] Misc bug fix for scan preparation
+        * [PATCHv10 0/7] shallow scan support
+        * [PATCH] Create templates by shallow scan
     * (Royce) Deep scan
+        * RFC Condition
     * (XD) Update template creation flow to initiate the scans, giving the user a choice of the discovered ISOs
 1. Template update 
     * (XD) Update UI to use the PUT update, rather than DELETE, POST
