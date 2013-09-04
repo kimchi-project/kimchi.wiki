@@ -14,7 +14,7 @@
 1. Create with streamed Internet ISO by selecting distro/version
     * (Aline) Capabilities detection
         * [PATCH 0/2 V2] ISO streaming
-    * (Royce) [File-based template storage'(https://github.com/kimchi-project/kimchi/issues/115)
+    * (Royce) [File-based template storage](https://github.com/kimchi-project/kimchi/issues/115)
     * (Sheldon) API to list known iso templates
     * (XD) UI to create a template from a known network iso
         * [PATCH] Create templates by shallow scan and os_distro&os_version
