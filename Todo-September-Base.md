@@ -12,6 +12,7 @@
 
 1. Create with streamed Internet ISO by selecting distro/version
     * (Aline) Capabilities detection
+        * [PATCH 0/2 V2] ISO streaming
     * (Royce) File-based template storage
     * (Sheldon) API to list known iso templates
     * (XD) UI to create a template from a known network iso
