@@ -18,7 +18,7 @@
     * (Sheldon) API to list known iso templates
     * (XD) UI to create a template from a known network iso
         * [PATCH] Create templates by shallow scan and os_distro&os_version
-    * (XD) UI to create a template from a user provided URL
+    * (XD) UI to create a template from a user provided URL. (Committed, but not sensitive to underlying support)
 1. Local ISO discovery
     * (Royce) Shallow scan
         * [PATCHv10 0/7] shallow scan support
