@@ -37,7 +37,7 @@
 **Framework**  
 
 1. [SSL](https://github.com/kimchi-project/kimchi/issues/50)
-    * (AL) Pending review and merge
+    * (AL - applied) [PATCH 0/3 v4] SSL Support
 1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
     * (Royce - complete) Enrich error responses 
     * (HLW) Update UI to make use of enriched responses
