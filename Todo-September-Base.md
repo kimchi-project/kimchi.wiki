@@ -17,6 +17,7 @@
     * (Royce) File-based template storage
     * (Sheldon) API to list known iso templates
     * (XD) UI to create a template from a known network iso
+        * [PATCH] Create templates by shallow scan and os_distro&os_version
     * (XD) UI to create a template from a user provided URL
 1. Local ISO discovery
     * (Royce) Shallow scan
@@ -25,6 +26,7 @@
     * (Royce) Deep scan
         * RFC Condition
     * (XD) Update template creation flow to initiate the scans, giving the user a choice of the discovered ISOs
+        * [PATCH] Create templates by shallow scan and os_distro&os_version
 1. Template update 
     * (XD) Update UI to use the PUT update, rather than DELETE, POST
 1. Set a custom pool for a template
