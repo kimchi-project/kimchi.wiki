@@ -4,6 +4,7 @@
  
 1. [Replace mock KPIs with something useful](https://github.com/kimchi-project/kimchi/issues/12)
     * (Aline) REST API to supply the metrics
+        * [PATCH 0/3 V2] Display network and disk IO rate
     * (HLW) Update guests to show only valid KPIs
 1.  (HLW) Add a List view for more economical use of screen real estate   
    
@@ -54,14 +55,12 @@
 
 1. Basic Storage Pool Management UI (List, Create, Delete)
     * (Bing Bu) REST API to manage storage pools
-
-        [PATCH v4 0/4] Update storagepool: add refresh action,get vol numbers and available space of a pool
+        * [PATCH v4 0/4] Update storagepool: add refresh action,get vol numbers and available space of a pool
     * (MNZ) UI to list storage pools
     * (MNZ) UI to stop/start storage pools
     * (MNZ) UI to create storage pool
     * (MNZ) UI to delete storage pool
-
-        [PATCH V2 0/5] Add the implemention of the storage UI
+        * [PATCH V2 0/5] Add the implemention of the storage UI
 
 1. Basic Storage Volume Management UI (List, Delete)
     * (Bing Bu) REST API to manage storage volumes
@@ -73,5 +72,4 @@
 1. Create guest network
     * (YXH) Private or Physical network: NAT or bridged 
     * (Sheldon) REST API for GET, POST, PUT 
-
-        [PATCH 0/6] support network
+        * [PATCH 0/6] support network
