@@ -22,9 +22,8 @@
 1. Local ISO discovery
     * (Royce) Shallow scan
         * [PATCHv10 0/7] shallow scan support
-        * [PATCH] Create templates by shallow scan
     * (Royce) Deep scan
-        * RFC Condition
+        * [RFC][PATCH 0/7] Deep scan support
     * (XD) Update template creation flow to initiate the scans, giving the user a choice of the discovered ISOs
         * [PATCH] Create templates by shallow scan and os_distro&os_version
 1. Template update 
