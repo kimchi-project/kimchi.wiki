@@ -8,6 +8,7 @@
     * (HLW) Update guests to show only valid KPIs
 1.  (HLW) Add a List view for more economical use of screen real estate   
 
+
 **Templates**  
 
 1. Create with streamed Internet ISO by selecting distro/version
@@ -17,7 +18,6 @@
     * (Sheldon) API to list known iso templates
     * (XD) UI to create a template from a known network iso
     * (XD) UI to create a template from a user provided URL
-
 1. Local ISO discovery
     * (Royce) Shallow scan
         * [PATCHv10 0/7] shallow scan support
@@ -33,6 +33,7 @@
 1. Set a custom virtual network for a template
     * Depends on virtual network creation
     * (XD) Allow a user editing a template to specify a network
+
 
 **Framework**  
 
@@ -50,6 +51,7 @@
 1. [static content caching](https://github.com/kimchi-project/kimchi/issues/70)
     * (Sheldon - complete) 
 
+
 **Storage**  
 
 1. Basic Storage Pool Management UI (List, Create, Delete)
@@ -60,11 +62,11 @@
     * (MNZ) UI to create storage pool
     * (MNZ) UI to delete storage pool
         * [PATCH V2 0/5] Add the implemention of the storage UI
-
 1. Basic Storage Volume Management UI (List, Delete)
     * (Bing Bu) REST API to manage storage volumes
     * (MNZ) UI to see volumes in a pool
     * Code co-mingled with pool patches listed above
+
 
 **Network**  
 
