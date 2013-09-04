@@ -45,6 +45,7 @@
     * (HLW) Update UI to make use of enriched responses
 1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
     * (AL) Use CherryPy sessions to keep up with users who are authenticated
+        * [PATCH] [RFC] Enable Authentication in the UI and REST API
     * (Sheldon - complete) Authenticate uid/pwd with PAM to ensure that the user has valid uid/pwd and is an Administrator
 1. [Language selection](https://github.com/kimchi-project/kimchi/issues/26)
     * Depends on Authentication
