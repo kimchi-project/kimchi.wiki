@@ -43,6 +43,7 @@
 1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17)
     * (Royce - complete) Enrich error responses 
     * (HLW) Update UI to make use of enriched responses
+        * [PATCH] Issue #17: The messageField Should Show More Failed Info
 1. [Authentication](https://github.com/kimchi-project/kimchi/issues/45)
     * (AL) Use CherryPy sessions to keep up with users who are authenticated
         * [PATCH] [RFC] Enable Authentication in the UI and REST API
