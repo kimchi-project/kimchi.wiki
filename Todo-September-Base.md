@@ -7,6 +7,7 @@
         * [PATCH 0/3 V2] Display network and disk IO rate
     * (HLW) Update guests to show only valid KPIs
 1.  (5)(HLW) Add a List view for more economical use of screen real estate   
+    * (MNZ) Fix bug:119 Action will be closed after refresh each 5 s
 
 
 **Templates**  
