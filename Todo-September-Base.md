@@ -7,7 +7,7 @@
         * [PATCH 0/3 V2] Display network and disk IO rate
     * (HLW) Update guests to show only valid KPIs
 1.  (5)(HLW) Add a List view for more economical use of screen real estate   
-    * (MNZ) Fix bug:119 Action will be closed after refresh each 5 s
+    * (MNZ - complete) Fix bug:119 Action will be closed after refresh each 5 s
 
 
 **Templates**  
@@ -21,12 +21,13 @@
         * [PATCH] Create templates by shallow scan and os_distro&os_version
     * (XD) UI to create a template from a user provided URL. (Committed, but not sensitive to underlying support)
 1. Local ISO discovery
-    * (1)(Royce) Shallow scan
+    * (1)(Royce - completed) Shallow scan
         * [PATCHv10 0/7] shallow scan support
     * (4)(Royce) Deep scan
         * [RFC][PATCH 0/7] Deep scan support
-    * (1)(XD) Update template creation flow to initiate the scans, giving the user a choice of the discovered ISOs
+    * (1)(XD - completed) Update template creation flow to initiate the scans, giving the user a choice of the discovered ISOs
         * [PATCH] Create templates by shallow scan and os_distro&os_version
+    * (1)(XD) Streamline template creation flows
 1. (5)Template update 
     * (XD) Update UI to use the PUT update, rather than DELETE, POST
 1. (2)Set a custom pool for a template
@@ -66,7 +67,7 @@
     * (MNZ) UI to create storage pool
     * (MNZ) UI to delete storage pool
         * [PATCH V2 0/5] Add the implemention of the storage UI
-1. (3)Basic Storage Volume Management UI (List, Delete)
+1. (3)Basic Storage Volume Management UI (List)
     * (Bing Bu) REST API to manage storage volumes
     * (MNZ) UI to see volumes in a pool
     * Code co-mingled with pool patches listed above
