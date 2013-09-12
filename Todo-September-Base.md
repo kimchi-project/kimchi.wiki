@@ -47,8 +47,8 @@
     * (HLW) Update UI to make use of enriched responses
         * [PATCH] Issue #17: The messageField Should Show More Failed Info
 1. (1)[Authentication](https://github.com/kimchi-project/kimchi/issues/45)
-    * (AL) Use CherryPy sessions to keep up with users who are authenticated
-        * [PATCH] [RFC] Enable Authentication in the UI and REST API
+    * (AL,HLW) Use CherryPy sessions to keep up with users who are authenticated
+        * [RFC PATCH v5 0/4] Enable Authentication
     * (Sheldon - complete) Authenticate uid/pwd with PAM to ensure that the user has valid uid/pwd and is an Administrator
 1. (2)[Language selection](https://github.com/kimchi-project/kimchi/issues/26)
     * Depends on Authentication
@@ -66,7 +66,7 @@
     * (MNZ) UI to stop/start storage pools
     * (MNZ) UI to create storage pool
     * (MNZ) UI to delete storage pool
-        * [PATCH V2 0/5] Add the implemention of the storage UI
+        * [PATCH V6 RFC 0/5] UI:[Storage support]Add the implementation of the storage UI
 1. (3)Basic Storage Volume Management UI (List)
     * (Bing Bu) REST API to manage storage volumes
     * (MNZ) UI to see volumes in a pool
