@@ -4,8 +4,9 @@
  
 1. (1)[Replace mock KPIs with something useful](https://github.com/kimchi-project/kimchi/issues/12)
     * (Aline) REST API to supply the metrics
-        * [PATCH 0/3 V2] Display network and disk IO rate
-    * (HLW) Update guests to show only valid KPIs
+        * [PATCH 0/3 V3] Kimchi statistics
+    * (Aline) Update guests to show only valid KPIs
+        * [PATCH 0/3 V3] Kimchi statistics
 1.  (5)(HLW) Add a List view for more economical use of screen real estate   
     * (MNZ - complete) Fix bug:119 Action will be closed after refresh each 5 s
 
@@ -14,9 +15,11 @@
 
 1. (5)Create with streamed Internet ISO by selecting distro/version
     * (Aline) Capabilities detection
-        * [PATCH 0/2 V2] ISO streaming
+        * [PATCH 0/2 V6] ISO streaming
+        * [PATCH V5] Capabilities detection
     * (Royce) [File-based template storage](https://github.com/kimchi-project/kimchi/issues/115)
     * (Sheldon) API to list known iso templates
+        * [PATCH V2 0/5] support distros 
     * (XD) UI to create a template from a known network iso
         * [PATCH] Create templates by shallow scan and os_distro&os_version
     * (XD) UI to create a template from a user provided URL. (Committed, but not sensitive to underlying support)
@@ -30,6 +33,7 @@
     * (1)(XD) Streamline template creation flows
 1. (5)Template update 
     * (XD) Update UI to use the PUT update, rather than DELETE, POST
+        * [PATCH v2 0/3] Complete Support for Template Editing
 1. (2)Set a custom pool for a template
     * Depends on Storage Pool Creation
     * (XD) Allow a user editing a template to specify a custom storage pool
