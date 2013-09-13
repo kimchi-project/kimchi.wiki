@@ -51,7 +51,7 @@
     * (HLW) Update UI to make use of enriched responses
         * [PATCH] Issue #17: The messageField Should Show More Failed Info
 1. (1)[Authentication](https://github.com/kimchi-project/kimchi/issues/45)
-    * (AL,HLW) Use CherryPy sessions to keep up with users who are authenticated
+    * (AL,HLW - complete) Use CherryPy sessions to keep up with users who are authenticated
         * [RFC PATCH v5 0/4] Enable Authentication
     * (Sheldon - complete) Authenticate uid/pwd with PAM to ensure that the user has valid uid/pwd and is an Administrator
 1. (2)[Language selection](https://github.com/kimchi-project/kimchi/issues/26)
