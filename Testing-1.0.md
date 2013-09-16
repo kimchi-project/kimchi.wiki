@@ -22,3 +22,23 @@
 | make rpm / make deb           | #138 |
 | rpm / deb install             |
 | service kimchid start         | 
+| **Authentication** |
+| Authenticate over HTTP        | OK |
+| Authenticate over HTTPS       | OK |
+| Authenticate as root          |
+| **VM Templates**|
+| New template from local path  | OK |
+| Shallow scan choose file      | OK |
+| Shallow scan choose link      | OK |
+| Update template name          |
+| Delete template               | OK |
+| **VM lifecycle** |
+| Create VM                     | #24 |
+| Start VM                      | OK |
+| Stop VM                       | OK |
+| Delete VM                     | OK |
+| Screenshot                    | #134 |
+| VNC                           |
+| CPU Usage display             | OK |
+| Network bandwidth display     | #139 |
+| Storage bandwidth display     | #140 |
