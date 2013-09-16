@@ -21,6 +21,7 @@
 | make check                    | #133 |
 | make rpm / make deb           | #138 |
 | rpm / deb install             |
+| make rpm from dist tarball    |
 | service kimchid start         | 
 | **Authentication** |
 | Authenticate over HTTP        | OK |
