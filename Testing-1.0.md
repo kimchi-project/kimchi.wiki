@@ -26,6 +26,7 @@
 | Authenticate over HTTP        | OK |
 | Authenticate over HTTPS       | OK |
 | Authenticate as root          |
+| Change language at login      | #26 |
 | **VM Templates**|
 | New template from local path  | OK |
 | Shallow scan choose file      | OK |
@@ -42,3 +43,8 @@
 | CPU Usage display             | OK |
 | Network bandwidth display     | #139 |
 | Storage bandwidth display     | #140 |
+| ** Storage UI ** |
+| Deactivate/Activate 'default' pool |
+| View volumes for a pool       |
+| Create a new pool             |
+| Delete a pool                 |
