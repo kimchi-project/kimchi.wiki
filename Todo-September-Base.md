@@ -14,9 +14,10 @@
 **Templates**  
 
 1. (5)Create with streamed Internet ISO by selecting distro/version
-    * (Aline) Capabilities detection
-        * [PATCH 0/2 V6] ISO streaming
+    * (Aline - completed) Capabilities detection
         * [PATCH V5] Capabilities detection
+    * (Aline) ISO Streaming
+        * [PATCH 0/2 V6] ISO streaming
     * (Royce) [File-based template storage](https://github.com/kimchi-project/kimchi/issues/115)
     * (Sheldon) API to list known iso templates
         * [PATCH V2 0/5] support distros 
@@ -32,7 +33,7 @@
         * [PATCH] Create templates by shallow scan and os_distro&os_version
     * (1)(XD) Streamline template creation flows
 1. (5)Template update 
-    * (XD) Update UI to use the PUT update, rather than DELETE, POST
+    * (XD - completed) Update UI to use the PUT update, rather than DELETE, POST
         * [PATCH v2 0/3] Complete Support for Template Editing
 1. (2)Set a custom pool for a template
     * Depends on Storage Pool Creation
