@@ -43,7 +43,7 @@
 | CPU Usage display             | OK |
 | Network bandwidth display     | #139 |
 | Storage bandwidth display     | #140 |
-| ** Storage UI ** |
+| **Storage UI** |
 | Deactivate/Activate 'default' pool |
 | View volumes for a pool       |
 | Create a new pool             |
