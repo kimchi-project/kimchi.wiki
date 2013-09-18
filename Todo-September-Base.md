@@ -67,15 +67,15 @@
 1. (2)Basic Storage Pool Management UI (List, Create, Delete)
     * (Bing Bu) REST API to manage storage pools
         * [PATCH v4 0/4] Update storagepool: add refresh action,get vol numbers and available space of a pool
-    * (MNZ) UI to list storage pools
-    * (MNZ) UI to stop/start storage pools
-    * (MNZ) UI to create storage pool
-    * (MNZ) UI to delete storage pool
+    * (MNZ - complete) UI to list storage pools
+    * (MNZ - complete) UI to stop/start storage pools
+    * (MNZ - complete) UI to create storage pool
+    * (MNZ - complete) UI to delete storage pool
         * [PATCH V6 RFC 0/5] UI:[Storage support]Add the implementation of the storage UI
 1. (3)Basic Storage Volume Management UI (List)
     * (Bing Bu) REST API to manage storage volumes
-    * (MNZ) UI to see volumes in a pool
-    * Code co-mingled with pool patches listed above
+    * (MNZ - complete) UI to see volumes in a pool
+        * Code co-mingled with pool patches listed above
 
 
 **Network**  
