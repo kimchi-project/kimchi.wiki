@@ -3,9 +3,9 @@
 **Guests** 
  
 1. (1)[Replace mock KPIs with something useful](https://github.com/kimchi-project/kimchi/issues/12)
-    * (Aline) REST API to supply the metrics
+    * (Aline - complete) REST API to supply the metrics
         * [PATCH 0/3 V3] Kimchi statistics
-    * (Aline) Update guests to show only valid KPIs
+    * (Aline - complete) Update guests to show only valid KPIs
         * [PATCH 0/3 V3] Kimchi statistics
 1.  (5)(HLW) Add a List view for more economical use of screen real estate   
     * (MNZ - complete) Fix bug:119 Action will be closed after refresh each 5 s
@@ -65,7 +65,7 @@
 **Storage**  
 
 1. (2)Basic Storage Pool Management UI (List, Create, Delete)
-    * (Bing Bu) REST API to manage storage pools
+    * (Bing Bu - complete) REST API to manage storage pools
         * [PATCH v4 0/4] Update storagepool: add refresh action,get vol numbers and available space of a pool
     * (MNZ - complete) UI to list storage pools
     * (MNZ - complete) UI to stop/start storage pools
@@ -73,7 +73,7 @@
     * (MNZ - complete) UI to delete storage pool
         * [PATCH V6 RFC 0/5] UI:[Storage support]Add the implementation of the storage UI
 1. (3)Basic Storage Volume Management UI (List)
-    * (Bing Bu) REST API to manage storage volumes
+    * (Bing Bu - complete) REST API to manage storage volumes
     * (MNZ - complete) UI to see volumes in a pool
         * Code co-mingled with pool patches listed above
 
