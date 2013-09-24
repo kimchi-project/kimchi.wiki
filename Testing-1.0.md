@@ -36,14 +36,14 @@
 | Delete template               | OK       | OK        | OK           | OK            |
 | **VM lifecycle** |
 | Create VM                     | #24      | OK        | OK           | OK            |
-| Start VM                      | OK       | OK        | #24          | #24           |
-| Stop VM                       | OK       | OK        | OK           | #160          |
+| Start VM                      | OK       | OK        | #24          | OK            |
+| Stop VM                       | OK       | OK        | OK           | OK            |
 | Delete VM                     | OK       | #150      | #150         | #150          |
-| Screenshot                    | #134     | OK        | OK           | Untestable    |
-| VNC                           |          | OK        | OK           | Untestable    |
-| CPU Usage display             | OK       | OK        | OK           | Untestable    |
-| Network bandwidth display     | #139     | OK        | OK           | Untestable    |
-| Storage bandwidth display     | #140     | OK        | OK           | Untestable    |
+| Screenshot                    | #134     | OK        | OK           | OK            |
+| VNC                           |          | OK        | OK           | OK            |
+| CPU Usage display             | OK       | OK        | OK           | OK            |
+| Network bandwidth display     | #139     | OK        | OK           | OK            |
+| Storage bandwidth display     | #140     | OK        | OK           | OK            |
 | **Storage UI** |
 | Deactivate/Activate 'default' pool |     | OK        | OK           | OK            |
 | View volumes for a pool       |          | OK        | OK           | OK            |
