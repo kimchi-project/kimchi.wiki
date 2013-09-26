@@ -26,26 +26,26 @@
 | **Authentication** |
 | Authenticate over HTTP        | OK       | OK        | OK           | OK            |
 | Authenticate over HTTPS       | OK       | OK        | OK           | OK            |
-| Authenticate as root          |          | OK        |(Not enabled) | OK            |
+| Authenticate as root          | OK       | OK        |(Not enabled) | OK            |
 | Change language at login      | #26      | #26       | #26          | #26           | 
 | **VM Templates**|
 | New template from local path  | OK       | OK        | OK           | OK            |
 | Shallow scan choose file      | OK       | OK        | OK           | OK            |
 | Shallow scan choose link      | OK       | #149      | #149         | OK            |
-| Update template name          |          | OK        | OK           | OK            |
+| Update template name          | OK       | OK        | OK           | OK            |
 | Delete template               | OK       | OK        | OK           | OK            |
 | **VM lifecycle** |
-| Create VM                     | #24      | OK        | OK           | OK            |
-| Start VM                      | OK       | OK        | #24          | OK            |
+| Create VM                     | OK       | OK        | OK           | OK            |
+| Start VM                      | #24      | OK        | #24          | OK            |
 | Stop VM                       | OK       | OK        | OK           | OK            |
-| Delete VM                     | OK       | #150      | #150         | #150          |
+| Delete VM                     | #150     | #150      | #150         | #150          |
 | Screenshot                    | #134     | OK        | OK           | OK            |
-| VNC                           |          | OK        | OK           | OK            |
+| VNC                           | OK       | OK        | OK           | OK            |
 | CPU Usage display             | OK       | OK        | OK           | OK            |
-| Network bandwidth display     | #139     | OK        | OK           | OK            |
-| Storage bandwidth display     | #140     | OK        | OK           | OK            |
+| Network bandwidth display     | OK       | OK        | OK           | OK            |
+| Storage bandwidth display     | OK       | OK        | OK           | OK            |
 | **Storage UI** |
 | Deactivate/Activate 'default' pool |     | OK        | OK           | OK            |
-| View volumes for a pool       |          | OK        | OK           | OK            |
-| Create a new pool             |          | OK        | OK           | OK            |
-| Delete a pool                 |          | OK        | OK           | OK            |
+| View volumes for a pool       | OK       | OK        | OK           | OK            |
+| Create a new pool             | OK       | OK        | OK           | OK            |
+| Delete a pool                 | OK       | OK        | OK           | OK            |
