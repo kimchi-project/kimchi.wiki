@@ -18,11 +18,11 @@
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install**                                                                   |
 | make                          | OK       | OK        | OK           | OK            |
-| make check                    | #133     | #148      |              |               |
-| make rpm / make deb           | #138     | OK        | OK           | #153          |
-| rpm / deb install             |          | OK        | OK           | #159          |
-| make rpm from dist tarball    |          | OK        | OK           | OK            |
-| service kimchid start         |          | OK        | OK           | OK            |
+| make check                    | #172     | #148      |              |               |
+| make rpm / make deb           | OK       | OK        | OK           | #153          |
+| rpm / deb install             | OK       | OK        | OK           | #159          |
+| make rpm from dist tarball    | OK       | OK        | OK           | OK            |
+| service kimchid start         | OK       | OK        | OK           | OK            |
 | **Authentication** |
 | Authenticate over HTTP        | OK       | OK        | OK           | OK            |
 | Authenticate over HTTPS       | OK       | OK        | OK           | OK            |
