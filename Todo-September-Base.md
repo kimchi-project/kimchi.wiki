@@ -57,7 +57,7 @@
     * (Sheldon - complete) Authenticate uid/pwd with PAM to ensure that the user has valid uid/pwd and is an Administrator
 1. (2)[Language selection](https://github.com/kimchi-project/kimchi/issues/26)
     * Depends on Authentication
-    * (hlw) Add languange selector to login screen, set in session, update i18 to be sensitive to session setting
+    * (hlw - Complete) Add languange selector to login screen, set in session, update i18 to be sensitive to session setting
         * [PATCH v3] UI: Enable Language Selection
 1. [static content caching](https://github.com/kimchi-project/kimchi/issues/70)
     * (Sheldon - complete) 
