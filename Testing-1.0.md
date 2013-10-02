@@ -20,7 +20,7 @@
 | make                          | OK       | OK        | OK           | OK            |
 | make check                    | #172     | #148      |              |               |
 | make rpm / make deb           | OK       | OK        | OK           | #153          |
-| rpm / deb install             | OK       | OK        | OK           | #159          |
+| rpm / deb install             | OK       | OK        | OK           | OK            |
 | make rpm from dist tarball    | OK       | OK        | OK           | OK            |
 | service kimchid start         | OK       | OK        | OK           | OK            |
 | **Authentication** |
