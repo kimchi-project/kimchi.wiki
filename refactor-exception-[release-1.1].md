@@ -1,1 +1,16 @@
 # refactor exception
+Forkimchi 1.0 release,  UI can not show the detail error message, and the message is just in an English. 
+such as if we create a VM failed, the UI just report "Template creation failed", no reason. This is not so friendly.
+## After refactor
+* All backend exceptions need to decend from a common KimchiError class
+* all exceptions must be passed a reason key.  Like the keys in i18n.html. 
+* i18n.html will have translation strings for each possible reason key
+* so when an exception happens in a rest api, the UI can translate the reason using the JS i18n scheme we have.
+* we need to declare all reason keys in the backend exception.py
+* gettext understands parameterized strings.  We should find out if we can make those work in our current scheme
+* the rest api can return a reason key and reason data
+* then gettext needs to do translate(reason_key % reason_data), such as _("Cannot find %s", data)
+We need to think about how to implement this best.  I think the error reason keys need to be defined in the backend, but they need to be translated in the frontend.
+At last the UI will show it as follow:
+"The operation failed because the Storage Pool 'notexist' is not active"
+And when the user login UI should show it ad follow:
