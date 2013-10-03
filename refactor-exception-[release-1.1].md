@@ -11,9 +11,13 @@ such as if we create a VM failed, the UI just report "Template creation failed",
 * the rest api can return a reason key and reason data
 * then gettext needs to do translate(reason_key % reason_data), such as _("Cannot find %s", data)
 
-We need to think about how to implement this best.  I think the error reason keys need to be defined in the backend, but they need to be translated in the frontend.
+We need to think about how to implement this best.  
+
+The error reason keys need to be defined in the backend, but they need to be translated in the frontend.
+
 At last the UI will show it as follow:
 "The operation failed because the Storage Pool 'notexist' is not active"
+
 And when the user login UI should show it ad follow:
 "操作失败，因为存储池 'notexist' 没有激活"
 
