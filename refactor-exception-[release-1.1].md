@@ -16,8 +16,8 @@ We need to think about how to implement this best.
 The error reason keys need to be defined in the backend, but they need to be translated in the frontend.
 
 At last the UI will show it as follow:
-"The operation failed because the Storage Pool 'notexist' is not active"
+ "The operation failed because the Storage Pool 'notexist' is not active"
 
 And when the user login UI should show it ad follow:
-"操作失败，因为存储池 'notexist' 没有激活"
+ "操作失败，因为存储池 'notexist' 没有激活"
 
