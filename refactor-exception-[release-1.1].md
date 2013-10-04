@@ -16,11 +16,28 @@ We need to think about how to implement this best.
 The error reason keys need to be defined in the backend, but they need to be translated in the frontend.
 
 At last the UI will show it as follow:
- "The operation failed because the Storage Pool 'notexist' is not active"
+> "The operation failed because the Storage Pool 'notexist' is not active"
 
 And when the user login UI should show it ad follow:
- "操作失败，因为存储池 'notexist' 没有激活"
+> "操作失败，因为存储池 'notexist' 没有激活"
 
 > We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly./
 > Depending on the type of KimchiError you can set the http response code directly.
 
+#### TODO (in backend):
+##### messate_catalog
+we will need a message catalog and then pass the error number or key when creating the exception.
+messate_catalog may looks like this:
+`msg_fmts = {
+    'PoolInactive': "The operation failed because the Storage Pool '%s' is not active"
+ }`
+key should be a short string,it will make the code easier to understand
+This reason key in the response body of an error page when it's json.
+The key will allow the UI to provide a translated reason to the user.
+
+where do we define  "The operation failed because the Storage Pool '%s' is not active" ?
+We would like to avoid defining it twice.
+There are ways to do it.
+Have a make rule convert the strings from a python file in the backend to a js file (like i18n.js) in the UI code.
+We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly./
+Depending on the type of KimchiError you can set the http response code directly.
