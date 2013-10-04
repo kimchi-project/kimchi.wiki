@@ -41,3 +41,21 @@ There are ways to do it.
 Have a make rule convert the strings from a python file in the backend to a js file (like i18n.js) in the UI code.
 We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly./
 Depending on the type of KimchiError you can set the http response code directly.
+
+##### refactor Exception in exception.py
+All the exception classes will decended from KimchiError
+And in code we will also have errors like:
+`raise OperationFailed('PoolInactive', 'new-pool')`
+the first arg is the error message key, the second arg is the details:
+the PoolInactive msg looks like as we define in msg_fmts:
+"The operation failed because the Storage Pool '%s' is not active" % arg
+
+##### re-implement the error handler.
+The cherrpy custom error page  handler like this: error_page_402(status, message, traceback, version)
+so we should re-implement the error handler.
+[code: _cperror.py ](https://chromium.googlesource.com/chromium/tools/build/+/master/third_party/cherrypy/_cperror.py) and [cherrypy custom error handling](http://docs.cherrypy.org/dev/refman/_cperror.html#custom-error-handling)
+Maybe we can override the HTTPError.
+We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly./
+Depending on the type of KimchiError you can set the http response code directly.
+
+And a stack trace if the server is running in dev mode
