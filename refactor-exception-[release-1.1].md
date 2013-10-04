@@ -59,3 +59,13 @@ We should be able to make CherryPy do the right thing when we raise a certain ki
 Depending on the type of KimchiError you can set the http response code directly.
 
 And a stack trace if the server is running in dev mode
+##### revamp the Exception messages
+There are about 100 messages need to be revamped
+now in Kimchi code: we are using e.get_error_message() for libvirt.
+This is not compatible with translated error.
+We may need to include that message in the stack trace but not in the top-level error message that is displayed to GUI users/
+libvirt exceptions can return an error code instead.
+We can use that code in the translated message
+The translated message should like "Failed to deactivate storage pool 'foo' (libvirt error code xx)"
+
+##### TODO (in UI):
