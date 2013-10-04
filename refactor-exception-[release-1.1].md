@@ -1,7 +1,7 @@
-# refactor exception
+### refactor exception
 Forkimchi 1.0 release,  UI can not show the detail error message, and the message is just in an English. 
 such as if we create a VM failed, the UI just report "Template creation failed", no reason. This is not so friendly.
-## After refactor
+#### After refactor
 * All backend exceptions need to decend from a common KimchiError class
 * all exceptions must be passed a reason key.  Like the keys in i18n.html. 
 * i18n.html will have translation strings for each possible reason key
@@ -20,4 +20,7 @@ At last the UI will show it as follow:
 
 And when the user login UI should show it ad follow:
  "操作失败，因为存储池 'notexist' 没有激活"
+
+> We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly./
+> Depending on the type of KimchiError you can set the http response code directly.
 
