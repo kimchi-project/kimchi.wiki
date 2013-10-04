@@ -21,8 +21,8 @@ At last the UI will show it as follow:
 And when the user login UI should show it ad follow:
 > "操作失败，因为存储池 'notexist' 没有激活"
 
-> We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly./
-> Depending on the type of KimchiError you can set the http response code directly.
+We should be able to make CherryPy do the right thing when we raise a certain kind of KimchiError directly.
+Depending on the type of KimchiError you can set the http response code directly.
 
 #### TODO (in backend):
 ##### messate_catalog
