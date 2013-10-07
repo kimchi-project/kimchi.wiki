@@ -18,8 +18,8 @@
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install**                                                                   |
 | make                          | OK       | OK        | OK           | OK            |
-| make check                    | #172     | #148      |              |               |
-| make rpm / make deb           | OK       | OK        | OK           | #153          |
+| make check                    |          |           |              |               |
+| make rpm / make deb           | OK       | OK        | OK           |               |
 | rpm / deb install             | OK       | OK        | OK           | OK            |
 | make rpm from dist tarball    | OK       | OK        | OK           | OK            |
 | service kimchid start         | OK       | OK        | OK           | OK            |
@@ -31,14 +31,14 @@
 | **VM Templates**|
 | New template from local path  | OK       | OK        | OK           | OK            |
 | Shallow scan choose file      | OK       | OK        | OK           | OK            |
-| Shallow scan choose link      | OK       | OK        | #149         | OK            |
+| Shallow scan choose link      | OK       | OK        |              | OK            |
 | Update template name          | OK       | OK        | OK           | OK            |
 | Delete template               | OK       | OK        | OK           | OK            |
 | **VM lifecycle** |
 | Create VM                     | OK       | OK        | OK           | OK            |
-| Start VM                      | #24      | OK        | #24          | OK            |
+| Start VM                      |          | OK        |              | OK            |
 | Stop VM                       | OK       | OK        | OK           | OK            |
-| Delete VM                     | #93      | #93       | #93          | #93           |
+| Delete VM                     |          |           |              |               |
 | Screenshot                    | #134     | OK        | OK           | OK            |
 | VNC                           | OK       | OK        | OK           | OK            |
 | CPU Usage display             | OK       | OK        | OK           | OK            |
