@@ -17,7 +17,7 @@ We need to think about how to implement this best.
 At last the UI will show it as follow:
 > "The operation failed because the Storage Pool 'notexist' is not active"
 
-And when the user login UI should show it ad follow:
+And when the user login UI in Chinese should show it ad follow:
 > "操作失败，因为存储池 'notexist' 没有激活"
 
 #### TODO (in backend):
