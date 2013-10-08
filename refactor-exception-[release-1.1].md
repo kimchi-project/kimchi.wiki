@@ -80,3 +80,5 @@ All the method call rest api need to have a error callback function, and we need
 };`  
 In the implmention of this method, we need to get the message from i18n.html through the key. 
 And then UI will use template util to replace {0}{1}.... with the args from the backend.
+#### Advantage and disadvantage.
+1 We have to keep two copies of the map of translate message, one is in backend, the other is in UI.  
