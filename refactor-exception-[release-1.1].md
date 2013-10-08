@@ -69,7 +69,8 @@ For example: make
 `msg_fmts = {  
     'PoolInactive': "The operation failed because the Storage Pool '%s' is not active"  
  }`  
-to   "PoolInactive":"$_("The operation failed because the Storage Pool '{0}' is not active")",
+to
+`"PoolInactive":"$_("The operation failed because the Storage Pool '{0}' is not active")",`
 in var i18n.
 Note: all "%s" are replaced with {0}{1}or{2}...... because the parameter from the backend should have a order to be shown in the message.
 ##### Catch the exception from the error callback() from rest api.
@@ -77,4 +78,5 @@ All the method call rest api need to have a error callback function, and we need
 `kimchi.message.error = function(key,args) {
     kimchi.message(key, 'error',args);
 };`
-In the implmention of this method, we need to get the message from i18n.html through the key. And then UI will use template util to replace {0}{1}.... with the args from the backend.
+In the implmention of this method, we need to get the message from i18n.html through the key. 
+And then UI will use template util to replace {0}{1}.... with the args from the backend.
