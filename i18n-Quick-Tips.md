@@ -1,6 +1,6 @@
 Kimchi uses GNU Gettext for internationalization.  For those not familiar with gettext, the following quick tips should help you to easily perform some basic tasks related to kimchi i18n:
 
-**If** you add new translatable strings to any existing \*.html.tmpl file, **Then** you need to update the translation catalog and rebuild the object files:
+**If** you add new translatable strings to any existing \*.html.tmpl file, **Then** you need to update the translation catalog and rebuild the object files under the top workspace directory:
 
     make -C po update-po
     make -C po all
