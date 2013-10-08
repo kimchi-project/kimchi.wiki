@@ -63,8 +63,8 @@ We can use that code in the translated message
 The translated message should like `"Failed to deactivate storage pool 'foo' (libvirt error code xx)"`  
 
 #### TODO (in UI):
-##### Define the message and key in i18n.html.tmpl just like messate_catalog in the backend. And all the 
-pairs in the messate_catalog need to be defined in i18n.html.tmpl.
+##### Define the message and key in i18n.html.tmpl just like messate_catalog in the backend. 
+And all the pairs in the messate_catalog need to be defined in i18n.html.tmpl.
 For example: make
 `msg_fmts = {  
     'PoolInactive': "The operation failed because the Storage Pool '%s' is not active"  
@@ -74,7 +74,7 @@ in var i18n.
 Note: all "%s" are replaced with {0}{1}or{2}...... because the parameter from the backend should have a order to be shown in the message.
 ##### Catch the exception from the error callback() from rest api.
 All the method call rest api need to have a error callback function, and we need to redefine the message util can accept parameter from the backend. just like:
-kimchi.message.error = function(key,args) {
+`kimchi.message.error = function(key,args) {
     kimchi.message(key, 'error',args);
-};
+};`
 In the implmention of this method, we need to get the message from i18n.html through the key. And then UI will use template util to replace {0}{1}.... with the args from the backend.
