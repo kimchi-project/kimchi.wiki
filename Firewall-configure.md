@@ -5,14 +5,14 @@ For IP addresses, we should allow all IP can access kimchi host.
 For tcp and UDP port, we should allow the HTTP 8000 port, HTTPS 8001 port, noVNC and spice random port,
 console port, and federation Multicast ports are accessable. 
 ### TODO
-#### script to setup Firewall
-a script to checkout all the ports that kimchi uses are allowed to access when deploy kimchi.
-
-#### fit noVNC random port 
-proposal:
-**1. websocket proxying directly from the cherrypy server on its given port**
-Anthony proposed an idea to support websocket proxying directly from the cherrypy server on its given port. The noVNC code would be directed to a URL such as: ws://:8000/vms/vm-1/vnc. Cherrypy would switch to a websockets handler to service connections at this URL.
-https://github.com/kimchi-project/kimchi/issues/22
-**2. Other**
-ovirt and openstack use one fixed port for noVNC.
+#### script to configure Firewall
+a script to checkout all the ports that kimchi uses are allowed to access when deploy kimchi.  
+If not, then configure Firewall
+#### fix noVNC random port 
+proposal:  
+**1. websocket proxying directly from the cherrypy server on its given port**  
+Anthony proposed an idea to support websocket proxying directly from the cherrypy server on its given port. The noVNC code would be directed to a URL such as: ws://:8000/vms/vm-1/vnc. Cherrypy would switch to a websockets handler to service connections at this URL.  
+https://github.com/kimchi-project/kimchi/issues/22  
+**2. Other**  
+ovirt and openstack use one fixed port for noVNC.  
 we can have a look into it.
