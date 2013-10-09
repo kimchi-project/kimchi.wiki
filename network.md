@@ -27,10 +27,10 @@ This work is done in latest qemu code, but still not supported by libvirt. Consi
 1.  The biggest problem of macvtap is that without the VEPA support on external switch,  the host can't communicate with VMs running on that host.   
  The restriction exists in its implementation in kernel.   
 [libvirt support 2 solutions](http://wiki.libvirt.org/page/Guest_can_reach_outside_network,_but_can%27t_reach_host_%28macvtap%29)  
-    *. create a separate macvtap interface for host use. 
-    it requires kimchi check and create the macvlan interface on every time the server starts, because it doesn't have a persist configuration for the macvlan interface. Obviously, it's not a clean resolution. 
-    *. create an extra isolated network, and give each guest a second interface that is connected to this network.  
-    it's clean from the perspective of implementation. But it could cause confusion for users since it has to be accessed via an internal ip address on the kimchi host.  
+    * create a separate macvtap interface for host use.   
+    it requires kimchi check and create the macvlan interface on every time the server starts, because it doesn't have a persist configuration for the macvlan interface. Obviously, it's not a clean resolution.   
+    * create an extra isolated network, and give each guest a second interface that is connected to this network.   
+    it's clean from the perspective of implementation. But it could cause confusion for users since it has to be accessed via an internal ip address on the kimchi host.   
 
 #### pros of linux bridge  
 1. If bond/vlan support is considered in near future kimchi development plan. If yes, definitely linux bridge.
