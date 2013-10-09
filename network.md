@@ -41,26 +41,13 @@ This work can be done by the libvirt's host interface management API, which also
 with NetworkManager.  
  
 #### Conclusion
-the only disadvantage of bridged networking that I can see is the difficulty of setting up the bridge.  But if the host happens to have a bridge already, then we could very easily use it for VM interfaces.
- The combination of macvtap and isolated network.
-It's based on the assumption there's much network communitcation
-between kimchi host and guest. VMs running on desktop are configured
-with NAT network, and VMs running on server are configured with
-bridge network. So the access to VM from kimchi host could be
-avoided.
-
-
-The combination of macvtap and isolated network.
-It's based on the assumption there's much network communitcation
-between kimchi host and guest. VMs running on desktop are configured
-with NAT network, and VMs running on server are configured with
-bridge network. So the access to VM from kimchi host could be
-avoided.
+The only disadvantage of bridged networking that I can see is the difficulty of setting up the bridge.  But if the host happens to have a bridge already, then we could very easily use it for VM interfaces.   
+Or,the combination of macvtap and isolated network is good. It's based on the assumption there's much network communitcation between kimchi host and guest. VMs running on desktop are configured with NAT network, and VMs running on server are configured with bridge network. So the access to VM from kimchi host could be avoided.  
 
 We should enable in our design the ability to use a bridge when implementing the "bridged" network type according the the following rule:    
-   For both macvtap bridge and linux bridge,  we should expose the all physical interfaces to the user, and let user choose one of them to set up bridged or as macvtap.
-* If an ethernet device is selected, then macvtap will be used automatically.     
-* If a bridged device is selected, then the bridge will be used as-is.  
+   For both macvtap bridge and linux bridge,  we should expose the all physical interfaces to the user, and let user choose one of them to set up bridged or as macvtap.  
+    * If an ethernet device is selected, then macvtap will be used automatically.     
+    * If a bridged device is selected, then the bridge will be used as-is.  
 
 ### TODO(in backend)
 #### Basic Network API
@@ -85,8 +72,8 @@ We should enable in our design the ability to use a bridge when implementing the
 investigation is there a available python lib for this.  
 otherwise we need to write it.  
 
-#### bond/vlan support
-    This will allow us a future path for adding bonding and vlans at a later date.  My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.
+#### bond/vlan support  
+This will allow us a future path for adding bonding and vlans at a later date.  My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.
 
 ### TODO(in UI)
 #### verify the network
