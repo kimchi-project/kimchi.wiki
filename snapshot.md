@@ -26,13 +26,15 @@
     we should define a default. flags = "halt" + "disk-only" ?
 
 * list_all- list all  Snapshots. we had better get the Snapshots topology. such as        
-       a  
-       |  
-       b  
-      / \  
-     c   d  
-    / \   \  
-   e   f   g  
+>         a  
+>         |  
+>         b  
+>        / \  
+>       c   d  
+>      / \   \  
+>     e   f   g  
+>----------------   
+
 * delete- delete a snapshot.  we should consider how to delete a snapshot with descendants.  
 such as we want to delete b.
     * just delete b, and merge b into c and d
