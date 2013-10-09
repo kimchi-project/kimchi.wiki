@@ -13,15 +13,15 @@
     support live Snapshots.  
     Raw and qcow2 volumes can be the basis of a snapshot but only qcow2 volumes can be snapshots themselves.  
     there are several flags to create a snapshot for VM as follow:
-        "redefine": libvirt.VIR_DOMAIN__CREATE_REDEFINE
-        "current": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_CURRENT
-        "no-metadata": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_NO_METADATA
-        "halt": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_HALT
-        "disk-only": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_DISK_ONLY
-        "reuse-external": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_REUSE_EXT
-        "quiesce": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_QUIESCE
-        "atomic": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_ATOMIC
-        "live": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_LIVE
+        * "redefine": libvirt.VIR_DOMAIN__CREATE_REDEFINE   
+        * "current": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_CURRENT  
+        * "no-metadata": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_NO_METADATA  
+        * "halt": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_HALT  
+        * "disk-only": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_DISK_ONLY  
+        * "reuse-external": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_REUSE_EXT  
+        * "quiesce": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_QUIESCE  
+        * "atomic": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_ATOMIC  
+        * "live": libvirt.VIR_DOMAIN_SNAPSHOT_CREATE_LIVE  
     we should define a default. flags = "halt" + "disk-only" ?
 
 * list_all- list all  Snapshots. we had better get the Snapshots topology. such as        
