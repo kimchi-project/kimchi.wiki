@@ -89,8 +89,9 @@
     * (HLW) Update UI to make use of enriched responses
         * [PATCH] Issue #17: The messageField Should Show More Failed Info
 
-1. (Spice support)[https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo]
-
+1. [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
+    * (TBD) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
+    * (TBD) [Spice support in backend and UI](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
 1. Manage VM CDROM device
     * REST API to show current CD and allow detach and attach of another ISO Volume
     * UI: Show currently attached CDROM Storage Vol
