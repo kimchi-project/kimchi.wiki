@@ -41,10 +41,10 @@
 1.1 Sprint 2
 ------------
 
-1. Set custom virtual network for template
+1. [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/_preview#set-a-custom-network-for-a-template-1)
     * (XD) Allow a user editing a template to specify a network
 
-1. Create guest network
+1. [Create guest network](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network)
     * (YXH) Private or Physical network: NAT or bridged 
     * (Sheldon) REST API for GET, POST, PUT 
         * [PATCH 0/6] support network
@@ -89,7 +89,7 @@
     * (HLW) Update UI to make use of enriched responses
         * [PATCH] Issue #17: The messageField Should Show More Failed Info
 
-1. Spice support
+1. (Spice support)[https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo]
 
 1. Manage VM CDROM device
     * REST API to show current CD and allow detach and attach of another ISO Volume
