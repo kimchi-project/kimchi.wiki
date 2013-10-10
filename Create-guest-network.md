@@ -75,8 +75,15 @@ otherwise we need to write it.
 #### bond/vlan support  
 This will allow us a future path for adding bonding and vlans at a later date.  My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.
 
+#### Set a custom network for a template
+after the network API are finished, then we can set a custom network for a template.
+We should add a network attribute for template at the backend.
+
 ### TODO(in UI)
 #### verify the network address
 1. the sub-net mask is right.
 2. the ip should match the sub-net mask.
 3. the network should be in private network(A, B or C class)
+#### Set a custom network for a template
+after the network API are finished, then we can set a custom network for a template.
+The UI should list all the networks, and let the USER to choose one of them  for their template.
