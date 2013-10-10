@@ -31,7 +31,7 @@
           Disk devices and bandwidth
 
 1. Debug Reports
-    * Backend and REST API to retrieve a Debug Report
+    * Backend and REST API to retrieve a Debug Report (sming)
     * UI to request a Debug Report
 
 1. Add extension interface for Advanced host config
