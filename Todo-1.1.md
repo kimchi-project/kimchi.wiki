@@ -41,7 +41,7 @@
 1.1 Sprint 2
 ------------
 
-1. [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/_preview#set-a-custom-network-for-a-template-1)
+1. [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
     * (XD) Allow a user editing a template to specify a network
 
 1. [Create guest network](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network)
