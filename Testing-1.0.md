@@ -22,7 +22,7 @@
 | make rpm / make deb           | OK       | OK        | OK           |               |
 | rpm / deb install             | OK       | OK        | OK           | OK            |
 | make rpm from dist tarball    | OK       | OK        | OK           | OK            |
-| service kimchid start         | #187     | OK        | OK           | OK            |
+| service kimchid start         | #155     | OK        | OK           | OK            |
 | **Authentication** |
 | Authenticate over HTTP        | OK       | OK        | OK           | OK            |
 | Authenticate over HTTPS       | OK       | OK        | OK           | OK            |
@@ -36,7 +36,7 @@
 | Delete template               | OK       | OK        | OK           | OK            |
 | **VM lifecycle** |
 | Create VM                     | OK       | OK        | OK           | OK            |
-| Start VM                      |          | OK        |              | OK            |
+| Start VM                      | Ok       | OK        |              | OK            |
 | Stop VM                       | OK       | OK        | OK           | OK            |
 | Delete VM                     |          |           |              |               |
 | Screenshot                    | #134     | OK        | OK           | OK            |
