@@ -14,7 +14,7 @@ template creation:
 * everything else is defaulted for the user, but can be edited later.  
 
 now kimchi can just edit the template name, CPU numbers and memory size.  
-**[TODO]**
+**More need to be edited[TODO]**
 * custom storage pool
 * custom network
 * folder: A virtual path which can be used to organize Templates in the user
@@ -34,3 +34,4 @@ now kimchi can just edit the template name, CPU numbers and memory size.
     * memory: can be edited.
     * icon:  can be edited
     * graphics: can be edited, vnc or spice. 
+    * other items.
