@@ -34,4 +34,7 @@ now kimchi can just edit the template name, CPU numbers and memory size.
     * memory: can be edited.
     * icon:  can be edited
     * graphics: can be edited, vnc or spice. 
+    * Manage CDROM media in VMb   
+        * Kimchi VMs come equipped with a CD-ROM drive but the API and UI lacks a way to manage the media that is inserted in the drive. We need to create an API to attach and detach media to/from the cdrom and show which storage volume is currently attached (if any).    
+    * set the boot order of disk devices
     * other items.
