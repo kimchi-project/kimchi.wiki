@@ -25,9 +25,9 @@ now kimchi can just edit the template name, CPU numbers and memory size.
 * cdrom: A volume name or URI to an ISO image, should not be edited.
 * disks: An array of requested disks with the following optional fields
       (either *size* or *volume* must be specified):
-        * index: The device index
-        * size: The device size in GB
-        * volume: A volume name that contains the initial disk contents
+    * index: The device index
+    * size: The device size in GB
+    * volume: A volume name that contains the initial disk contents
 
 ### custom VM[TODO]
     * name: should be edited?
