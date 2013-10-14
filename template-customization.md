@@ -1,0 +1,21 @@
+custom template
+
+template creation:
+
+    Notice on template creation we really only ask for name, and ISO
+    everything else is defaulted for the user, but can be edited later.
+
+now kimchi can just edit the template name, CPU numbers and memory size.
+More need to be edited[TODO]
+
+    customise storage pool: Pending patches:[project-kimchi][PATCHv3 0/8] Template storage customization
+    customise network: shaohef
+    folder: A virtual path which can be used to organize Templates in the user interface. The format is an array of path components.
+    icon: A URI to a PNG image representing this template.
+    os_distro: if the operating system distribution is unknown, it should be edited.
+    os_version: If he version of the operating system distribution is unknown, it should be edited.
+    cdrom: A volume name or URI to an ISO image, should not be edited.
+    disks: An array of requested disks with the following optional fields (either size or volume must be specified):
+        index: The device index
+        size: The device size in GB
+        volume: A volume name that contains the initial disk contents
