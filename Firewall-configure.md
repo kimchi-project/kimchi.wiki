@@ -15,4 +15,5 @@ Anthony proposed an idea to support websocket proxying directly from the cherryp
 https://github.com/kimchi-project/kimchi/issues/22  
 **2. Other**  
 ovirt and openstack use one fixed port for noVNC.  
-we can have a look into it.
+we can have a look into it. 
+https://github.com/kimchi-project/kimchi/issues/90
