@@ -70,6 +70,11 @@
 1. Restructure Backend model (framework)
     * Eliminate redundancy 
 
+1. Packaging
+    * (aglitke) Fedora
+    * openSUSE
+    * debian
+
 1.1 Sprint 3
 ------------
 1. Add list view (framework)
