@@ -1,10 +1,10 @@
-##Current Release Content
+###Current Release Content
 [Kimchi 1.1](https://github.com/kimchi-project/kimchi/wiki/Todo-1.1) - Get the latest release plans.
 
-##Backlog 
+###Backlog 
 [backlog](https://github.com/kimchi-project/kimchi/wiki/Todo-Backlog) - All the items we are thinking about but that we haven't yet targeted for a release are in the backlog.
 
-##Earlier releases 
+####Earlier releases 
 Released content will be linked here:
 
 
