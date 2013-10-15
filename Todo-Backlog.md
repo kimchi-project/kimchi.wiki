@@ -1,5 +1,3 @@
-##Todo Backlog
-
 **Guests** 
 
 1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) 
