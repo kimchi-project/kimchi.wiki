@@ -16,7 +16,7 @@
 
 
 **Templates**  
-1. None
+1. [Clone](https://github.com/kimchi-project/kimchi/issues/196)
 
 **Framework**  
 
