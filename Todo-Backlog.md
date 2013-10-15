@@ -1,6 +1,6 @@
 **Guests** 
 
-1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) 
+1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) - [issue 63](https://github.com/kimchi-project/kimchi/issues/63)
 1. Snapshots
   * take a snapshot
   * restore a snapshot
