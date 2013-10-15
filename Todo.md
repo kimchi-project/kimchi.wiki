@@ -1,7 +1,12 @@
-##September Base
-Remaining work for the [September base content](https://github.com/kimchi-project/kimchi/wiki/Todo-September-Base)
+##Current Release Content
+[Kimchi 1.1](https://github.com/kimchi-project/kimchi/wiki/Todo-1.1) - Get the latest release plans.
 
 ##Backlog 
-Remaining work items in the [backlog](https://github.com/kimchi-project/kimchi/wiki/Todo-Backlog)
+[backlog](https://github.com/kimchi-project/kimchi/wiki/Todo-Backlog) - All the items we are thinking about but that we haven't yet targeted for a release are in the backlog.
 
+##Earlier releases 
+Released content will be linked here:
+
+
+[Kimchi 1.0](https://github.com/kimchi-project/kimchi/wiki/Todo-1.0)
 
