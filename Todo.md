@@ -8,5 +8,5 @@
 Released content will be linked here:
 
 
-[Kimchi 1.0](https://github.com/kimchi-project/kimchi/wiki/Todo-1.0)
+[Kimchi 1.0 content](https://github.com/kimchi-project/kimchi/wiki/Todo-1.0) and [test results](https://github.com/kimchi-project/kimchi/wiki/Testing-1.0)
 
