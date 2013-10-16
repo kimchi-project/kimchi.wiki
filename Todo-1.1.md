@@ -43,6 +43,8 @@
     * (agl) Dynamically extend REST API by adding python files to a plugins directory
     * (mnz) Dynamically add tabs to the UI by adding new files to the UI
 
+1. VM edit  (guest)
+    * (Royce) support vm rename
 
 1.1 Sprint 2
 ------------
