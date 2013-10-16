@@ -43,7 +43,7 @@
     * (agl) Dynamically extend REST API by adding python files to a plugins directory
     * (mnz) Dynamically add tabs to the UI by adding new files to the UI
 
-1. VM edit  (guest)
+1. [VM edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM)  (guest)
     * (Royce) support vm rename
 
 1.1 Sprint 2
