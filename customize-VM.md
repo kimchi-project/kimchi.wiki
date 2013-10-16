@@ -6,9 +6,10 @@ kimchi creates an easy on-ramp for new virtualization admins to adopt KVM.
 
 kimchi create vm from a template.  
 So user can custom VM by custom template before they create VM.  
-Also then can custom VM by edit the VM after they create VM.
-
-    * name: name will be changed, as discussed in mailing list, Adam agreed to adopt an unchanged UUID for resource instead of name, REF:[project-burnet] [PATCH v3 1/7] vm-rename: change API.md document 
+Also then can custom VM by edit the VM after they create VM.   
+**we should be careful, some parameters maybe not edited when VM is running  **
+    * name: name will be changed.  
+    as discussed in mailing list, Adam agreed to adopt an unchanged UUID for resource instead of name, REF:[project-burnet] [PATCH v3 1/7] vm-rename: change API.md document 
     * memory: can be edited.
     * icon:  can be edited
     * graphics: can be edited, vnc or spice. 
