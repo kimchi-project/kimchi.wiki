@@ -5,26 +5,26 @@
     * (Royce) [PATCHv3 0/8] Template storage customization
     * (xd) Allow a user editing a template to specify a custom storage pool
 
-1. Create with streamed Internet ISO by selecting distro/version (templates)
+1. [Create with streamed Internet ISO by selecting distro/version](https://github.com/kimchi-project/kimchi/issues/207) (templates)
     * (Aline) Libvirt workaround
     * (Sheldon) API to list known iso templates
         * [PATCH V2 0/5] support distros 
     * (xd) UI to create a template from a known network iso
         * [PATCH] Create templates by shallow scan and os_distro&os_version
 
-1. [Create guest network](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network)
+1. [Create guest network](https://github.com/kimchi-project/kimchi/issues/212)
     * (yxh) Private or Physical network: NAT or bridged 
     * (Sheldon) REST API for GET, POST, PUT 
         * [PATCH 0/6] support network
     * (yxh) Basic management UI
     * (xd) [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
         
-1. Create a template with streamed Internet ISO by entering custom URL (templates)
+1. [Create a template with streamed Internet ISO by entering custom URL](https://github.com/kimchi-project/kimchi/issues/208) (templates)
     * (Aline) Remote ISO OS detection
         * [PATCH 0/3 V3] isoinfo: Probe information from remote ISO file
     * (xd) Enable UI flows for ISO streaming
 
-1. Local ISO discovery (templates)
+1. [Local ISO discovery](https://github.com/kimchi-project/kimchi/issues/209) (templates)
     * (Royce) Deep scan
         * [RFC][PATCH 0/7] Deep scan support
 
@@ -35,15 +35,15 @@
     * (new1) REST API for collecting Statistics
         * CPU utilization, Memory usage and swap, Network devices and bandwidth,
 
-1. Debug Reports (host)
+1. [Debug Reports](https://github.com/kimchi-project/kimchi/issues/210) (host)
     * (sming) Backend and REST API to retrieve a Debug Report 
     * (hlw) UI to request a Debug Report
 
-1. Add extension interface for Advanced host config  (host)
+1. [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
     * (agl) Dynamically extend REST API by adding python files to a plugins directory
     * (mnz) Dynamically add tabs to the UI by adding new files to the UI
 
-1. [VM edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM)  (guest)
+1. [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
     * (Royce) support vm rename
 
 1.1 Sprint 2
