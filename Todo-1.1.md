@@ -1,7 +1,7 @@
 1.1 Sprint 1
 ------------
 
-1. Set a custom pool for a template (templates)
+1. [Set a custom pool for a template](https://github.com/kimchi-project/kimchi/issues/206) (templates)
     * (Royce) [PATCHv3 0/8] Template storage customization
     * (xd) Allow a user editing a template to specify a custom storage pool
 
