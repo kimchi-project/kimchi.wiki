@@ -16,6 +16,7 @@
 
 
 **Templates**  
+
 1. [Clone](https://github.com/kimchi-project/kimchi/issues/196)
 1. Create template from guest
 
