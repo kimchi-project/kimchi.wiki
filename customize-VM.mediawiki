@@ -9,11 +9,11 @@ So user can custom VM by custom template before they create VM.
 Also then can custom VM by edit the VM after they create VM.   
 
 Suggest we adopt a tree structure, CPU, memory and devices are exposed as child node of vm, such as:
-/vms/vm-1/cdroms/cdrom-1
-/vms/vm-1/cpus/1
-/vms/vm-1/disks/disk-1
+  /vms/vm-1/cdroms/cdrom-1
+  /vms/vm-1/cpus/1
+  /vms/vm-1/disks/disk-1
 
-For example when disconnect an iso:
+For example when manipulating cdrom:
     UPDATE {'path': ''} /vms/vm-1/cdroms/cdrom-1--> to eject the iso
     UPDATE {'path': '/root/ubuntu.iso'} /vms/vm-1/cdroms/cdrom-1-->to change or insert a media
     POST {'path':'abcd', 'bus': 'ide', 'name': 'cdrom-2'} /vms/vm-1/cdroms/ --> to attach a new cdrom
