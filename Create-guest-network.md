@@ -46,8 +46,8 @@ Or,the combination of macvtap and isolated network is good. It's based on the as
 
 We should enable in our design the ability to use a bridge when implementing the "bridged" network type according the the following rule:    
    For both macvtap bridge and linux bridge,  we should expose the all physical interfaces to the user, and let user choose one of them to set up bridged or as macvtap.  
-    * If an ethernet device is selected, then macvtap will be used automatically.     
-    * If a bridged device is selected, then the bridge will be used as-is.  
+* If an ethernet device is selected, then macvtap will be used automatically.     
+* If a bridged device is selected, then the bridge will be used as-is.  
 
 ### TODO(in backend)
 #### Basic Network API
@@ -63,17 +63,43 @@ We should enable in our design the ability to use a bridge when implementing the
 #### Basic interface API   
 * list-all: Retrieve a summarized list of all available interfaces.   
 
-#### Basic bridge API   
+#### Basic bridge API[TBD Support]   
 * list-all: Retrieve a summarized list of all bridge interfaces.    
 * create: Create a bridge on an physical available interfaces.   
-* delete: delete a bridge.   
+* delete: delete a bridge.
+
+A bridge can be create as follow:
+>        br --------------------- nic
+>
+>        br  --- v  ------------- nic
+>                               /
+>        br2 --- v2 ------------
+>
+>        br ----------- bond --- nic1
+>                            \
+>                             -- nic2
+>
+>        br  --- v  --- bond --- nic1
+>                     /      \
+>        br2 --- v2 --        -- nic2
+  
+##### create linux bridge manually     
+we can use several commands to create a linux bridge before kimchi support to create linux bridge.         
+
+        $ sudo virsh iface-bridge em1 kimchi-brg0  
+        $ sduo brctl addbr kimchi-brg0;  sduo brctl addif kimchi-brg0 em1   
+        $ sudo ip link add kimchi-brg0 type bridge;  ip link set dev em1 master kimchi-brg0  
 
 #### Get available network algorithms  
-investigation is there a available python lib for this.  
-otherwise we need to write it.  
+* Auto discover an available network Address when create a new network. For example: 192.168.1.0/24  
+* list available network Address list when user want to edit their network.    
+    
+investigation is there a available python lib for this. otherwise we need to write it.   
+[netaddr](http://pythonhosted.org/netaddr/) seems is ok for Kimchi. It support Unions, intersections and differences for network set.    
 
 #### bond/vlan support  
-This will allow us a future path for adding bonding and vlans at a later date.  My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.
+This will allow us a future path for adding bonding and vlans at a later date.    
+My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.
 
 #### Set a custom network for a template  
 after the network API are finished, then we can set a custom network for a template.  
@@ -87,4 +113,59 @@ We should add a network attribute for template at the backend.
  
 #### Set a custom network for a template  
 after the network API are finished, then we can set a custom network for a template.  
-The UI should list all the networks, and let the USER to choose one of them  for their template.  
+The UI should list all the networks, and let the USER to choose one of them  for their template. 
+
+### INFO
+#### create a network by virsh
+* all virsh interface command    
+>    $ sudo virsh help interface
+
+* all virsh network command    
+>    $ sudo virsh help network     
+* list all interface create by libvirt     
+>    $ sudo virsh iface-list --all    
+> Name                 State      MAC Address    
+> \--------------------------------------------    
+> em1                  active     f0:de:f1:1e:12:6f    
+> bond1                inactive    
+> vb0                  inactive    
+
+* create an bridge and attach an em1 to it    
+> $ sudo virsh iface-bridge em1 kimchi-brg0   
+> Created bridge kimchi-brg0 with attached device em1    
+
+
+* start bridge
+> $ sudo virsh iface-start kimchi-brg0    
+> Interface kimchi-brg0 started
+
+* get the metadata of bridge    
+>    $ sudo virsh iface-dumpxml kimchi-brg0    
+>\<interface type='bridge' name='kimchi-brg0'>    
+>  \<protocol family='ipv4'>    
+>    \<ip address='192.168.1.114' prefix='24'/>    
+>  \</protocol>    
+>  \<protocol family='ipv6'>    
+>    \<ip address='fe80::f2de:f1ff:fe1e:126f' prefix='64'/>    
+>  \</protocol>    
+>  \<bridge>    
+>    \<interface type='ethernet' name='em1'>    
+>    \</interface>    
+>  \</bridge>    
+>\</interface>    
+
+* create a network xml named as kimchinet.xml, and the content as follow:    
+>\<network>    
+>  \<name>kimchi</name>    
+>  \<forward mode='bridge'/>    
+>  \<bridge name='**kimchi-brg0**'/>    
+>\</network>    
+
+* create a network.
+> $ sudo virsh net-define kimchinet.xml    
+> Network kimchi defined from kimchinet.xml
+
+* start this network
+> $ sudo virsh net-start kimchi   
+> Network kimchi started
+ 
