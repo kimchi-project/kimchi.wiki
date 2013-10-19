@@ -69,7 +69,7 @@ We should enable in our design the ability to use a bridge when implementing the
     * mac: ?
     * ip:  ?
 
-get the ip manually    
+get the interface manually    
 
     $ ip link show    
     $ ifconfig    
