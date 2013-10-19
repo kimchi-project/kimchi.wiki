@@ -105,7 +105,7 @@ we can use several commands to create a linux bridge before kimchi support to cr
         $ sudo ip link add kimchi-brg0 type bridge;  ip link set dev em1 master kimchi-brg0  
 
 #### Open vSwitch network
-not sure will support it?
+not sure will support it?    
 [steps needed to create a basic and minimal Open vSwitch network to be used by a QEMU virtual machines(s) managed with libvirt.](http://wiki.gentoo.org/wiki/QEMU_with_Open_vSwitch_network)    
 
 #### Get available network algorithms  
@@ -118,7 +118,18 @@ investigation is there a available python lib for this. otherwise we need to wri
 #### bond/vlan support  
 This will allow us a future path for adding bonding and vlans at a later date.    
 My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.   
-user can use **vconfig** command setup their vlan
+user can use setup a vlan manually.    
+
+    $ sudo ip link add link em1 name em1.10 type vlan id 10
+    $ sudo vconfig add em1 10
+
+user can setup a bond manually:    
+
+    # echo +bond1 > /sys/class/net/bonding_masters
+    # ifconfig bond1 up
+    # echo +em1 > /sys/class/net/bond1/bonding/slaves
+    # #or
+    # ifenslave bond1 em1
 
 #### Set a custom network for a template  
 after the network API are finished, then we can set a custom network for a template.  
