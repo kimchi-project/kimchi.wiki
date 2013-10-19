@@ -142,23 +142,23 @@ The UI should list all the networks, and let the USER to choose one of them  for
 * get the metadata of bridge    
 >    $ sudo virsh iface-dumpxml kimchi-brg0    
 >\<interface type='bridge' name='kimchi-brg0'>    
->  \<protocol family='ipv4'>    
->    \<ip address='192.168.1.114' prefix='24'/>    
->  \</protocol>    
->  \<protocol family='ipv6'>    
->    \<ip address='fe80::f2de:f1ff:fe1e:126f' prefix='64'/>    
->  \</protocol>    
->  \<bridge>    
->    \<interface type='ethernet' name='em1'>    
->    \</interface>    
->  \</bridge>    
+> &nbsp;&nbsp;\<protocol family='ipv4'>    
+> &nbsp; &nbsp;&nbsp; &nbsp;\<ip address='192.168.1.114' prefix='24'/>    
+> &nbsp;&nbsp;\</protocol>    
+> &nbsp;&nbsp;\<protocol family='ipv6'>    
+> &nbsp; &nbsp;&nbsp; &nbsp;\<ip address='fe80::f2de:f1ff:fe1e:126f' prefix='64'/>    
+> &nbsp;&nbsp;\</protocol>    
+> &nbsp;&nbsp;\<bridge>    
+> &nbsp; &nbsp;&nbsp; &nbsp;\<interface type='ethernet' name='em1'>    
+> &nbsp; &nbsp;&nbsp; &nbsp;\</interface>    
+> &nbsp;&nbsp;\</bridge>    
 >\</interface>    
 
 * create a network xml named as kimchinet.xml, and the content as follow:    
 >\<network>    
->  \<name>kimchi</name>    
->  \<forward mode='bridge'/>    
->  \<bridge name='**kimchi-brg0**'/>    
+> &nbsp; &nbsp; \<name>kimchi\</name>    
+> &nbsp; &nbsp; \<forward mode='bridge'/>    
+> &nbsp; &nbsp;  \<bridge name='**kimchi-brg0**'/>    
 >\</network>    
 
 * create a network.
