@@ -62,7 +62,21 @@ We should enable in our design the ability to use a bridge when implementing the
 
 #### Basic interface API   
 * list-all: Retrieve a summarized list of all available interfaces.   
+* get: Retrieve the full description of a interface
+    * name: the name of the interface
+    * type: vlan, bond, ethernet or bridge
+    * status: up/down or active/inactive 
+    * mac: ?
+    * ip:  ?
 
+get the ip manually    
+
+    $ ip link show    
+    $ ifconfig    
+    $ sudo virsh iface-list --all    
+    $ ls /sys/class/net/    
+    $ sudo virsh nodedev-list --cap net
+  
 #### Basic bridge API[TBD Support]   
 * list-all: Retrieve a summarized list of all bridge interfaces.    
 * create: Create a bridge on an physical available interfaces.   
@@ -90,6 +104,10 @@ we can use several commands to create a linux bridge before kimchi support to cr
         $ sduo brctl addbr kimchi-brg0;  sduo brctl addif kimchi-brg0 em1   
         $ sudo ip link add kimchi-brg0 type bridge;  ip link set dev em1 master kimchi-brg0  
 
+#### Open vSwitch network
+not sure will support it?
+[steps needed to create a basic and minimal Open vSwitch network to be used by a QEMU virtual machines(s) managed with libvirt.](http://wiki.gentoo.org/wiki/QEMU_with_Open_vSwitch_network)    
+
 #### Get available network algorithms  
 * Auto discover an available network Address when create a new network. For example: 192.168.1.0/24  
 * list available network Address list when user want to edit their network.    
@@ -99,7 +117,8 @@ investigation is there a available python lib for this. otherwise we need to wri
 
 #### bond/vlan support  
 This will allow us a future path for adding bonding and vlans at a later date.    
-My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.
+My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.   
+user can use **vconfig** command setup their vlan
 
 #### Set a custom network for a template  
 after the network API are finished, then we can set a custom network for a template.  
@@ -168,4 +187,3 @@ The UI should list all the networks, and let the USER to choose one of them  for
 * start this network
 > $ sudo virsh net-start kimchi   
 > Network kimchi started
- 
