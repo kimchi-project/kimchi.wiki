@@ -101,7 +101,7 @@ A bridge can be create as follow:
 we can use several commands to create a linux bridge before kimchi support to create linux bridge.         
 
         $ sudo virsh iface-bridge em1 kimchi-brg0  
-        $ sduo brctl addbr kimchi-brg0;  sduo brctl addif kimchi-brg0 em1   
+        $ sudo brctl addbr kimchi-brg0;  sudo brctl addif kimchi-brg0 em1   
         $ sudo ip link add kimchi-brg0 type bridge;  ip link set dev em1 master kimchi-brg0  
 
 #### Open vSwitch network
