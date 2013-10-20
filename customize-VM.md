@@ -21,35 +21,34 @@ Only status and feilds of VM itself will be updated through vm's URI.
 
 ###  Editable sub resources of guest
 Sub resources can be classified to be function targeted or performance targeted. Performance targeted ones can be put in a single tunning tab.  
-#### Guest metadata/config:
+1. Guest metadata/config:
 * Guest name  
 * boot order  
 * host name  
 * autostart configuration  
-#### Memory:  
+2. Memory:  
 * memory allocation(max)  
 * memory backing(hugepages, shared, locked)  
 * memory tunning(guarentee and limit)  
 * numa node tunning  
-#### CPU:     
-* CPU pin: cpu sets, quota, share  
-* model and topology: cpu feature, model  
-* numa  
-#### Hard drives, floppy disks, CDROMs  
-* detach/attach  
-* mirroring/encryption  
-* driver specification: cache mode, io policy, etc  
-* iotune: rw speed  
-* Other detailed functions  
-#### Shared host filesystems  
+3. CPU:     
+* CPU pin: cpu sets, quota, share   
+* model and topology: cpu feature, model   
+* numa   
+4. Hard drives, floppy disks, CDROMs   
+* mirroring/encryption   
+* driver specification: cache mode, io policy, etc   
+* iotune: rw speed   
+* Other detailed functions    
+5. Shared host filesystems  
 * type  
 * source  
-* drvier  
-* quota limits  
-#### network:  
-    will support after the basic network REST API is merged. 
+* drvier   
+* quota limits   
+6. network:  
+    will support after the basic network REST API is merged.  
     Edit, delete and add a network for VM 
-#### Consoles, serial, parallel & channel devices  
+7. Consoles, serial, parallel & channel devices  
 Need to be specified.  
-#### Watch dog devices  
-#### Graphics  
+8. Watch dog devices  
+9. Graphics  
