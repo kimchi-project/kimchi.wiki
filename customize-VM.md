@@ -19,38 +19,37 @@ Take the example of manipulating cdrom, the REST API may be like this:
 
 Only status and feilds of VM itself will be updated through vm's URI.
 
-###  Editable resources of guest
-#### name:
-    name will be changed.  
-    as discussed in mailing list, Adam agreed to adopt an unchanged UUID for resource instead of name.
-    REF:[project-burnet] [PATCH v3 1/7] vm-rename: change API.md document 
-#### memory:  
-    memory is more simple to edit. 
-#### CPU:  
-* model     
-    default is the same with host? 
-    but for nested, maybe this model same with host is not supported.
-    Should we list all models for user to choose?
-* CPU pin.  
-
-#### icon:
-    how to get the icons?
-
-#### graphics:  
-    vnc or spice.
-    IP and Port of graphics can be edit? 
-
-#### Manage CDROM media in VMb   
-    Kimchi VMs come equipped with a CD-ROM drive but the API and UI lacks a way to manage the media that is inserted in the drive.   
-    We need to create an API to attach and detach media to/from the cdrom and show which storage volume is currently attached (if any).
-
-#### set the boot order of disk devices
-    after the VM install, we should change the boot order of disk devices. 
-    
+###  Editable sub resources of guest
+Sub resources can be classified to be function targeted or performance targeted. Performance targeted ones can be put in a single tunning tab.  
+#### Guest metadata/config:
+* Guest name
+* boot order
+* host name
+* autostart configuration
+#### Memory:  
+* memory allocation(max)
+* memory backing(hugepages, shared, locked)
+* memory tunning(guarentee and limit)
+* numa node tunning
+#### CPU:     
+* CPU pin: cpu sets, quota, share
+* model and topology: cpu feature, model
+* numa
+#### Hard drives, floppy disks, CDROMs
+* detach/attach
+* mirroring/encryption
+* driver specification: cache mode, io policy, etc
+* iotune: rw speed
+* Other detailed functions
+#### Shared host filesystems
+* type
+* source
+* drvier
+* quota limits
 #### network: 
     will support after the basic network REST API is merged. 
     Edit, delete and add a network for VM 
-
-#### console:
-
-#### other device.
+#### Consoles, serial, parallel & channel devices
+Need to be specified.
+#### Watch dog devices
+#### Graphics
