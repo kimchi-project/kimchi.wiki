@@ -1,5 +1,5 @@
 ### Necessity of customization  
-Users created VM out of VM template, which is handy for entry user, but may not satisfy advanced use cases.  
+Users create VMs out of VM template, which is handy for entry user, however, may not satisfy advanced use cases.  
 To sum up, users want to customize VM out of following reasons:  
 (1)Utilize devices/infrastructures which are not defined in template, e.g. tty console, additional disks, etc.  
 (2)Gain better performance out of tunning guest, e.g. reserve disk/interface bandwidth, pin cpu, etc.  
