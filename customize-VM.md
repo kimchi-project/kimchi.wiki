@@ -1,19 +1,17 @@
-kimchi creates an easy on-ramp for new virtualization admins to adopt KVM.  
+### Necessity of customization  
+Users created VM out of VM template, which is handy for entry user, but may not satisfy advanced use cases.  
+To sum up, users want to customize VM out of following reasons:  
+(1)Utilize devices/infrastructures which are not defined in template, e.g. tty console, additional disks, etc.  
+(2)Gain better performance out of tunning guest, e.g. reserve disk/interface bandwidth, pin cpu, etc.  
 
-**onramp orientation:**
-* Means we aspire to provide an easy way for someone new to KVM, virtualization, and even Linux to get started using KVM productively without spending hours reading.  
-* means asking for a minimum of input.  providing reasonable defaults if at all possible. 
-
-kimchi create vm from a template.  
-So user can custom VM by custom template before they create VM.  
-Also then can custom VM by edit the VM after they create VM.   
-
-Suggest we adopt a tree structure, CPU, memory and devices are exposed as child node of vm, such as:
+### Organization of sub-resources and REST api exposition  
+As resources in guest can be classified into several categories(CPUs, disks, cdroms, console ,coredumps, snapshots etc), we can adopt a tree structure making each category a child resource of the VM. Every sub-resource is responsible for its own operation/status, also may has its own sub-resource.  
+Possible URIs for sub-resources are:  
 >    /vms/vm-1/cdroms/cdrom-1  
 >    /vms/vm-1/cpus/1  
->    /vms/vm-1/disks/disk-1  
+>    /vms/vm-1/snapshots/snapshot-1/parent
 
-For example when manipulating cdrom:   
+Take the example of manipulating cdrom, the REST API may be like this:   
 >    UPDATE {'path': ''} /vms/vm-1/cdroms/cdrom-1--> to eject the iso  
 >    UPDATE {'path': '/root/ubuntu.iso'} /vms/vm-1/cdroms/cdrom-1-->to change or insert a media  
 >    POST {'path':'abcd', 'bus': 'ide', 'name': 'cdrom-2'} /vms/vm-1/cdroms/ --> to attach a new cdrom  
@@ -21,12 +19,7 @@ For example when manipulating cdrom:
 
 Only status and feilds of VM itself will be updated through vm's URI.
 
-
-**we should be careful, some parameters may be not edited when VM is running** 
-
-Edit VM is a big feature. We need to describe this in detail. We should split this into several tasks.
-We need serveral developers to take different tasks.
-### EDIT items[TODO] 
+###  Editable resources of guest
 #### name:
     name will be changed.  
     as discussed in mailing list, Adam agreed to adopt an unchanged UUID for resource instead of name.
