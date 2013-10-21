@@ -50,7 +50,7 @@ We should enable in our design the ability to use a bridge when implementing the
 * If a bridged device is selected, then the bridge will be used as-is.  
 
 ### TODO(in backend)
-#### Basic Network API
+#### Basic Network API (R1.1S2)
 * create: Create a new Network
 * list-all: Retrieve a summarized list of all defined Networks
 * get: Retrieve the full description of a Network
@@ -60,7 +60,7 @@ We should enable in our design the ability to use a bridge when implementing the
 * autostart: Set Network autostart on boot
 * autostop: Set Network never autostart on boot
 
-#### Basic interface API   
+#### Basic host interface API(R1.1S1) 
 * list-all: Retrieve a summarized list of all available interfaces.   
 * get: Retrieve the full description of a interface
     * name: the name of the interface
