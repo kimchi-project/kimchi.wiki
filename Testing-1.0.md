@@ -17,10 +17,14 @@
 | Item                          | RHEL 6.4 | Fedora 19 | Ubuntu 13.04 | openSUSE 12.3 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install**                                                                   |
+| autogen                       |          |           |              |               |
 | make                          | OK       | OK        | OK           | OK            |
 | make check                    | OK       |           |              |               |
 | make rpm / make deb           | OK       | OK        | OK           |               |
 | rpm / deb install             | OK       | OK        | OK           | OK            |
+| autogen from dist tarball     |          |           |              |               |
+| make from dist tarball        |          |           |              |               |
+| make check from dist tarball  |          |           |              |               |
 | make rpm from dist tarball    | OK       | OK        | OK           | OK            |
 | service kimchid start         | #155     | OK        | OK           | OK            |
 | **Authentication** |
