@@ -4,13 +4,19 @@ Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina, Feng Shaohe, Lv Wenruo, Shu Min
 Writter: Shu Ming
 
 I)   Deep ISO scanning issues discussed. 1) the most conservative method to not allow Kimchi to use the iso image without permission. After authorization is added, we can add more aggressive way to fix the permission.  2) How to merge the deep scanning result of different users for their directory, the directories may have parent child relationship 3) nfs scanning hanging issue  4) User logout and login to initiate another scanning process that will lead bunches of scanning thread in the backend 5) Scanning task should be able to be canceled and re-started, in future plan.
+
 II)  Host statics data   1) Multiple core information in future plan 2) A dedicate thread should be created to collect the host statics
+
 III) IE8 issues  Claiming a known issue not supporting IE8
+
 IV)  Network interface not discussed
+
 V)   jquery UI Makefile issue to be investigated about when we should add distro dependency  for the UI related files.
 
 AI-1) Selinux, libvirt and delete storage volume
+
 AI-2) Wen Ruo lead the deep scanning issue discussion
+
 AI-3) Shaohe and Yuxin will look into the Makefile issue
 
 
