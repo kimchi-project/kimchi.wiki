@@ -46,12 +46,14 @@
 1. [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
     * (Royce) support vm rename
 
+1. [NFS Pool]:New Storage Pool based on NFS (storage)
+    * (pradeep)  Backend and API for creating NFS storage pools
+    * (Pradeep) UI enhancements to create an NFS storage pool
+
 1.1 Sprint 2
 ------------
 
-1. Storage: New Storage Pool based on NFS (storage)
-    * Backend and API for creating NFS storage pools
-    * (mnz) UI enhancements to create an NFS storage pool
+1. Storage: Storage Pool based on NFS (storage)
     * Handle stuck NFS mount points
     
 1. Storage: New Storage Pool based on local disk (storage)
