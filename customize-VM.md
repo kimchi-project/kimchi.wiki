@@ -17,8 +17,12 @@ Take the example of manipulating cdrom, the REST API may be like this:
 >    POST {'path':'abcd', 'bus': 'ide', 'name': 'cdrom-2'} /vms/vm-1/cdroms/ --> to attach a new cdrom  
 >    DELETE {} /vms/vm-1/cdroms/cdrom-1-->to detach a cdrom  
 
-Only status and feilds of VM itself will be updated through vm's URI.
-
+Only status and feilds of VM itself will be updated through vm's URI. 
+Three types of configuration update of VM can occur:  
+1. Update when running and take effect immediately--hot plug device, tunning parameters, etc  
+2. Update when running take effect next boot-- boot order, some kinds of devices, etc  
+3. Update when VM shutoff and take effect on next boot -- vm name  
+ 
 ###  Editable sub resources of guest
 Sub resources can be classified to be function targeted or performance targeted. Performance targeted ones can be put in a single tunning tab.  
 1.Guest metadata/config:
