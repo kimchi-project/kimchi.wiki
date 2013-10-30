@@ -28,10 +28,13 @@ VII) Dynamically Tabs Loading
 It will improve extensibility. Tabs will be added/removed dynamically and can be configured. Discussed: 1) how to solve i18n; 2) how to add federation hosts. It has potential to allow user defined UI files (HTML, CSS, JS) dynamically to make it highly extensible.
 
 AI-1) Sheldon will send patches for system basic information.
-AI-2) Hongliang will send patches for host tab including debug report(based-on Shu Ming's patch) and system basic information(based-on AI-1).
-AI-3) Hongliang will send patches for VM name edit based-on Royce's patch.
-AI-4) Meina discuss in further about tabs dynamically loading issue.
 
+AI-2) Hongliang will send patches for host tab including debug report(based-on Shu Ming's patch) and system basic information(based-on AI-1).
+
+AI-3) Hongliang will send patches for VM name edit based-on Royce's patch.
+
+AI-4) Meina discuss in further about tabs dynamically loading issue.
+------
 Date: 2013 10.23
 
 Meeting room: 5138@Ring building
