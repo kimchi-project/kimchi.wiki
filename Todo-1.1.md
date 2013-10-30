@@ -57,9 +57,9 @@
     * Handle stuck NFS mount points
     
 1. Storage: New Storage Pool based on local disk (storage)
-    * Discover unused local disks
-    * REST API to represent available local storage
-    * Backend logic to create a new storage pool given an unused disk
+    * (danielhb) Discover unused local disks
+    * (danielhb) REST API to represent available local storage
+    * (danielhb) Backend logic to create a new storage pool given an unused disk
     * (mnz) UI enhancements to create a storage pool from unused local disk
 
 1. Add new yum repository (from ISO and from URL) (host)
