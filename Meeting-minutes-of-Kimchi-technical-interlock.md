@@ -34,7 +34,9 @@ AI-2) Hongliang will send patches for host tab including debug report(based-on S
 AI-3) Hongliang will send patches for VM name edit based-on Royce's patch.
 
 AI-4) Meina discuss in further about tabs dynamically loading issue.
----
+
+
+
 Date: 2013 10.23
 
 Meeting room: 5138@Ring building
