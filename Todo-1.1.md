@@ -32,6 +32,11 @@
     * (hlw) Design UI for a Host tab including:
         * Actions: Update, Reboot, Debug Report, etc.
         * Statistics: CPU, Memory, Network and Disk I/O
+    * (Sheldon) backedn for Host Monitor:
+        * Actions: Update, Reboot, etc.
+        * Statistics: CPU, Memory, Network and Disk I/O
+    * (Ming) backedn for Host Monitor:
+        * Debug Report
     * (new1) REST API for collecting Statistics
         * CPU utilization, Memory usage and swap, Network devices and bandwidth,
 
