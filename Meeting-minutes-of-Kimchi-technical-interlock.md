@@ -1,4 +1,4 @@
-Date: 2013 10.29
+# Date: 2013 10.29
 
 Meeting room: 51358@Ring building
 
@@ -35,9 +35,7 @@ AI-3) Hongliang will send patches for VM name edit based-on Royce's patch.
 
 AI-4) Meina discuss in further about tabs dynamically loading issue.
 
-
-
-Date: 2013 10.23
+# Date: 2013 10.23
 
 Meeting room: 5138@Ring building
 
@@ -62,7 +60,7 @@ AI-2) Wen Ruo lead the deep scanning issue discussion
 AI-3) Shaohe and Yuxin will look into the Makefile issue
 
 
-KIMCHI WEEKLY
+# KIMCHI WEEKLY
 
 Meeting Date:      Tuesday, September 10th,2013 at 02:00 AM
 Meeting Room:      Room 31355 Ring Building
