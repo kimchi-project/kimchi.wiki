@@ -1,3 +1,37 @@
+Date: 2013 10.29
+
+Meeting room: 51358@Ring building
+
+Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina, Feng Shaohe, Lv Wenruo, Shu Ming
+
+Writter: Wang Hongliang
+
+I) Debug Report
+Discussed whether to add "generate time". Agreed on adding it.
+
+II) System Basic Information
+Sheldon will send out patches for system basic information like: processors, memory, etc.
+
+III) API Document Structure
+Discussed whether the API document API.md is clear enough for everyone including new comers.
+
+IV) Authorization
+Logged-in user can do any privileged operations.
+
+V) 3rd-party Library Directory Makefile
+It's time-consuming when developers want to add new JS files. 3rd-party libraries are self-organized and there is no need to set up makefile for them. Suggested setup Makefile files in top directories.
+
+VI) VM Name Edit
+Currently all resources are managed by VM names. If a VM name is changed, all related resource need upate. Discussed whether VM uuid needs be involved in back-end to avoid it. It will 
+
+VII) Dynamically Tabs Loading
+It will improve extensibility. Tabs will be added/removed dynamically and can be configured. Discussed: 1) how to solve i18n; 2) how to add federation hosts. It has potential to allow user defined UI files (HTML, CSS, JS) dynamically to make it highly extensible.
+
+AI-1) Sheldon will send patches for system basic information.
+AI-2) Hongliang will send patches for host tab including debug report(based-on Shu Ming's patch) and system basic information(based-on AI-1).
+AI-3) Hongliang will send patches for VM name edit based-on Royce's patch.
+AI-4) Meina discuss in further about tabs dynamically loading issue.
+
 Date: 2013 10.23
 
 Meeting room: 5138@Ring building
