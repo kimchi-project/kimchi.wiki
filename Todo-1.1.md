@@ -63,12 +63,12 @@
     * (mnz) UI enhancements to create a storage pool from unused local disk
 
 1. Add new yum repository (from ISO and from URL) (host)
-    * REST API to manage software repositories (yum and deb)
-    * Backend to add repository from local iso image
+    * (pvital) REST API to manage software repositories (yum and deb)
+    * (pvital) Backend to add repository from local iso image
     * (hlw) UI to manage software repositories (linked from host tab)
 
 1. Software update (host)
-    * REST API to get a list of updates and to approve all updates
+    * (pvital) REST API to get a list of updates and to approve all updates
     * (hlw) UI to install all updates
     
 1. Restructure Backend model (framework)
@@ -76,7 +76,7 @@
 
 1. Packaging
     * (aglitke) Fedora
-    * openSUSE
+    * (pvital) openSUSE
     * debian
 
 1.1 Sprint 3
@@ -100,7 +100,7 @@
     * UI: In edit VM, allow user to attach/detach a CDROM device
     
 1. host: shutdown/reboot (host)
-    * Backend and API to initiate shutdown and reboot
+    * (abotega) Backend and API to initiate shutdown and reboot
     * UI to initiate reboot and wait for server to restart
     * UI to initiate shutdown and display a message that server is shutting down
 
