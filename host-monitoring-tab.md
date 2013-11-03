@@ -52,3 +52,23 @@ or
 > 　usage(total=21378641920, used=4809781248, free=15482871808, percent=22.5)  
 
 #### host information[R1.1S1]
+There are several ways to get host infos, dmidecode, cat from /proc, or libvirt API.  
+kimchi will support these information:
+* memory size
+    * Use psutil to get memory size
+* cpu manufacturer
+    * get cpu manufacturer by libvirt API 
+    * `$ cat /proc/cpuinfo | grep 'model name' | cut -f2 -d: |uniq -c`
+* OS distribution
+    * by [platform](http://docs.python.org/3/library/platform.html) 
+    * `$ head -n 1 /etc/issue`
+    * `$ lsb_release -a`
+
+* OS vendor   
+    Not sure it is necessary to get the OS vendor, as common sense, user will
+    knows the vendor if he get the os distribution.    
+    have not find a good way to find OS vendor.
+    Maybe we can make a distribution and vendor map in the patch.
+    
+
+
