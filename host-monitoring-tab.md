@@ -3,6 +3,10 @@ We would also want to monitor host CPU utilization, memory consumption. IO throu
 These would be the vital statistics for the host.
 
 ### TODO
+#### Host reboot[R1.1S1]
+
+#### SOS report [R1.1S1]
+
 #### CPU utilization[R1.1S1]
 
 #### memory consumption[R1.1S1]
