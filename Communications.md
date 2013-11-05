@@ -11,4 +11,4 @@ There are several ways to communicate with the Kimchi team:
   * Channel: #kimchi
 
 ### Scrum
-Weekly scrums are held by IRC an 9:00am US Eastern time
+Weekly scrums are held by IRC an 9:00AM EST on Wednesdays
