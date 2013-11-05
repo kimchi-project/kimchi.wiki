@@ -12,7 +12,20 @@ These would be the vital statistics for the host.
 #### memory consumption[R1.1S1]
 
 #### IO throughput[R1.1S1]
-we can get **disk IO** and **networkIO** easily by [psutil](http://code.google.com/p/psutil/)  
+**GET** **URI:** /host/Stats    
+* stats: host statistics:    
+    * io_throughput: Expresses the total IO throughput across all disks (kb/s).   
+        * read: Expresses the total IO throughputfor for writes
+                across all disks (kb/s).        
+        * write: Expresses the total IO throughputfor for reads
+                 across all disks (kb/s).      
+    * net_throughput: Expresses total network throughput for all interfaces.     
+         * sent: Expresses total network throughput for writes
+                 across all interfaces (kb/s).     
+         * recv: Expresses total network throughput for reads
+                 across all interfaces (kb/s). 
+
+we can get **disk IO** and **networkIO** easily by [psutil](http://code.google.com/p/psutil/)      
 **network IO**  
 we can get summary nics io by psutil       
 > \>>> psutil.net_io_counters()    
