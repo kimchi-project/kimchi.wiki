@@ -2,7 +2,7 @@
 ------------
 
 1. [Set a custom pool for a template](https://github.com/kimchi-project/kimchi/issues/206) (templates)
-    * (Royce) [PATCHv3 0/8] Template storage customization
+    * (Royce) [PATCHv4 0/8] Template storage customization
     * (xd) Allow a user editing a template to specify a custom storage pool
 
 1. [Create with streamed Internet ISO by selecting distro/version](https://github.com/kimchi-project/kimchi/issues/207) (templates)
