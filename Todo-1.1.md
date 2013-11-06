@@ -26,7 +26,7 @@
 
 1. [Local ISO discovery](https://github.com/kimchi-project/kimchi/issues/209) (templates)
     * (Royce) Deep scan
-        * [RFC][PATCH 0/7] Deep scan support
+        * [PATCHv3 0/4] Deep scan support
 
 1. [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
     * (hlw) Design UI for a Host tab including:
