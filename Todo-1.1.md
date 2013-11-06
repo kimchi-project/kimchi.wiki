@@ -19,7 +19,7 @@
     * (yxh) Basic management UI
     * (xd) [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
         
-1. [Create a template with streamed Internet ISO by entering custom URL](https://github.com/kimchi-project/kimchi/issues/208) (templates)
+1. (COMPLETE) [Create a template with streamed Internet ISO by entering custom URL](https://github.com/kimchi-project/kimchi/issues/208) (templates)
     * (Aline) Remote ISO OS detection
         * [PATCH 0/3 V3] isoinfo: Probe information from remote ISO file
     * (xd) Enable UI flows for ISO streaming
