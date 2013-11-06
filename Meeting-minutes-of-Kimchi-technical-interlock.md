@@ -1,24 +1,19 @@
-# 11-06-2013
+# Date: 11-06-2013
 
-## Attendee: Shaohe Feng,  Hongliang Wang,  Meina Zhou, Wenruo Lv(Royce), Huo Yuxin,  Shu Ming
-## Recorder: Shu Ming
-## Venue: 51358@Ring building
+ Attendee: Shaohe Feng,  Hongliang Wang,  Meina Zhou, Wenruo Lv(Royce), Huo Yuxin,  Shu Ming
+ Recorder: Shu Ming
+ Venue: 51358@Ring building
 
-I) Reviewed the Debugreports REST API, GET and POST method, downloading the report files
+ I) Reviewed the Debugreports REST API, GET and POST method, downloading the report files
    Two implementation on the interfaces to download the report files were discussed.
    1) The sub-resource of the debug report
    2) A static directory to download the report files.
-   
-    From the perspective of future authorization, the sub-resource is better to control the client's permission to download the report files based on resources.  
-    The static directory way relys on the Cherrpy to restrict the report file downloading.
-
-   
+    From the perspective of future authorization, the sub-resource is better to control the client's permission to download the report files based on resources. The static directory way rely on the Cherrpy to restrict the report file downloading.
+  
 II) Reviewed the XML way to configure the tab pages based on roles.
-    Meina proposed a configuration file to associate the roles with tab pages.  Also, Shu Ming pointed out that REST API will also have role based restriction.
-    Hongliang proposed to use an additional configuration file to loink the tab pages, roles and REST APIs
+    Meina proposed a configuration file to associate the roles with tab pages.  Also, Shu Ming pointed out that REST API will also have role based restriction.  Hongliang proposed to use an additional configuration file to link the tab pages, roles and REST APIs
 
 III) Host network configuration patch series need review
-
 
 AI-1) Hongliang started to work on the UI for Debugreports
 AI-2) Wenruo will review the Host network configuration patch series
