@@ -5,7 +5,7 @@
     * (Royce) [PATCHv4 0/8] Template storage customization
     * (xd) Allow a user editing a template to specify a custom storage pool
 
-1. [Create with streamed Internet ISO by selecting distro/version](https://github.com/kimchi-project/kimchi/issues/207) (templates)
+1. (COMPLETE) [Create with streamed Internet ISO by selecting distro/version](https://github.com/kimchi-project/kimchi/issues/207) (templates)
     * (Aline) Libvirt workaround
     * (Sheldon) API to list known iso templates
         * [PATCH V2 0/5] support distros 
