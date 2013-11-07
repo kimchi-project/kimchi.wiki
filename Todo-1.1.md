@@ -4,6 +4,7 @@
 1. [Set a custom pool for a template](https://github.com/kimchi-project/kimchi/issues/206) (templates)
     * (Royce) [PATCHv4 0/8] Template storage customization
     * (xd) Allow a user editing a template to specify a custom storage pool
+    * [PATCHv5 0/8] Template storage customization
 
 1. (COMPLETE) [Create with streamed Internet ISO by selecting distro/version](https://github.com/kimchi-project/kimchi/issues/207) (templates)
     * (Aline) Libvirt workaround
@@ -18,6 +19,7 @@
         * [PATCH 0/6] support network
     * (yxh) Basic management UI
     * (xd) [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
+    * [PATCH 00/15] integrate all networking patches into one patch set
         
 1. (COMPLETE) [Create a template with streamed Internet ISO by entering custom URL](https://github.com/kimchi-project/kimchi/issues/208) (templates)
     * (Aline) Remote ISO OS detection
@@ -27,6 +29,7 @@
 1. [Local ISO discovery](https://github.com/kimchi-project/kimchi/issues/209) (templates)
     * (Royce) Deep scan
         * [PATCHv3 0/4] Deep scan support
+    * [PATCHv2 0/4] Deep scan support 
 
 1. [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
     * (hlw) Design UI for a Host tab including:
@@ -38,18 +41,22 @@
     * (Ming) backedn for Host Monitor:
         * Debug Report
     * (new1) REST API for collecting Statistics
-        * CPU utilization, Memory usage and swap, Network devices and bandwidth,
+        * CPU utilization, Memory usage and swap, Network devices and bandwidth
+    * [PATCH] UI: Host Monitoring
 
 1. [Debug Reports](https://github.com/kimchi-project/kimchi/issues/210) (host)
     * (sming) Backend and REST API to retrieve a Debug Report 
     * (hlw) UI to request a Debug Report
+    * [PATCH V11 0/5] Debug Reports
 
 1. [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
     * (agl) Dynamically extend REST API by adding python files to a plugins directory
     * (mnz) Dynamically add tabs to the UI by adding new files to the UI
+    * [PATCH V3 0/9] Make the tabs auto-generate by create files in pages/tabs
 
 1. [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
     * (Royce) support vm rename
+    * [PATCH 0/5] vm-rename support
 
 1. [NFS Pool](https://github.com/kimchi-project/kimchi/issues/216) :New Storage Pool based on NFS (storage)
     * (pradeep)  Backend and API for creating NFS storage pools
