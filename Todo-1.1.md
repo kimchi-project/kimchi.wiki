@@ -61,6 +61,7 @@
 1. [NFS Pool](https://github.com/kimchi-project/kimchi/issues/216) :New Storage Pool based on NFS (storage)
     * (pradeep)  Backend and API for creating NFS storage pools
     * (Pradeep) UI enhancements to create an NFS storage pool
+    * [PATCH V2] StoragePool: NFS Pool
 
 1.1 Sprint 2
 ------------
