@@ -47,7 +47,7 @@
 1. [Debug Reports](https://github.com/kimchi-project/kimchi/issues/210) (host)
     * (sming) Backend and REST API to retrieve a Debug Report 
     * (hlw) UI to request a Debug Report
-    * [PATCH V11 0/5] Debug Reports
+    * [PATCH V13 0/5] Debug Reports
 
 1. [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
     * (agl) Dynamically extend REST API by adding python files to a plugins directory
