@@ -1,5 +1,4 @@
-### TODO
-## Phrase I: Simple authentication
+## Phrase I: Simple authentication (Done)
    Authentication supported by logging in the Kimchi with user and user password from the client.  And the client is authenticated with the user.
 
 ## Phrase II: Role based authorization
