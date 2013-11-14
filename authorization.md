@@ -5,4 +5,4 @@
     Two role will be defined.  One is the administrator role and the other is the normal user.  The administrator can do everything including VM lifecycle management, network and storage lifecycle management.  The normal user can only view, start and stop the VM assigned to him
 
 ## Phrase III: More refined operations can be granted to the roles by the administrator.  
-    We can define the operations into various groups. And one role can be granted one or more permission of a operation group
+    All of the operations can be defined into various groups. And one role can be granted one or more permissions with operation groups
