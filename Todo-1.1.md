@@ -103,7 +103,7 @@
     * Implement UI
 
 1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17) (framework)
-    * [refactor exception [release 1.1]](https://github.com/kimchi-project/kimchi/wiki/refactor-exception-%5Brelease-1.1%5D)
+    * (Aline)[refactor exception [release 1.1]](https://github.com/kimchi-project/kimchi/wiki/refactor-exception-%5Brelease-1.1%5D)
     * (HLW) Update UI to make use of enriched responses
         * [PATCH] Issue #17: The messageField Should Show More Failed Info
 
