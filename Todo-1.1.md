@@ -36,8 +36,8 @@
         * Actions: Update, Reboot, Debug Report, etc.
         * Statistics: CPU, Memory, Network and Disk I/O
     * (Sheldon) backedn for Host Monitor:
-        * Actions: Update, Reboot, etc.
-        * Statistics: CPU, Memory, Network and Disk I/O
+        * （pvital）Actions: Update, Reboot, etc.
+        * (Sheldon)Statistics: CPU, Memory, Network and Disk I/O
     * (Ming) backedn for Host Monitor:
         * Debug Report
     * (new1) REST API for collecting Statistics
