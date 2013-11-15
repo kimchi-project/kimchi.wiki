@@ -1,7 +1,7 @@
 1.1 Sprint 1
 ------------
 
-1. [Set a custom pool for a template](https://github.com/kimchi-project/kimchi/issues/206) (templates)
+1. (COMPLETE) [Set a custom pool for a template](https://github.com/kimchi-project/kimchi/issues/206) (templates)
     * (Royce) [PATCHv4 0/8] Template storage customization
     * (xd) Allow a user editing a template to specify a custom storage pool
     * [PATCHv5 0/8] Template storage customization
@@ -26,7 +26,7 @@
         * [PATCH 0/3 V3] isoinfo: Probe information from remote ISO file
     * (xd) Enable UI flows for ISO streaming
 
-1. [Local ISO discovery](https://github.com/kimchi-project/kimchi/issues/209) (templates)
+1. (COMPLETE) [Local ISO discovery](https://github.com/kimchi-project/kimchi/issues/209) (templates)
     * (Royce) Deep scan
         * [PATCHv3 0/4] Deep scan support
     * [PATCHv2 0/4] Deep scan support 
