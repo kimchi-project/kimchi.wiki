@@ -47,6 +47,7 @@ such as we want to delete b.
     * get b's descendants c,d,e,f and g
 * lookup- get the detail of a VM snapshot.  
 * revert- revert to a certain shapshot.    
+
 #### extension REST API
 * merge- 
 
