@@ -44,7 +44,7 @@
         * CPU utilization, Memory usage and swap, Network devices and bandwidth
     * [PATCH] UI: Host Monitoring
 
-1. [Debug Reports](https://github.com/kimchi-project/kimchi/issues/210) (host)
+1. (COMPLETE) [Debug Reports](https://github.com/kimchi-project/kimchi/issues/210) (host)
     * (sming) Backend and REST API to retrieve a Debug Report 
     * (hlw) UI to request a Debug Report
     * [PATCH V13 0/5] Debug Reports
