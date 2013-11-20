@@ -122,3 +122,4 @@
     * (TBD) [Spice support in backend and UI](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
 
 1. Authorization Phrase I:  Two roles at least, super user and non super user
+    * Back end (Shu Ming)
