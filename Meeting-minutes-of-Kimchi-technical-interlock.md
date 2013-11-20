@@ -8,6 +8,7 @@ Venue: 51352RM@Ring building
 2) "GET /debugreports" should be authenticated as the same as the other collections like "GET /vms" &etc. Ming and Hongliang
 
 3) Storage servers probe RFC was discussed
+
    3-1) Is it necessary to have "POST /storageservers"?
       * POST method can be helpful to save the server name typed by the user and then list the server name automatically when the user try to reuse the server to add another storagepool  Dexin and Ming
       * GET /storageservers will return all of the storage servers typed and used by the user. The client will feel confusing for the returned storage server list, if it is all availables to the client?. Yuxin
