@@ -8,11 +8,11 @@ Venue: 51352RM@Ring building
 2) "GET /debugreports" should be authenticated as the same as the other collections like "GET /vms" &etc. Ming and Hongliang
 
 3) Storage servers probe RFC was discussed
-   1) Is it necessary to have "POST /storageservers"?
+   3-1) Is it necessary to have "POST /storageservers"?
       * POST method can be helpful to save the server name typed by the user and then list the server name automatically when the user try to reuse the server to add another storagepool  Dexin and Ming
       * GET /storageservers will return all of the storage servers typed and used by the user. The client will feel confusing for the returned storage server list, if it is all availables to the client?. Yuxin
      
-   2) GET /storageservers/host
+   3-2) GET /storageservers/host
       * In the backend, the result of GET method should be refreshed after previous GET method's time passed 30 seconds Wenruo
       * What does "GET /storageservers" mean to the user? Does the URI list all the used servers?  Should a filter be added to "GET /storageservers"?  Yuxin,Dexin, Wenruo
       * URI /storageservers/host/nfs vs URI /storageservers/nfs/host  Ming and Wenruo
