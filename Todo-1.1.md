@@ -13,13 +13,8 @@
     * (xd) UI to create a template from a known network iso
         * [PATCH] Create templates by shallow scan and os_distro&os_version
 
-1. [Create guest network](https://github.com/kimchi-project/kimchi/issues/212)
-    * (yxh) Private or Physical network: NAT or bridged 
-    * (Sheldon) REST API for GET, POST, PUT 
-        * [PATCH 0/6] support network
-    * (yxh) Basic management UI
-    * (xd) [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
-    * [PATCH 00/15] integrate all networking patches into one patch set
+1. (COMPLETE) Basic interface support
+    * (Sheldon) Backend support
         
 1. (COMPLETE) [Create a template with streamed Internet ISO by entering custom URL](https://github.com/kimchi-project/kimchi/issues/208) (templates)
     * (Aline) Remote ISO OS detection
@@ -31,48 +26,60 @@
         * [PATCHv3 0/4] Deep scan support
     * [PATCHv2 0/4] Deep scan support 
 
-1. [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
-    * (hlw) Design UI for a Host tab including:
-        * Actions: Update, Reboot, Debug Report, etc.
-        * Statistics: CPU, Memory, Network and Disk I/O
-    * (Sheldon) backedn for Host Monitor:
-        * （pvital）Actions: Update, Reboot, etc.
-        * (Sheldon)Statistics: CPU, Memory, Network and Disk I/O
-    * (Ming) backedn for Host Monitor:
-        * Debug Report
-    * (new1) REST API for collecting Statistics
-        * CPU utilization, Memory usage and swap, Network devices and bandwidth
-    * [PATCH] UI: Host Monitoring
+1. (COMPLETE) [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
+    * (Sheldon) Backend for Host Monitor:
+        *  (Sheldon) Statistics: CPU
 
 1. (COMPLETE) [Debug Reports](https://github.com/kimchi-project/kimchi/issues/210) (host)
     * (sming) Backend and REST API to retrieve a Debug Report 
     * (hlw) UI to request a Debug Report
     * [PATCH V13 0/5] Debug Reports
 
-1. [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
-    * (agl) Dynamically extend REST API by adding python files to a plugins directory
-    * (mnz) Dynamically add tabs to the UI by adding new files to the UI
-    * [PATCH V3 0/9] Make the tabs auto-generate by create files in pages/tabs
-
-1. [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
-    * (Royce) support vm rename
-    * [PATCH 0/5] vm-rename support
-
-1. [NFS Pool](https://github.com/kimchi-project/kimchi/issues/216) :New Storage Pool based on NFS (storage)
-    * (pradeep)  Backend and API for creating NFS storage pools
-    * (Pradeep) UI enhancements to create an NFS storage pool
-    * [PATCH V2] StoragePool: NFS Pool
-
 1.1 Sprint 2
 ------------
 
-1. Storage: Storage Pool based on NFS (storage)
-    * Handle stuck NFS mount points
+1. [Network support](https://github.com/kimchi-project/kimchi/issues/212)
+    * (yxh) Private or Physical network: NAT or bridged 
+    * (yxh) Basic management UI
+    * (Sheldon) Backend for basic network support
+        * [PATCH 0/6] support network
+    * (xd) [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
+    * [PATCH 00/15] integrate all networking patches into one patch set
+
+1. [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
+    * (hlw) Design UI for a Host tab including:
+        * Actions: Update, Reboot, Debug Report, etc.
+        * Statistics: CPU, Memory, Network and Disk I/O
+        * UI to initiate reboot and wait for server to restart
+        * UI to initiate shutdown and display a message that server is shutting down
+        * [PATCH] UI: Host Monitoring
+    * Backend for Host Monitor:
+        * (abotega）Backend and API to initiate shutdown and reboot
+        * (Sheldon) Statistics: Memory, Network and Disk I/O
+            * [PATCH V2 0/3] get host memory consumption
+            * [PATCH 0/3] host net throughput support
+            * [PATCH 0/3] host disk io throughput support
+
+1. [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
+    * (mark) Dynamically extend REST API by adding python files to a plugins directory
+        * [PATCH 1/2] Add a plugin mechanism for Kimchi server
+    * (mnz) Dynamically add tabs to the UI by adding new files to the UI
+        * [PATCH V3 0/9] Make the tabs auto-generate by create files in pages/tabs
+
+1. [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
+    * (Royce) support vm rename
+        * [PATCHv4 0/5] vm-rename support
+
+1. [NFS Pool](https://github.com/kimchi-project/kimchi/issues/216) :New Storage Pool based on NFS (storage)
+    * (pradeep) Backend and API for creating NFS storage pools
+    * (pradeep) UI enhancements to create an NFS storage pool
+        * [PATCH V6] NFS Pool
     
 1. Storage: New Storage Pool based on local disk (storage)
     * (danielhb) Discover unused local disks
     * (danielhb) REST API to represent available local storage
     * (danielhb) Backend logic to create a new storage pool given an unused disk
+        * [PATCHv2 0/2] StoragePool: local disk backend
     * (mnz) UI enhancements to create a storage pool from unused local disk
 
 1. Add new yum repository (from ISO and from URL) (host)
@@ -111,15 +118,7 @@
     * REST API to show current CD and allow detach and attach of another ISO Volume
     * UI: Show currently attached CDROM Storage Vol
     * UI: In edit VM, allow user to attach/detach a CDROM device
-    
-1. host: shutdown/reboot (host)
-    * (abotega) Backend and API to initiate shutdown and reboot
-    * UI to initiate reboot and wait for server to restart
-    * UI to initiate shutdown and display a message that server is shutting down
 
 1. [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) (guests) 
-    * (TBD) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
-    * (TBD) [Spice support in backend and UI](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
-
-1. Authorization Phrase I:  Two roles at least, super user and non super user
-    * Back end (Shu Ming)
+    * (approc) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
+    * (approc) [Spice support in backend and UI](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
