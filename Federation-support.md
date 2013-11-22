@@ -1,0 +1,1 @@
+We need a way to federate Kimchi servers less than 10 into a single web page.  And the administrator can be redirected to another Kimchi server from the Kimchi web page.
