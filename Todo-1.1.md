@@ -66,7 +66,7 @@
     * (mnz) Dynamically add tabs to the UI by adding new files to the UI
         * [PATCH V3 0/9] Make the tabs auto-generate by create files in pages/tabs
 
-1. [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
+1. (COMPLETE) [VM edit](https://github.com/kimchi-project/kimchi/issues/213)  (guest)
     * (Royce) support vm rename
         * [PATCHv4 0/5] vm-rename support
 
