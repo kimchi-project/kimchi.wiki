@@ -1,3 +1,20 @@
+# Date: 2013-11-27
+Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina,  Shu Ming
+Venue: 51352RM@Ring building
+
+1) Introduction the history data view proposal by Shu Ming and Yuxin added comments that ISO got standard of time range format
+ 
+2) Hongliang was concerned about the new two tasks added to Sprint 2, Software update (host) and 
+   Add new   yum repository (from ISO and from URL) (host).  Need more comments to make the schedule for  
+   them
+
+3) Power plugin and power host management for Kimchi.  Do we have a clear scope what is power platform 
+  specific host management?  
+
+4) Yuxing asked more code review for network patch and Shu ming will take the acttion 
+
+AI-1) Shu Ming will take review and test network patch
+
 # Date: 2013-11-20
 Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina, Ding Xing, Shu Ming, Lv Wenruo, Wu Dexin, Feng Shaohe
 Venue: 51352RM@Ring building
