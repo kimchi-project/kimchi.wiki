@@ -13,7 +13,7 @@
 1. migrate to remote system
 1. add dynamic resources
 1. Convert another hypervisor's image
-
+1. Discover available storage server targets
 
 **Templates**  
 
