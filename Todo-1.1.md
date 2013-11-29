@@ -60,7 +60,7 @@
             * [PATCH 0/3] host net throughput support
             * [PATCH 0/3] host disk io throughput support
 
-1. [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
+1. (COMPLETE) [Add extension interface for Advanced host config](https://github.com/kimchi-project/kimchi/issues/211)  (host)
     * (mark) Dynamically extend REST API by adding python files to a plugins directory
         * [PATCH 1/2] Add a plugin mechanism for Kimchi server
     * (mnz) Dynamically add tabs to the UI by adding new files to the UI
