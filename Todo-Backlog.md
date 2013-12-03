@@ -27,6 +27,8 @@
 1. Search/Sort/Filter/tag resources
 1. [History data view](https://github.com/kimchi-project/kimchi/wiki/Histroy-data-view)
 1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
+1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)
 
 **Network**  
 
