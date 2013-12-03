@@ -38,7 +38,7 @@
 1.1 Sprint 2
 ------------
 
-1. [Network support](https://github.com/kimchi-project/kimchi/issues/212)
+1. (COMPLETE) [Network support](https://github.com/kimchi-project/kimchi/issues/212)
     * (yxh) Private or Physical network: NAT or bridged 
     * (yxh) Basic management UI
     * (Sheldon) Backend for basic network support
