@@ -72,7 +72,7 @@
     * (hlw) Enable UI
         * [PATCH v3] VM Edit UI
 
-1. [NFS Pool](https://github.com/kimchi-project/kimchi/issues/216) :New Storage Pool based on NFS (storage)
+1. (COMPLETE) [NFS Pool](https://github.com/kimchi-project/kimchi/issues/216) :New Storage Pool based on NFS (storage)
     * (pradeep) Backend and API for creating NFS storage pools
     * (pradeep) UI enhancements to create an NFS storage pool
         * [PATCH V6] NFS Pool
