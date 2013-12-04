@@ -1,6 +1,25 @@
+# Date: 2013-12-04
+Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng ShaoheShaohe, Lv Wenruo
+Venue: 51352RM@Ring building
+Recorder: Shu Ming
+
+1) Network management API
+   *) Network customization for the VM template.  The VM template can be customized with a specific network established. We can list all the available network in the process of VM template creation.  Also, a new network can be created in the creating process of the VM template
+   *) Network attachment and detachment for the VM.  All the VMs created from one template will attached to the same network and the user may want to move the vm to another network
+
+2) Two usage scenario VM snapshot 
+   *) Host management shutdown and restart need to keep VM state and after the host come back to live, all the VMs in the host should be restored to the state saved
+   *) Snapshoting the disk state and VM can be rollback to the former state.  By this way, the VM can abandon all the intermediate changes between. 
+
+3) Security control
+   *) LDAP and AD only save the user ID and password information. All of the permission control information should be stored in Kimchi
+   *) Single sign on support on Kimchi
+
+
 # Date: 2013-11-27
 Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina,  Shu Ming
 Venue: 51352RM@Ring building
+Recorder: Shu Ming
 
 1) Introduction the history data view proposal by Shu Ming and Yuxin added comments that ISO got standard of time range format
  
@@ -18,6 +37,7 @@ AI-1) Shu Ming will take review and test network patch
 # Date: 2013-11-20
 Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina, Ding Xing, Shu Ming, Lv Wenruo, Wu Dexin, Feng Shaohe
 Venue: 51352RM@Ring building
+Recorder: Shu Ming
 
 1) Chinese translation of "isolated network" and "NAT" were discussed.  Yuxin
    * "NAT" should not be translated, "isolated work" should be "隔离网络" or "私有网络".
