@@ -92,7 +92,9 @@
 1. Software update (host)
     * (pvital) REST API to get a list of updates and to approve all updates
     * (hlw) UI to install all updates
-    
+
+1.1 Sprint 3
+------------
 1. Restructure Backend model (framework)
     * (alinefm) Eliminate redundancy and make improvements
 
@@ -101,8 +103,6 @@
     * (pvital) openSUSE
     * debian
 
-1.1 Sprint 3
-------------
 1. Add list view (framework)
     * (yxh)Create jQueryUI objects for UI elements. Use them.
 
