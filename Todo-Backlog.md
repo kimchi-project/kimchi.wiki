@@ -1,5 +1,12 @@
 **Guests** 
 
+1. Manage VM CDROM device (guests)
+    * REST API to show current CD and allow detach and attach of another ISO Volume
+    * UI: Show currently attached CDROM Storage Vol
+    * UI: In edit VM, allow user to attach/detach a CDROM device
+1. [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) (guests) 
+    * (approc) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
+    * (approc) [Spice support in backend and UI](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
 1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) - [issue 63](https://github.com/kimchi-project/kimchi/issues/63)
 1. (sheldon)Snapshots
   * take a snapshot
@@ -22,6 +29,18 @@
 
 **Framework**  
 
+1. Restructure Backend model (framework)
+    * (alinefm) Eliminate redundancy and make improvements
+1. Add list view (framework)
+    * (yxh)Create jQueryUI objects for UI elements. Use them.
+1. [Improved error feedback](https://github.com/kimchi-project/kimchi/issues/17) (framework)
+    * (alinefm) [refactor exception [release 1.1]](https://github.com/kimchi-project/kimchi/wiki/refactor-exception-%5Brelease-1.1%5D)
+    * (HLW) Update UI to make use of enriched responses
+        * [PATCH] Issue #17: The messageField Should Show More Failed Info
+1. Packaging
+    * (aglitke) Fedora
+    * (pvital) openSUSE
+    * debian
 1. [Authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
 1. Improve Mobile device support
 1. Search/Sort/Filter/tag resources
@@ -44,6 +63,17 @@
 
 **Host**  
 
+1. Add new yum repository (from ISO and from URL) (host)
+    * (pvital) REST API to manage software repositories (yum and deb)
+    * (pvital) Backend to add repository from local iso image
+    * (hlw) UI to manage software repositories (linked from host tab)
+1. Software update (host)
+    * (pvital) REST API to get a list of updates and to approve all updates
+    * (hlw) UI to install all updates
+1. node: energy management policy (host)
+    * Identify common command line tool that implements simple energy policy management
+    * Extend REST API to allow user to choose a profile
+    * Implement UI
 1. hardware report
 1. backup configuration
 1. AJAX shell
