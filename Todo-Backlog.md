@@ -60,6 +60,9 @@
   * List
   * Delete
   * Resize
+1. Create a new FC libvirt storage pool                                            
+   * Allow for FC target specification.                                          
+   * Associate the target with a storage pool.         
 
 **Host**  
 
