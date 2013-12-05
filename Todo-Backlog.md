@@ -52,6 +52,12 @@
 **Network**  
 
 1. static and dynamic config of host devices
+1. Basic NIC configuration                                                                            
+    * Once NIC is selected, allows for configuration of its IP, Netmask, Gateway and DNS.
+1. Bridges VLAN tagging
+    * Manage VLAN tags association to bridges.
+1. VLAN tags to guests
+    * Allow guests to leverage VLAN tags associated to bridges they are attached to. 
 
 **Storage**  
 
@@ -77,6 +83,11 @@
     * Identify common command line tool that implements simple energy policy management
     * Extend REST API to allow user to choose a profile
     * Implement UI
+1. Visualize, filter H/W events from sosreport                                     
+    Bring up a list of all logged events ordered by time and severity.          
+    Allows for further filtering of these events, either by severity type, or range of time.
+    Modify the view, according to the query result.                             
+    Allow for the selection of multiple events (or all), and produce a single file, to be downloaded.
 1. hardware report
 1. backup configuration
 1. AJAX shell
