@@ -34,12 +34,20 @@
 | Change language at login      |        |           |              |               | 
 | **VM Templates**|
 | New template from local path  |        |           |              |               |
-| New template from remote URL  | (not supported)       |           |              |               |
+| New template from remote URL  | (disabled)|        |              |               |
 | Shallow scan choose file      |        |           |              |               |
 | Shallow scan choose link      |        |           |              |               |
 | Deep scan                     |        |           |              |               |
 | Update template (all fields)  |        |           |              |               |
 | Delete template               |        |           |              |               |
+| **Host Managment** |
+| Host information              |        |           |              |               |
+| CPU Usage display             |        |           |              |               |
+| Memory Usage display          |        |           |              |               |
+| Network bandwidth display     |        |           |              |               |
+| Disk bandwidth display        |        |           |              |               |
+| Reboot / Shutdown             |        |           |              |               |
+| Debug Reports                 |        |           |              | (disabled)    |
 | **VM lifecycle** |
 | Create VM                     |        |           |              |               |
 | Start VM                      |        |           |              |               |
@@ -50,10 +58,10 @@
 | VNC                           |        |           |              |               |
 | CPU Usage display             |        |           |              |               |
 | Network bandwidth display     |        |           |              |               |
-| Storage bandwidth display     |        |           |              |               |
+| Disk bandwidth display        |        |           |              |               |
 | **Storage UI** |
-| Deactivate/Activate pool |     |           |              |               |
+| Deactivate/Activate pool      |          |           |              |               |
 | View volumes for a pool       |          |           |              |               |
-| Create a new dir pool             |          |           |              |               |
-| Create a new nfs pool             |          |           |              |               |
+| Create a new dir pool         |          |           |              |               |
+| Create a new nfs pool         |          |           |              |               |
 | Delete a pool                 |          |           |              |               |
