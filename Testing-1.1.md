@@ -13,6 +13,7 @@
 1.1 Release Text Matrix
 =======================
 
+Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, etc.
 
 | Item                          | RHEL 6.5 | Fedora 19 | Ubuntu 13.10 | openSUSE 13.1 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
