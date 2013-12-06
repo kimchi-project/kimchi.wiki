@@ -46,7 +46,7 @@
     * (xd) [Set custom virtual network for template](https://github.com/kimchi-project/kimchi/wiki/Create-guest-network#set-a-custom-network-for-a-template)
     * [PATCH 00/15] integrate all networking patches into one patch set
 
-1. [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
+1. (COMPLETE) [Basic host management](https://github.com/kimchi-project/kimchi/issues/96) (host)
     * (hlw) Design UI for a Host tab including:
         * Actions: Update, Reboot, Debug Report, etc.
         * Statistics: CPU, Memory, Network and Disk I/O
