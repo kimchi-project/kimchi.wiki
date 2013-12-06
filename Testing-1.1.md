@@ -10,7 +10,7 @@
 }
 </style>
 
-1.0 Release Text Matrix
+1.1 Release Text Matrix
 =======================
 
 
@@ -32,15 +32,7 @@
 | Authenticate over HTTPS       |        |           |              |               |
 | Authenticate as root          |        |           |              |               |
 | Change language at login      |        |           |              |               | 
-| **VM Templates**|
-| New template from local path  |        |           |              |               |
-| New template from remote URL  | (disabled)|        |              |               |
-| Shallow scan choose file      |        |           |              |               |
-| Shallow scan choose link      |        |           |              |               |
-| Deep scan                     |        |           |              |               |
-| Update template (all fields)  |        |           |              |               |
-| Delete template               |        |           |              |               |
-| **Host Managment** |
+| **Host Tab** |
 | Host information              |        |           |              |               |
 | CPU Usage display             |        |           |              |               |
 | Memory Usage display          |        |           |              |               |
@@ -48,7 +40,7 @@
 | Disk bandwidth display        |        |           |              |               |
 | Reboot / Shutdown             |        |           |              |               |
 | Debug Reports                 |        |           |              | (disabled)    |
-| **VM lifecycle** |
+| **Guests Tab** |
 | Create VM                     |        |           |              |               |
 | Start VM                      |        |           |              |               |
 | Stop VM                       |        |           |              |               |
@@ -59,9 +51,23 @@
 | CPU Usage display             |        |           |              |               |
 | Network bandwidth display     |        |           |              |               |
 | Disk bandwidth display        |        |           |              |               |
-| **Storage UI** |
+| **Templates Tab**|
+| New template from local path  |        |           |              |               |
+| New template from remote URL  | (disabled)|        |              |               |
+| Shallow scan choose file      |        |           |              |               |
+| Shallow scan choose link      |        |           |              |               |
+| Deep scan                     |        |           |              |               |
+| Update template (all fields)  |        |           |              |               |
+| Delete template               |        |           |              |               |
+| **Storage Tab** |
 | Deactivate/Activate pool      |          |           |              |               |
 | View volumes for a pool       |          |           |              |               |
 | Create a new dir pool         |          |           |              |               |
 | Create a new nfs pool         |          |           |              |               |
 | Delete a pool                 |          |           |              |               |
+| **Network Tab** |
+| Create new bridged network      |          |           |              |               |
+| Create new isolated network     |          |           |              |               |
+| Create new NAT network          |          |           |              |               |
+| Deactivate/Activate network     |          |           |              |               |
+| Delete network                  |          |           |              |               |
