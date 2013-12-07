@@ -26,7 +26,7 @@ Three types of configuration update of VM can occur:
 ###  Editable sub resources of guest
 Sub resources can be classified to be function targeted or performance targeted. Performance targeted ones can be put in a single tunning tab.  
 1.Guest metadata/config:
-* Guest name
+* Guest name(done)
 * boot order
 * host name
 * autostart configuration  
