@@ -8,16 +8,13 @@
     * (approc) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
     * (approc) [Spice support in backend and UI](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo)
 1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) - [issue 63](https://github.com/kimchi-project/kimchi/issues/63)
-1. (sheldon)Snapshots
+1. (sheldon)[Snapshots](https://github.com/kimchi-project/kimchi/wiki/snapshot)
   * take a snapshot
   * restore a snapshot
   * manage snapshots (edit, update, delete)
 1. Clone
 1. Resize lun
-1. KPIs
-  * [display storage usage](https://github.com/kimchi-project/kimchi/issues/12)
-  * [display memory usage](https://github.com/kimchi-project/kimchi/issues/13)
-1. migrate to remote system
+1. [migrate to remote system](https://github.com/kimchi-project/kimchi/wiki/Live-migration)
 1. add dynamic resources
 1. Convert another hypervisor's image
 1. Discover available storage server targets
