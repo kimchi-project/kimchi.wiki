@@ -29,10 +29,10 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | make rpm from dist tarball    |          |           |              |               |               |
 | service kimchid start         |          |           |              |               |               |
 | **Authentication** |
-| Authenticate over HTTP        |        |           |              |               |               |
-| Authenticate over HTTPS       |        |           |              |               |               |
-| Authenticate as root          |        |           |              |               |               |
-| Change language at login      |        |           |              |               |               |
+| Authenticate over HTTP        |        |           |              |               |      PASS        |
+| Authenticate over HTTPS       |        |           |              |               |      PASS         |
+| Authenticate as root          |        |           |              |               |      PASS         |
+| Change language at login      |        |           |              |               |      PASS         |
 | Logout                        |        |           |              |               |    [issue248](https://github.com/kimchi-project/kimchi/issues/248)           |
 | **Host Tab** |
 | Host information              |        |           |              |               |               |
@@ -48,19 +48,19 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Stop VM                       |        |           |              |               |               |
 | Delete VM                     |        |           |              |               |               |
 | Edit VM                       |        |           |              |               |               |
-| Screenshot                    |        |           |              |               |               |
-| VNC                           |        |           |              |               |               |
-| CPU Usage display             |        |           |              |               |               |
+| Screenshot                    |        |           |              |               |      PASS         |
+| VNC                           |        |           |              |               |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
+| CPU Usage display             |        |           |              |               |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
 | Network bandwidth display     |        |           |              |               |               |
 | Disk bandwidth display        |        |           |              |               |               |
 | **Templates Tab**|
-| New template from local path  |        |           |              |               |               |
-| New template from remote URL  | (disabled)|        |              |               |               |
-| Shallow scan choose file      |        |           |              |               |               |
+| New template from local path  |        |           |              |               |    PASS           |
+| New template from remote URL  | (disabled)|        |              |               |    PASS            |
+| Shallow scan choose file      |        |           |              |               |   PASS            |
 | Shallow scan choose link      |        |           |              |               |               |
-| Deep scan                     |        |           |              |               |               |
-| Update template (all fields)  |        |           |              |               |               |
-| Delete template               |        |           |              |               |               |
+| Deep scan                     |        |           |              |               |   [issue253](https://github.com/kimchi-project/kimchi/issues/253)            |
+| Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
+| Delete template               |        |           |              |               |     PASS          |
 | **Storage Tab** |
 | Deactivate/Activate pool      |          |           |              |               |               |
 | View volumes for a pool       |          |           |              |               |               |
