@@ -35,11 +35,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Change language at login      |        |           |              |               |      PASS         |
 | Logout                        |        |           |              |               |    [issue248](https://github.com/kimchi-project/kimchi/issues/248)           |
 | **Host Tab** |
-| Host information              |        |           |              |               |               |
-| CPU Usage display             |        |           |              |               |               |
-| Memory Usage display          |        |           |              |               |               |
-| Network bandwidth display     |        |           |              |               |               |
-| Disk bandwidth display        |        |           |              |               |               |
+| Host information              |        |           |              |               |   PASS            |
+| CPU Usage display             |        |           |              |               |    PASS           |
+| Memory Usage display          |        |           |              |               |    PASS           |
+| Network bandwidth display     |        |           |              |               |    PASS           |
+| Disk bandwidth display        |        |           |              |               |    PASS           |
 | Reboot / Shutdown             |        |           |              |               |               |
 | Debug Reports                 |        |           |              | (disabled)    |               |
 | **Guests Tab** |
