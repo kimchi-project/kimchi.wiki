@@ -51,8 +51,8 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Screenshot                    |        |           |              |               |      PASS         |
 | VNC                           |        |           |              |               |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
 | CPU Usage display             |        |           |              |               |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
-| Network bandwidth display     |        |           |              |               |               |
-| Disk bandwidth display        |        |           |              |               |               |
+| Network bandwidth display     |        |           |              |               |      PASS         |
+| Disk bandwidth display        |        |           |              |               |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
 | New template from local path  |        |           |              |               |    PASS           |
 | New template from remote URL  | (disabled)|        |              |               |    PASS            |
