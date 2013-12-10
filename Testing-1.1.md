@@ -44,10 +44,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Debug Reports                 |        |           |              | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
 | Create VM                     |        |           |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
-| Start VM                      |        |           |              |               |               |
-| Stop VM                       |        |           |              |               |               |
-| Delete VM                     |        |           |              |               |               |
-| Edit VM                       |        |           |              |               |               |
+| Start VM                      |        |           |              |               |     PASS          |
+| Stop VM                       |        |           |              |               |     PASS          |
+| Delete VM                     |        |           |              |               |     PASS          |
+| Restart VM                    |        |           |              |               |     PASS          |
+| Edit VM                       |        |           |              |               |     PASS          |
 | Screenshot                    |        |           |              |               |      PASS         |
 | VNC                           |        |           |              |               |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
 | CPU Usage display             |        |           |              |               |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
@@ -62,13 +63,13 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |        |           |              |               |     PASS          |
 | **Storage Tab** |
-| Deactivate/Activate pool      |          |           |              |               |               |
+| Deactivate/Activate pool      |          |           |              |               |     PASS          |
 | View volumes for a pool       |          |           |              |               |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
-| Create a new dir pool         |          |           |              |               |               |
-| Create a new nfs pool         |          |           |              |               |               |
-| Delete a pool                 |          |           |              |               |               |
+| Create a new dir pool         |          |           |              |               |    PASS           |
+| Create a new nfs pool         |          |           |              |               |    PASS           |
+| Delete a pool                 |          |           |              |               |     PASS          |
 | **Network Tab** |
-| Create new bridged network      |          |           |              |               |               |
+| Create new bridged network      |          |           |              |               |    PASS           |
 | Create new isolated network     |          |           |              |               |               |
 | Create new NAT network          |          |           |              |               |               |
 | Deactivate/Activate network     |          |           |              |               |               |
