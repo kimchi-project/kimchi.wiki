@@ -41,7 +41,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Network bandwidth display     |        |           |              |               |    PASS           |
 | Disk bandwidth display        |        |           |              |               |    PASS           |
 | Reboot / Shutdown             |        |           |              |               |               |
-| Debug Reports                 |        |           |              | (disabled)    |               |
+| Debug Reports                 |        |           |              | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
 | Create VM                     |        |           |              |               |               |
 | Start VM                      |        |           |              |               |               |
