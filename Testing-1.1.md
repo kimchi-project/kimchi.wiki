@@ -43,7 +43,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Reboot / Shutdown             |        |           |              |               |               |
 | Debug Reports                 |        |           |              | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
-| Create VM                     |        |           |              |               |               |
+| Create VM                     |        |           |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
 | Start VM                      |        |           |              |               |               |
 | Stop VM                       |        |           |              |               |               |
 | Delete VM                     |        |           |              |               |               |
