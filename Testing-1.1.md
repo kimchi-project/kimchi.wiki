@@ -63,7 +63,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Delete template               |        |           |              |               |     PASS          |
 | **Storage Tab** |
 | Deactivate/Activate pool      |          |           |              |               |               |
-| View volumes for a pool       |          |           |              |               |               |
+| View volumes for a pool       |          |           |              |               |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
 | Create a new dir pool         |          |           |              |               |               |
 | Create a new nfs pool         |          |           |              |               |               |
 | Delete a pool                 |          |           |              |               |               |
