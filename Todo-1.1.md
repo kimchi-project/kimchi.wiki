@@ -77,7 +77,7 @@
     * (pradeep) UI enhancements to create an NFS storage pool
         * [PATCH V6] NFS Pool
     
-1. Storage: New Storage Pool based on local disk (storage)
+1. (COMPLETE) Storage: New Storage Pool based on local disk (storage)
     * (danielhb) Discover unused local disks
     * (danielhb) REST API to represent available local storage
     * (danielhb) Backend logic to create a new storage pool given an unused disk
