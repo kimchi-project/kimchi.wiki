@@ -29,8 +29,8 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | make rpm from dist tarball    |          |           |              |               |               |
 | service kimchid start         |          |           |              |               |               |
 | **Authentication** |
-| Authenticate over HTTP        |        |           |              |               |      PASS        |
-| Authenticate over HTTPS       |        |           |              |               |      PASS         |
+| Authenticate over HTTP        |        |           |     PASS     |               |      PASS        |
+| Authenticate over HTTPS       |        |           |     PASS     |               |      PASS         |
 | Authenticate as root          |        |           |              |               |      PASS         |
 | Change language at login      |        |           |              |               |      PASS         |
 | Logout                        |        |           |              |               |    [issue248](https://github.com/kimchi-project/kimchi/issues/248)           |
