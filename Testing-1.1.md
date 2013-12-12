@@ -33,7 +33,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Authenticate over HTTPS       |        |           |     PASS     |               |      PASS         |
 | Authenticate as root          |        |           |              |               |      PASS         |
 | Change language at login      |        |           |              |               |      PASS         |
-| Logout                        |        |           |     PASS     |               |    [issue248](https://github.com/kimchi-project/kimchi/issues/248)           |
+| Logout                        |        |           |     PASS     |               |    PASS          |
 | **Host Tab** |
 | Host information              |        |           |              |               |   PASS            |
 | CPU Usage display             |        |           |              |               |    PASS           |
@@ -59,7 +59,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | New template from remote URL  | (disabled)|        |              |               |    PASS            |
 | Shallow scan choose file      |        |           |              |               |   PASS            |
 | Shallow scan choose link      |        |           |              |               |               |
-| Deep scan                     |        |           |              |               |   [issue253](https://github.com/kimchi-project/kimchi/issues/253)            |
+| Deep scan                     |        |           |              |               |   PASS            |
 | Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |        |           |              |               |     PASS          |
 | **Storage Tab** |
