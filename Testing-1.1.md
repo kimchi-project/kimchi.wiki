@@ -33,7 +33,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Authenticate over HTTPS       |        |           |     PASS     |               |      PASS         |
 | Authenticate as root          |        |           |              |               |      PASS         |
 | Change language at login      |        |           |              |               |      PASS         |
-| Logout                        |        |           |              |               |    [issue248](https://github.com/kimchi-project/kimchi/issues/248)           |
+| Logout                        |        |           |     PASS     |               |    [issue248](https://github.com/kimchi-project/kimchi/issues/248)           |
 | **Host Tab** |
 | Host information              |        |           |              |               |   PASS            |
 | CPU Usage display             |        |           |              |               |    PASS           |
