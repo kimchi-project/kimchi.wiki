@@ -18,10 +18,10 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Item                          | RHEL 6.5 | Fedora 19 | Ubuntu 13.10 | openSUSE 13.1 | Ubuntu 13.04  |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:-------------:|
 | **Build/Install**                                                                                   |
-| autogen                       |          |           |      PASS    |               |     PASS          |
-| make                          |          |           |      PASS    |               |     PASS          |
-| make check                    |          |           |              |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )         |
-| make rpm / make deb           |          |           |              |               |               |
+| autogen                       |          |           |      PASS    |               |     PASS      |
+| make                          |          |           |      PASS    |               |     PASS      |
+| make check                    |          |           |              |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
+| make rpm / make deb           |          |           |     PASS     |               |               |
 | rpm / deb install             |          |           |              |               |               |
 | autogen from dist tarball     |          |           |              |               |               |
 | make from dist tarball        |          |           |              |               |               |
