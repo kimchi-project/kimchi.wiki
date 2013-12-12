@@ -34,14 +34,14 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Authenticate as root          |        |           |              |               |      PASS         |
 | Change language at login      |        |           |              |               |      PASS         |
 | Logout                        |        |           |     PASS     |               |    PASS          |
-| **Host Tab** |
-| Host information              |        |           |              |               |   PASS            |
-| CPU Usage display             |        |           |              |               |    PASS           |
-| Memory Usage display          |        |           |              |               |    PASS           |
-| Network bandwidth display     |        |           |              |               |    PASS           |
-| Disk bandwidth display        |        |           |              |               |    PASS           |
-| Reboot / Shutdown             |        |           |              |               |               |
-| Debug Reports                 |        |           |              | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
+| **Host Tab** |[issues 272](https://github.com/kimchi-project/kimchi/issues/272)
+| Host information              |   ^    |           |              |               |   PASS            |
+| CPU Usage display             |   ^    |           |              |               |    PASS           |
+| Memory Usage display          |   ^    |           |              |               |    PASS           |
+| Network bandwidth display     |   ^    |           |              |               |    PASS           |
+| Disk bandwidth display        |   ^    |           |              |               |    PASS           |
+| Reboot / Shutdown             |   ^    |           |              |               |               |
+| Debug Reports                 |   ^    |           |              | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
 | Create VM                     |        |           |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
 | Start VM                      |        |           |              |               |     PASS          |
