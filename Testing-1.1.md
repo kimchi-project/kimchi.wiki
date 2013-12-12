@@ -20,8 +20,8 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | **Build/Install**                                                                                   |
 | autogen                       |          |           |      PASS    |               |     PASS      |
 | make                          |          |           |      PASS    |               |     PASS      |
-| make check                    |          |           |              |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
-| make rpm / make deb           |          |           |     PASS     |               |               |
+| make check                    |          |           |     PASS     |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
+| make rpm / make deb           |          |           |              |               |               |
 | rpm / deb install             |          |           |              |               |               |
 | autogen from dist tarball     |          |           |              |               |               |
 | make from dist tarball        |          |           |              |               |               |
