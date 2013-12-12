@@ -18,10 +18,10 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Item                          | RHEL 6.5 | Fedora 19 | Ubuntu 13.10 | openSUSE 13.1 | Ubuntu 13.04  |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:-------------:|
 | **Build/Install**                                                                                   |
-| autogen                       |          |           |      PASS    |               |     PASS      |
-| make                          |          |           |      PASS    |               |     PASS      |
+| autogen                       |  PASS    |           |      PASS    |               |     PASS      |
+| make                          |  PASS    |           |      PASS    |               |     PASS      |
 | make check                    |          |           |     PASS     |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
-| make rpm / make deb           |          |           |              |               |               |
+| make rpm / make deb           |  PASS    |           |              |               |               |
 | rpm / deb install             |          |           |              |               |               |
 | autogen from dist tarball     |          |           |              |               |               |
 | make from dist tarball        |          |           |              |               |               |
@@ -69,8 +69,8 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Create a new nfs pool         |          |           |              |               |    PASS           |
 | Delete a pool                 |          |           |              |               |     PASS          |
 | **Network Tab** |
-| Create new bridged network      |          |           |              |               |    PASS           |
-| Create new isolated network     |          |           |              |               |               |
-| Create new NAT network          |          |           |              |               |               |
-| Deactivate/Activate network     |          |           |              |               |               |
-| Delete network                  |          |           |              |               |               |
+| Create new bridged network      |  [issues 271](https://github.com/kimchi-project/kimchi/issues/271)        |           |              |               |    PASS           |
+| Create new isolated network     |  PASS    |           |              |               |               |
+| Create new NAT network          |  PASS    |           |              |               |               |
+| Deactivate/Activate network     |  PASS    |           |              |               |               |
+| Delete network                  |  PASS    |           |              |               |               |
