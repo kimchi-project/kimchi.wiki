@@ -23,11 +23,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | make check                    |  [issue 273](https://github.com/kimchi-project/kimchi/issues/273)        |           |     PASS     |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
 | make rpm / make deb           |  PASS    |           |              |               |               |
 | rpm / deb install             |  PASS    |           |              |               |               |
-| autogen from dist tarball     |          |           |              |               |               |
-| make from dist tarball        |          |           |              |               |               |
-| make check from dist tarball  |          |           |              |               |               |
+| autogen from dist tarball     |  PASS    |           |              |               |               |
+| make from dist tarball        |  PASS    |           |              |               |               |
+| make check from dist tarball  |  [issue 278](https://github.com/kimchi-project/kimchi/issues/278)    |           |              |               |               |
 | make rpm from dist tarball    |          |           |              |               |               |
-| service kimchid start         |  [issues 274](https://github.com/kimchi-project/kimchi/issues/274)    |           |              |               |               |
+| service kimchid start         |  [issue 274](https://github.com/kimchi-project/kimchi/issues/274)    |           |              |               |               |
 | **Authentication** |
 | Authenticate over HTTP        |        |           |     PASS     |               |      PASS        |
 | Authenticate over HTTPS       |        |           |     PASS     |               |      PASS         |
