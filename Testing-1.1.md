@@ -44,16 +44,16 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Debug Reports                 |   ^    |           |     PASS     | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
 | Create VM                     |        |           |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
-| Start VM                      |        |           |    PASS      |               |     PASS          |
-| Stop VM                       |        |           |    PASS      |               |     PASS          |
+| Start VM                      |        |           |    PASS      |     PASS      |     PASS          |
+| Stop VM                       |        |           |    PASS      |     PASS      |     PASS          |
 | Delete VM                     |        |           |    PASS      |               |     PASS          |
 | Restart VM                    |        |           |    PASS      |               |     PASS          |
 | Edit VM                       |        |           |    PASS      |               |     PASS          |
-| Screenshot                    |        |           |              |               |      PASS         |
-| VNC                           |        |           |     PASS     |               |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
-| CPU Usage display             |        |           |     PASS     |               |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
-| Network bandwidth display     |        |           |       PASS   |               |      PASS         |
-| Disk bandwidth display        |        |           |       PASS   |               |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
+| Screenshot                    |        |           |              |     PASS      |      PASS         |
+| VNC                           |        |           |     PASS     |     PASS      |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
+| CPU Usage display             |        |           |     PASS     |     PASS      |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
+| Network bandwidth display     |        |           |       PASS   |     PASS      |      PASS         |
+| Disk bandwidth display        |        |           |       PASS   |     PASS      |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
 | New template from local path  |        |           |     PASS     |      PASS     |    PASS           |
 | New template from remote URL  | (disabled)|        |              |               |    PASS            |
