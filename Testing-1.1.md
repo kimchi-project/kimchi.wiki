@@ -46,9 +46,9 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Create VM                     |        |           |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
 | Start VM                      |        |           |    PASS      |     PASS      |     PASS          |
 | Stop VM                       |        |           |    PASS      |     PASS      |     PASS          |
-| Delete VM                     |        |           |    PASS      |               |     PASS          |
-| Restart VM                    |        |           |    PASS      |               |     PASS          |
-| Edit VM                       |        |           |    PASS      |               |     PASS          |
+| Delete VM                     |        |           |    PASS      |     PASS      |     PASS          |
+| Restart VM                    |        |           |    PASS      |     PASS      |     PASS          |
+| Edit VM                       |        |           |    PASS      |     PASS      |     PASS          |
 | Screenshot                    |        |           |              |     PASS      |      PASS         |
 | VNC                           |        |           |     PASS     |     PASS      |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
 | CPU Usage display             |        |           |     PASS     |     PASS      |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
