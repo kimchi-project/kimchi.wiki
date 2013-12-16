@@ -63,10 +63,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |        |           |     PASS     |               |     PASS          |
 | **Storage Tab** |
-| Deactivate/Activate pool      |          |           |              |               |     PASS          |
-| View volumes for a pool       |          |           |              |               |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
-| Create a new dir pool         |          |           |              |               |    PASS           |
+| Deactivate/Activate pool      |          |           |    PASS      |               |     PASS          |
+| View volumes for a pool       |          |           |    PASS      |               |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
+| Create a new dir pool         |          |           |     PASS     |               |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
+| Create a new logical pool         |          |           |              |               |    PASS           |
 | Delete a pool                 |          |           |              |               |     PASS          |
 | **Network Tab** |
 | Create new bridged network      |  [issues 271](https://github.com/kimchi-project/kimchi/issues/271)        |           |              |               |    PASS           |
