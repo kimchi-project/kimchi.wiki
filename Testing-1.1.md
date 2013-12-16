@@ -35,11 +35,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Change language at login      |        |           |     PASS     |               |      PASS         |
 | Logout                        |        |           |     PASS     |               |    PASS          |
 | **Host Tab** |[issues 272](https://github.com/kimchi-project/kimchi/issues/272)
-| Host information              |   ^    |           |     PASS     |               |   PASS            |
-| CPU Usage display             |   ^    |           |     PASS     |               |    PASS           |
-| Memory Usage display          |   ^    |           |     PASS     |               |    PASS           |
-| Network bandwidth display     |   ^    |           |     PASS     |               |    PASS           |
-| Disk bandwidth display        |   ^    |           |     PASS     |               |    PASS           |
+| Host information              |   ^    |           |     PASS     |     PASS      |   PASS            |
+| CPU Usage display             |   ^    |           |     PASS     |     PASS      |    PASS           |
+| Memory Usage display          |   ^    |           |     PASS     |     PASS      |    PASS           |
+| Network bandwidth display     |   ^    |           |     PASS     |     PASS      |    PASS           |
+| Disk bandwidth display        |   ^    |           |     PASS     |     PASS      |    PASS           |
 | Reboot / Shutdown             |   ^    |           |     PASS     |               |               |
 | Debug Reports                 |   ^    |           |     PASS     | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
@@ -55,7 +55,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Network bandwidth display     |        |           |       PASS   |               |      PASS         |
 | Disk bandwidth display        |        |           |       PASS   |               |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
-| New template from local path  |        |           |     PASS     |               |    PASS           |
+| New template from local path  |        |           |     PASS     |      PASS     |    PASS           |
 | New template from remote URL  | (disabled)|        |              |               |    PASS            |
 | Shallow scan choose file      |        |           |     PASS     |               |   PASS            |
 | Shallow scan choose link      |        |           |              |               |               |
@@ -63,9 +63,9 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |        |           |     PASS     |               |     PASS          |
 | **Storage Tab** |
-| Deactivate/Activate pool      |          |           |    PASS      |               |     PASS          |
+| Deactivate/Activate pool      |          |           |    PASS      |     PASS      |     PASS          |
 | View volumes for a pool       |          |           |    PASS      |               |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
-| Create a new dir pool         |          |           |     PASS     |               |    PASS           |
+| Create a new dir pool         |          |           |     PASS     |     PASS      |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
 | Create a new logical pool         |          |           |              |               |    PASS           |
 | Delete a pool                 |          |           |              |               |     PASS          |
