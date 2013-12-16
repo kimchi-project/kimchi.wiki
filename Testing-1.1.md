@@ -61,7 +61,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Shallow scan choose link      |        |           |              |               |               |
 | Deep scan                     |        |           |              |               |   PASS            |
 | Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
-| Delete template               |        |           |     PASS     |               |     PASS          |
+| Delete template               |        |           |     PASS     |      PASS     |     PASS          |
 | **Storage Tab** |
 | Deactivate/Activate pool      |          |           |    PASS      |     PASS      |     PASS          |
 | View volumes for a pool       |          |           |    PASS      |     PASS      |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
