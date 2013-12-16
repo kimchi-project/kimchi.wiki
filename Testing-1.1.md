@@ -55,13 +55,13 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Network bandwidth display     |  PASS  |           |       PASS   |     PASS      |      PASS         |
 | Disk bandwidth display        |  PASS  |           |       PASS   |     PASS      |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
-| New template from local path  |        |           |     PASS     |      PASS     |    PASS           |
+| New template from local path  |  PASS  |           |     PASS     |      PASS     |    PASS           |
 | New template from remote URL  | (disabled)|        |              |    (disabled) |    PASS            |
 | Shallow scan choose file      |        |           |     PASS     |               |   PASS            |
 | Shallow scan choose link      |        |           |              |               |               |
 | Deep scan                     |        |           |              |               |   PASS            |
 | Update template (all fields)  |        |           |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
-| Delete template               |        |           |     PASS     |      PASS     |     PASS          |
+| Delete template               |  PASS  |           |     PASS     |      PASS     |     PASS          |
 | **Storage Tab** |
 | Deactivate/Activate pool      |          |           |    PASS      |     PASS      |     PASS          |
 | View volumes for a pool       |          |           |    PASS      |     PASS      |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
