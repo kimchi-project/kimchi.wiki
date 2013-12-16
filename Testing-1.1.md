@@ -47,7 +47,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Start VM                      |        |           |    PASS      |               |     PASS          |
 | Stop VM                       |        |           |    PASS      |               |     PASS          |
 | Delete VM                     |        |           |    PASS      |               |     PASS          |
-| Restart VM                    |        |           |              |               |     PASS          |
+| Restart VM                    |        |           |    PASS      |               |     PASS          |
 | Edit VM                       |        |           |    PASS      |               |     PASS          |
 | Screenshot                    |        |           |              |               |      PASS         |
 | VNC                           |        |           |     PASS     |               |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
