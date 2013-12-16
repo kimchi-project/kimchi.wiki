@@ -64,14 +64,14 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Delete template               |        |           |     PASS     |               |     PASS          |
 | **Storage Tab** |
 | Deactivate/Activate pool      |          |           |    PASS      |     PASS      |     PASS          |
-| View volumes for a pool       |          |           |    PASS      |               |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
+| View volumes for a pool       |          |           |    PASS      |     PASS      |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
 | Create a new dir pool         |          |           |     PASS     |     PASS      |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
 | Create a new logical pool         |          |           |              |               |    PASS           |
-| Delete a pool                 |          |           |              |               |     PASS          |
+| Delete a pool                 |          |           |              |      PASS     |     PASS          |
 | **Network Tab** |
-| Create new bridged network      |  [issues 271](https://github.com/kimchi-project/kimchi/issues/271)        |           |              |               |    PASS           |
-| Create new isolated network     |  PASS    |           |              |               |               |
-| Create new NAT network          |  PASS    |           |              |               |               |
-| Deactivate/Activate network     |  PASS    |           |              |               |               |
-| Delete network                  |  PASS    |           |              |               |               |
+| Create new bridged network      |  [issues 271](https://github.com/kimchi-project/kimchi/issues/271)        |           |              |     PASS      |    PASS           |
+| Create new isolated network     |  PASS    |           |              |     PASS      |               |
+| Create new NAT network          |  PASS    |           |              |     PASS      |               |
+| Deactivate/Activate network     |  PASS    |           |              |     PASS      |               |
+| Delete network                  |  PASS    |           |              |     PASS      |               |
