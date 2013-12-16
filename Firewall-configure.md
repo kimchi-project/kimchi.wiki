@@ -9,11 +9,11 @@ console port, and federation Multicast ports are accessable.  It is possible tha
 a script to checkout all the ports that kimchi uses are allowed to access when deploy kimchi.  
 If not, then configure Firewall
 #### fix noVNC random port 
+proposal:  
 **1. websocket proxying directly from the cherrypy server on its given port**  
 Anthony proposed an idea to support websocket proxying directly from the cherrypy server on its given port. The noVNC code would be directed to a URL such as: ws://:8000/vms/vm-1/vnc. Cherrypy would switch to a websockets handler to service connections at this URL.  
 https://github.com/kimchi-project/kimchi/issues/22  
-#### novnc multi-target support          
-**1. Use novnc multi-target support**  
+**2. Use novnc multi-target support**  
 ovirt and openstack use one fixed port for noVNC.  
 we can have a look into it. 
 https://github.com/kimchi-project/kimchi/issues/90
