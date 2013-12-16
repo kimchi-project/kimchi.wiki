@@ -38,13 +38,13 @@
     * (aglitke) Fedora
     * (pvital) openSUSE
     * debian
-1. [Authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
+1. [Authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)(Ming)
 1. Improve Mobile device support
 1. Search/Sort/Filter/tag resources
-1. [History data view](https://github.com/kimchi-project/kimchi/wiki/Histroy-data-view)
-1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
-1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
-1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)
+1. [History data view](https://github.com/kimchi-project/kimchi/wiki/Histroy-data-view) (Ming)
+1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support) (Ming and Shaohe)
+1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Wen Ruo)
+1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Shaohe)
 
 **Network**  
 
