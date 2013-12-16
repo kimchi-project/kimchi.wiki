@@ -57,9 +57,9 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | **Templates Tab**|
 | New template from local path  |  PASS  |  PASS     |     PASS     |      PASS     |    PASS           |
 | New template from remote URL  | (disabled)|  PASS  |              |    (disabled) |    PASS            |
-| Shallow scan choose file      |        |  PASS     |     PASS     |               |   PASS            |
+| Shallow scan choose file      |  PASS  |  PASS     |     PASS     |               |   PASS            |
 | Shallow scan choose link      |        |  PASS     |              |               |               |
-| Deep scan                     |        |  PASS     |              |               |   PASS            |
+| Deep scan                     |  PASS  |  PASS     |              |               |   PASS            |
 | Update template (all fields)  |        |  PASS     |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |  PASS  |  PASS     |     PASS     |      PASS     |     PASS          |
 | **Storage Tab** |
