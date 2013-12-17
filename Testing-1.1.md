@@ -32,7 +32,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Authenticate over HTTP        |  PASS  |  PASS     |     PASS     |     PASS      |      PASS        |
 | Authenticate over HTTPS       |  PASS  |  PASS     |     PASS     |     PASS      |      PASS         |
 | Authenticate as root          |  PASS  |  PASS     |     ----     |     PASS      |      PASS         |
-| Change language at login      |        |  PASS     |     PASS     |               |      PASS         |
+| Change language at login      |  PASS  |  PASS     |     PASS     |               |      PASS         |
 | Logout                        |  PASS  |  PASS     |     PASS     |               |    PASS          |
 | **Host Tab** |
 | Host information              |  PASS  |  PASS     |     PASS     |     PASS      |   PASS            |
@@ -43,11 +43,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Reboot / Shutdown             |  PASS  |  PASS     |     PASS     |     PASS      |               |
 | Debug Reports                 |  PASS  |  PASS     |     PASS     | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
-| Create VM                     |        |  PASS     |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
+| Create VM                     |  PASS  |  PASS     |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
 | Start VM                      |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Stop VM                       |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Delete VM                     |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
-| Restart VM                    |        |  PASS     |    PASS      |     PASS      |     PASS          |
+| Restart VM                    |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Edit VM                       |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Screenshot                    |  PASS  |  PASS     |              |     PASS      |      PASS         |
 | VNC                           |  PASS  |  PASS     |     PASS     |     PASS      |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
@@ -67,10 +67,10 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | View volumes for a pool       |  PASS    |  PASS     |    PASS      |     PASS      |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
 | Create a new dir pool         |  PASS    |  PASS     |     PASS     |     PASS      |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
-| Create a new logical pool         |          |           |              |               |    PASS           |
+| Create a new logical pool     |          |           |              |               |    PASS           |
 | Delete a pool                 |   PASS   |  PASS     |              |      PASS     |     PASS          |
 | **Network Tab** |
-| Create new bridged network      |  [issues 271](https://github.com/kimchi-project/kimchi/issues/271)        |  PASS     |              |     PASS      |    PASS           |
+| Create new bridged network    |   PASS   |  PASS     |              |     PASS      |    PASS           |
 | Create new isolated network     |  PASS    |  PASS     |              |     PASS      |               |
 | Create new NAT network          |  PASS    |  PASS     |              |     PASS      |               |
 | Deactivate/Activate network     |  PASS    |  PASS     |              |     PASS      |               |
