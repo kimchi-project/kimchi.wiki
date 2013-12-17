@@ -21,12 +21,12 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | autogen                       |  PASS    |  PASS     |     PASS     |      PASS     |     PASS      |
 | make                          |  PASS    |  PASS     |     PASS     |      PASS     |     PASS      |
 | make check                    |  PASS    |  PASS     |     PASS     |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
-| make rpm / make deb           |  PASS    |  PASS     |    PASS      |               |               |
+| make rpm / make deb           |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | rpm / deb install             |  PASS    |  PASS     |    PASS      |               |               |
 | autogen from dist tarball     |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | make from dist tarball        |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | make check from dist tarball  |  PASS    |  PASS     |    PASS      |               |               |
-| make rpm from dist tarball    |  PASS    |  PASS     |    PASS      |               |               |
+| make rpm from dist tarball    |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | service kimchid start         |  PASS    |  PASS     |    PASS      |               |               |
 | **Authentication** |
 | Authenticate over HTTP        |  PASS  |  PASS     |     PASS     |     PASS      |      PASS        |
