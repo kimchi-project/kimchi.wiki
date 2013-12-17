@@ -68,10 +68,10 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Create a new dir pool         |  PASS    |  PASS     |     PASS     |     PASS      |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
 | Create a new logical pool     |          |           |              |               |    PASS           |
-| Delete a pool                 |   PASS   |  PASS     |              |      PASS     |     PASS          |
+| Delete a pool                 |   PASS   |  PASS     |     PASS     |      PASS     |     PASS          |
 | **Network Tab** |
-| Create new bridged network    |   PASS   |  PASS     |              |     PASS      |    PASS           |
-| Create new isolated network     |  PASS    |  PASS     |              |     PASS      |               |
-| Create new NAT network          |  PASS    |  PASS     |              |     PASS      |               |
-| Deactivate/Activate network     |  PASS    |  PASS     |              |     PASS      |               |
-| Delete network                  |  PASS    |  PASS     |              |     PASS      |               |
+| Create new bridged network      |   PASS   |  PASS     |    PASS      |     PASS      |    PASS       |
+| Create new isolated network     |  PASS    |  PASS     |    PASS      |     PASS      |               |
+| Create new NAT network          |  PASS    |  PASS     |    PASS      |     PASS      |               |
+| Deactivate/Activate network     |  PASS    |  PASS     |    PASS      |     PASS      |               |
+| Delete network                  |  PASS    |  PASS     |    PASS      |     PASS      |               |
