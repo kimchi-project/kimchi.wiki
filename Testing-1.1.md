@@ -22,7 +22,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | make                          |  PASS    |  PASS     |     PASS     |      PASS     |     PASS      |
 | make check                    |  PASS    |  PASS     |     PASS     |               |     [issue 247](https://github.com/kimchi-project/kimchi/issues/247 )|
 | make rpm / make deb           |  PASS    |  PASS     |    PASS      |      PASS     |               |
-| rpm / deb install             |  PASS    |  PASS     |    PASS      |               |               |
+| rpm / deb install             |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | autogen from dist tarball     |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | make from dist tarball        |  PASS    |  PASS     |    PASS      |      PASS     |               |
 | make check from dist tarball  |  PASS    |  PASS     |    PASS      |               |               |
