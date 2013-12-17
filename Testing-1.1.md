@@ -27,7 +27,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | make from dist tarball        |  PASS    |  PASS     |              |               |               |
 | make check from dist tarball  |  PASS    |  PASS     |              |               |               |
 | make rpm from dist tarball    |  PASS    |  PASS     |              |               |               |
-| service kimchid start         |  [issue 274](https://github.com/kimchi-project/kimchi/issues/274)    |  PASS     |              |               |               |
+| service kimchid start         |  PASS    |  PASS     |              |               |               |
 | **Authentication** |
 | Authenticate over HTTP        |  PASS  |  PASS     |     PASS     |     PASS      |      PASS        |
 | Authenticate over HTTPS       |  PASS  |  PASS     |     PASS     |     PASS      |      PASS         |
