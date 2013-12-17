@@ -43,20 +43,20 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Reboot / Shutdown             |  PASS  |  PASS     |     PASS     |     PASS      |               |
 | Debug Reports                 |  PASS  |  PASS     |     PASS     | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
 | **Guests Tab** |
-| Create VM                     |  PASS  |  PASS     |              |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
+| Create VM                     |  PASS  |  PASS     |    PASS      |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
 | Start VM                      |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Stop VM                       |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Delete VM                     |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Restart VM                    |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Edit VM                       |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Screenshot                    |  PASS  |  PASS     |              |     PASS      |      PASS         |
-| VNC                           |  PASS  |  PASS     |     PASS     |     PASS      |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
-| CPU Usage display             |  PASS  |  PASS     |     PASS     |     PASS      |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
-| Network bandwidth display     |  PASS  |  PASS     |       PASS   |     PASS      |      PASS         |
-| Disk bandwidth display        |  PASS  |  PASS     |       PASS   |     PASS      |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
+| VNC                           |  PASS  |  PASS     |    PASS      |     PASS      |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
+| CPU Usage display             |  PASS  |  PASS     |    PASS      |     PASS      |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
+| Network bandwidth display     |  PASS  |  PASS     |    PASS      |     PASS      |      PASS         |
+| Disk bandwidth display        |  PASS  |  PASS     |    PASS      |     PASS      |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
 | New template from local path  |  PASS  |  PASS     |     PASS     |      PASS     |    PASS           |
-| New template from remote URL  | (disabled)|  PASS  |              |    (disabled) |    PASS            |
+| New template from remote URL  | (disabled)|  PASS  |     PASS     |    (disabled) |    PASS            |
 | Shallow scan choose file      |  PASS  |  PASS     |     PASS     |               |   PASS            |
 | Shallow scan choose link      |        |  PASS     |              |               |               |
 | Deep scan                     |  PASS  |  PASS     |              |               |   PASS            |
