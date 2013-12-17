@@ -51,7 +51,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Edit VM                       |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
 | Screenshot                    |  PASS  |  PASS     |              |     PASS      |      PASS         |
 | VNC                           |  PASS  |  PASS     |    PASS      |     PASS      |       [issue239](https://github.com/kimchi-project/kimchi/issues/239)        |
-| CPU Usage display             |  PASS  |  PASS     |    PASS      |     PASS      |     [issue254](https://github.com/kimchi-project/kimchi/issues/254)          |
+| CPU Usage display             |  PASS  |  PASS     |    PASS      |     PASS      |                   |
 | Network bandwidth display     |  PASS  |  PASS     |    PASS      |     PASS      |      PASS         |
 | Disk bandwidth display        |  PASS  |  PASS     |    PASS      |     PASS      |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
