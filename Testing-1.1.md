@@ -32,8 +32,8 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Authenticate over HTTP        |  PASS  |  PASS     |     PASS     |     PASS      |      PASS        |
 | Authenticate over HTTPS       |  PASS  |  PASS     |     PASS     |     PASS      |      PASS         |
 | Authenticate as root          |  PASS  |  PASS     |     ----     |     PASS      |      PASS         |
-| Change language at login      |  PASS  |  PASS     |     PASS     |               |      PASS         |
-| Logout                        |  PASS  |  PASS     |     PASS     |               |    PASS          |
+| Change language at login      |  PASS  |  PASS     |     PASS     |     PASS      |      PASS         |
+| Logout                        |  PASS  |  PASS     |     PASS     |     PASS      |    PASS          |
 | **Host Tab** |
 | Host information              |  PASS  |  PASS     |     PASS     |     PASS      |   PASS            |
 | CPU Usage display             |  PASS  |  PASS     |     PASS     |     PASS      |    PASS           |
@@ -55,11 +55,11 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Network bandwidth display     |  PASS  |  PASS     |    PASS      |     PASS      |      PASS         |
 | Disk bandwidth display        |  PASS  |  PASS     |    PASS      |     PASS      |      [issue258](https://github.com/kimchi-project/kimchi/issues/258)         |
 | **Templates Tab**|
-| New template from local path  |  PASS  |  PASS     |     PASS     |      PASS     |    PASS           |
+| New template from local path  |  PASS  |  PASS     |     PASS     |      PASS     |    PASS            |
 | New template from remote URL  | (disabled)|  PASS  |     PASS     |    (disabled) |    PASS            |
-| Shallow scan choose file      |  PASS  |  PASS     |     PASS     |               |   PASS            |
+| Shallow scan choose file      |  PASS  |  PASS     |     PASS     |      PASS     |    PASS            |
 | Shallow scan choose link      |        |  PASS     |              |               |               |
-| Deep scan                     |  PASS  |  PASS     |              |               |   PASS            |
+| Deep scan                     |  PASS  |  PASS     |              |     PASS      |   PASS            |
 | Update template (all fields)  |        |  PASS     |     PASS     |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |  PASS  |  PASS     |     PASS     |      PASS     |     PASS          |
 | **Storage Tab** |
