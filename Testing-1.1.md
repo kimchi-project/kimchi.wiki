@@ -40,8 +40,8 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Memory Usage display          |  PASS  |  PASS     |     PASS     |     PASS      |    PASS           |
 | Network bandwidth display     |  PASS  |  PASS     |     PASS     |     PASS      |    PASS           |
 | Disk bandwidth display        |  PASS  |  PASS     |     PASS     |     PASS      |    PASS           |
-| Reboot / Shutdown             |  PASS  |  PASS     |     PASS     |     PASS      |               |
-| Debug Reports                 |  PASS  |  PASS     |     PASS     | (disabled)    |   [issue256](https://github.com/kimchi-project/kimchi/issues/256) [issue257](https://github.com/kimchi-project/kimchi/issues/257)           |
+| Reboot / Shutdown             |  PASS  |  PASS     |     PASS     |     PASS      |                   |
+| Debug Reports                 |  PASS  |  PASS     |     PASS     | (disabled)    |                   |
 | **Guests Tab** |
 | Create VM                     |  PASS  |  PASS     |    PASS      |               |    [issue261](https://github.com/kimchi-project/kimchi/issues/261)           |
 | Start VM                      |  PASS  |  PASS     |    PASS      |     PASS      |     PASS          |
@@ -58,13 +58,13 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | New template from local path  |  PASS  |  PASS     |     PASS     |      PASS     |    PASS            |
 | New template from remote URL  | (disabled)|  PASS  |     PASS     |    (disabled) |    PASS            |
 | Shallow scan choose file      |  PASS  |  PASS     |     PASS     |      PASS     |    PASS            |
-| Shallow scan choose link      |        |  PASS     |              |               |               |
-| Deep scan                     |  PASS  |  PASS     |              |     PASS      |   PASS            |
-| Update template (all fields)  |        |  PASS     |     PASS     |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
-| Delete template               |  PASS  |  PASS     |     PASS     |      PASS     |     PASS          |
+| Shallow scan choose link      |        |  PASS     |              |               |                    |
+| Deep scan                     |  PASS  |  PASS     |              |     PASS      |   PASS             |
+| Update template (all fields)  |        |  PASS     |     PASS     |               |                    |
+| Delete template               |  PASS  |  PASS     |     PASS     |      PASS     |     PASS           |
 | **Storage Tab** |
 | Deactivate/Activate pool      |  PASS    |  PASS     |    PASS      |     PASS      |     PASS          |
-| View volumes for a pool       |  PASS    |  PASS     |    PASS      |     PASS      |   [issue260](https://github.com/kimchi-project/kimchi/issues/260)            |
+| View volumes for a pool       |  PASS    |  PASS     |    PASS      |     PASS      |                   |
 | Create a new dir pool         |  PASS    |  PASS     |     PASS     |     PASS      |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
 | Create a new logical pool     |          |           |              |               |    PASS           |
