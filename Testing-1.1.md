@@ -60,7 +60,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Shallow scan choose file      |  PASS  |  PASS     |     PASS     |               |   PASS            |
 | Shallow scan choose link      |        |  PASS     |              |               |               |
 | Deep scan                     |  PASS  |  PASS     |              |               |   PASS            |
-| Update template (all fields)  |        |  PASS     |              |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
+| Update template (all fields)  |        |  PASS     |     PASS     |               |      [issue252](https://github.com/kimchi-project/kimchi/issues/252)         |
 | Delete template               |  PASS  |  PASS     |     PASS     |      PASS     |     PASS          |
 | **Storage Tab** |
 | Deactivate/Activate pool      |  PASS    |  PASS     |    PASS      |     PASS      |     PASS          |
