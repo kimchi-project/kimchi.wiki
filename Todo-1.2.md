@@ -1,4 +1,4 @@
-1.1 Sprint 1 (ends 01/08/14)
+1.2 Sprint 1 (ends 01/08/14)
 ------------
 1. **Backend**
     - (alinefm) Restructure backend model (framework)
@@ -24,7 +24,7 @@
     - FC storage pool UI
     - List export paths for NFS storage pool (provided by storage servers)
 
-1.1 Sprint 2 (ends 01/29/14)
+1.2 Sprint 2 (ends 01/29/14)
 ------------
 1. **Backend**
     - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
@@ -45,7 +45,7 @@
     - Manage authorization settings
     - Surfacing the help in the UI
 
-1.1 Sprint 3 (ends 02/19/14)
+1.2 Sprint 3 (ends 02/19/14)
 ------------
 1. **Backend**
     - (alinefm) Clone guest
@@ -61,7 +61,7 @@
     - Storage Pool Edit: allow add new disk to an existing logical pool
     - Template clone UI
 
-1.1 Sprint 4 (ends 03/12/14)
+1.2 Sprint 4 (ends 03/12/14)
 ------------
 1. **Backend**
     - (sheldon) [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
