@@ -49,7 +49,9 @@
 1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Royce)
 1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Sheldon)
 1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D) （Sheldon）
-
+1. [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
+    * noVNC random port fix (Mark)    
+    * Firewall configure  (Eli Qiao)    
 1. [VM screen shoot customization in UI](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI)
     * UI (Hongliang)
     * backend (Ming)
