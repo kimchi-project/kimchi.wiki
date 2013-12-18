@@ -17,7 +17,10 @@
 1. [migrate to remote system](https://github.com/kimchi-project/kimchi/wiki/Live-migration)
 1. add dynamic resources
 1. Convert another hypervisor's image
-1. Discover available storage server targets
+1. (Royce)Discover available storage server targets
+1. NFS permission and prevalidation
+* Add kimchi group when installation
+* Prevalidate permission when create nfs pool
 
 **Templates**  
 
