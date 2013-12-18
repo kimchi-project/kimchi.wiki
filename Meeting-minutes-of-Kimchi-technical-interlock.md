@@ -3,7 +3,7 @@ Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng Shaohe, Lv Wenruo, Wu Dexin,
 Venue: 51352RM@Ring building
 Recorder: Shu Ming
 
-Kimchi 1.2 feature list propssal and discussion
+Kimchi 1.2 feature list to be added and discussion of this list
 
 1)  Storage server target probe(iSCSI & nfs)
 2)  Detecting nfs permssion exposed by nfs server
