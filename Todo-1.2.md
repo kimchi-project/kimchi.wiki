@@ -69,6 +69,7 @@
     	- take a snapshot
     	- restore a snapshot
     	- manage snapshots (update, delete)
+    - (royce) [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
     - Implement integrity verification:
         - don't disable network/storagpool used by guest/template
         - verify template integrity: cdrom path exists
@@ -77,6 +78,7 @@
         - (eli) Firewall configure
 1. **UI**
     - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
+    - (meina) VM edit: list and attach/detach storage volume
     - Snapshot support
         - List/add/remove snapshots
         - VM Edit: snapshot revert
