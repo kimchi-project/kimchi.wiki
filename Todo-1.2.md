@@ -1,0 +1,83 @@
+1.1 Sprint 1 (ends 01/08/14)
+------------
+1. **Backend**
+    - (alinefm) Restructure backend model (framework)
+    	- Eliminate redundancy and make improvements
+    - (apporc) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
+    	- (approc) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
+    - (zhshzhou) iSCSI storage pool
+    	- Provide API to list devices candidates for iSCSI pool
+    - (rotru) FC storage pool
+    	- Provide API to list wwnn/wwpn candidates
+        - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
+    - (mark) Bridges VLAN tagging
+        - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
+    - (royce) Discover available storage server targets
+    - [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-customization)
+1. **UI**
+    - (yxh) Add list view
+        - Create jQueryUI objects for UI elements. Use them.
+    - (apporc) Spice support
+    - Add network to edit Template
+    - iSCSI storage pool UI
+    - FC storage pool UI
+    - List export paths for NFS storage pool (provided by storage servers)
+
+1.1 Sprint 2 (ends 01/29/14)
+------------
+1. **Backend**
+    - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
+    - (pvital) Update system (yum, apt, zypper)
+    - (sheldon) [Add/remove network from guest](https://github.com/kimchi-project/kimchi/wiki/Network-management)
+    - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
+        - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
+    - [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+    - Building the help manual
+    - NFS permission and prevalidation  
+        - Add kimchi group when installation  
+        - Prevalidate permission when create nfs pool
+1. **UI**
+    - Update UI to make use of enriched responses
+        * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
+    - VM Edit: Add/remove network from guest
+    - (hlw) Update system UI
+    - Display discovered kimchi servers on UI
+    - Manage authorization settings
+    - Surfacing the help in the UI
+
+1.1 Sprint 3 (ends 02/19/14)
+------------
+1. **Backend**
+    - (alinefm) Clone guest
+    - (alinefm) Create template from VM
+    - (daniel) Add disk to an existing logical storage pool
+    - (pvital) Register YUM, apt, zypper repos
+    - [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
+        - REST API to show current CD and allow detach and attach of another ISO Volume
+    - (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
+1. **UI**
+    - VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
+    - (hlw) Add/remove/edit repos UI
+    - Storage Pool Edit: allow add new disk to an existing logical pool
+    - Template clone UI
+
+1.1 Sprint 4 (ends 03/12/14)
+------------
+1. **Backend**
+    - (sheldon) [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
+    	- take a snapshot
+    	- restore a snapshot
+    	- manage snapshots (update, delete)
+    - Implement integrity verification:
+        - don't disable network/storagpool used by guest/template
+        - verify template integrity: cdrom path exists
+    - [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
+        - (mark) noVNC random port fix
+        - (eli) Firewall configure
+1. **UI**
+    - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
+    - Snapshot support
+        - List/add/remove snapshots
+        - VM Edit: snapshot revert
+    - Responsive web design: use always relative size to UI widgets to enable resizing on browser
+    - Responsive web design: use @media to specify UI for different screen sizes
