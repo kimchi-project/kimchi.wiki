@@ -53,6 +53,7 @@
 1. [VM screen shoot customization in UI](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI)
     * UI (Hongliang)
     * backend
+
 **Network**  
 
 1. static and dynamic config of host devices
