@@ -67,7 +67,7 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | View volumes for a pool       |  PASS    |  PASS     |    PASS      |     PASS      |                   |
 | Create a new dir pool         |  PASS    |  PASS     |     PASS     |     PASS      |    PASS           |
 | Create a new nfs pool         |          |           |              |               |    PASS           |
-| Create a new logical pool     |          |           |              |               |    PASS           |
+| Create a new logical pool     |          |           |              |               |              |
 | Delete a pool                 |   PASS   |  PASS     |     PASS     |      PASS     |     PASS          |
 | **Network Tab** |
 | Create new bridged network      |   PASS   |  PASS     |    PASS      |     PASS      |    PASS       |
