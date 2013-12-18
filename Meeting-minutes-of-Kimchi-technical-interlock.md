@@ -1,6 +1,6 @@
 # Date: 2013-12-18
 Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng Shaohe, Lv Wenruo, Wu Dexin, Zhou Meina
-Venue: 51352RM@Ring building
+Venue: 51358RM@Ring building
 Recorder: Shu Ming
 
 Kimchi 1.2 feature list to be added and discussion of this list
@@ -24,7 +24,7 @@ AI-1) Put VM screen shoot customization into github wiki backlog (Shu Ming)
 
 # Date: 2013-12-04
 Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng ShaoheShao, Lv Wenruo
-Venue: 51352RM@Ring building
+Venue: 51358RM@Ring building
 Recorder: Shu Ming
 
 1) Network management API
@@ -42,7 +42,7 @@ Recorder: Shu Ming
 
 # Date: 2013-11-27
 Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina,  Shu Ming
-Venue: 51352RM@Ring building
+Venue: 51358RM@Ring building
 Recorder: Shu Ming
 
 1) Introduction the history data view proposal by Shu Ming and Yuxin added comments that ISO got standard of time range format
@@ -60,7 +60,7 @@ AI-1) Shu Ming will take review and test network patch
 
 # Date: 2013-11-20
 Attendee: Huo Yuxin, Wang Hongliang, Zhou Meina, Ding Xing, Shu Ming, Lv Wenruo, Wu Dexin, Feng Shaohe
-Venue: 51352RM@Ring building
+Venue: 51358RM@Ring building
 Recorder: Shu Ming
 
 1) Chinese translation of "isolated network" and "NAT" were discussed.  Yuxin
