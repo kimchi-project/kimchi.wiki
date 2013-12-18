@@ -52,7 +52,7 @@
     - (alinefm) Create template from VM
     - (daniel) Add disk to an existing logical storage pool
     - (pvital) Register YUM, apt, zypper repos
-    - (royce) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
+    - (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
         - REST API to show current CD and allow detach and attach of another ISO Volume
     - (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
 1. **UI**
