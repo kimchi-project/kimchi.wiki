@@ -15,6 +15,7 @@
 
 1. [Clone](https://github.com/kimchi-project/kimchi/issues/196)
 1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D) （Sheldon）
+
 **Framework**  
 
 1. Packaging
