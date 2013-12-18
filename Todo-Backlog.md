@@ -49,6 +49,7 @@
 1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Wen Ruo)
 1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Shaohe)
 1. [Template cloning and customization]
+1. [VM screen shoot customization in UI]
 
 **Network**  
 
