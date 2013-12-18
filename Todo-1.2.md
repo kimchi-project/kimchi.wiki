@@ -32,7 +32,6 @@
     - (sheldon) [Add/remove network from guest](https://github.com/kimchi-project/kimchi/wiki/Network-management)
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
-    - [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
     - Building the help manual
     - NFS permission and prevalidation  
         - Add kimchi group when installation  
@@ -76,6 +75,8 @@
     - [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
         - (mark) noVNC random port fix
         - (eli) Firewall configure
+    -(Sheldon&Ming) [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+
 1. **UI**
     - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
     - (meina) VM edit: list and attach/detach storage volume
