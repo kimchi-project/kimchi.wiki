@@ -14,6 +14,5 @@ proposal:
 Anthony proposed an idea to support websocket proxying directly from the cherrypy server on its given port. The noVNC code would be directed to a URL such as: ws://:8000/vms/vm-1/vnc. Cherrypy would switch to a websockets handler to service connections at this URL.  
 https://github.com/kimchi-project/kimchi/issues/22  
 **2. Use novnc multi-target support**  
-ovirt and openstack use one fixed port for noVNC.  
-we can have a look into it. 
-https://github.com/kimchi-project/kimchi/issues/90
+it can be fixed by token.   
+more info: https://github.com/kimchi-project/kimchi/issues/90
