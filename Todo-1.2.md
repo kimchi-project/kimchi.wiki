@@ -14,6 +14,7 @@
         - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
     - (royce) Discover available storage server targets
     - [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-customization)
+    - （Sheldon）img search permission
 1. **UI**
     - (yxh) Add list view
         - Create jQueryUI objects for UI elements. Use them.
