@@ -1,5 +1,29 @@
+# Date: 2013-12-18
+Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng Shaohe, Lv Wenruo, Wu Dexin, Zhou Meina
+Venue: 51352RM@Ring building
+Recorder: Shu Ming
+
+Kimchi 1.2 feature list propssal and discussion
+
+1)  Storage server target probe(iSCSI & nfs)
+2)  Detecting nfs permssion exposed by nfs server
+3)  VM cdrom iso ejecting and inserting
+4)  boot order customization for VM
+5)  network management including detach and attach
+6)  template network update
+7)  attach to a VM and detach storage volume from a VM
+8)  network update
+9)  authorization step 2
+10) VM screen shot customization in UI
+11) Federation support
+12) Exception refactors and Kimchi re-layout of the model class.
+13) History host data view
+
+
+AI-1) Put VM screen shoot customization into github wiki backlog (Shu Ming)
+
 # Date: 2013-12-04
-Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng ShaoheShaohe, Lv Wenruo
+Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng ShaoheShao, Lv Wenruo
 Venue: 51352RM@Ring building
 Recorder: Shu Ming
 
