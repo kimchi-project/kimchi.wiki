@@ -23,7 +23,6 @@
     * debian
 1. Improve Mobile device support
 1. Search/Sort/Filter/tag resources 
-1. img search permission
 
 **Network**  
 
