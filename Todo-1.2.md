@@ -75,7 +75,7 @@
     - [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
         - (mark) noVNC random port fix
         - (eli) Firewall configure
-    -(Sheldon&Ming) [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+    - (Sheldon&Ming) [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
 
 1. **UI**
     - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
