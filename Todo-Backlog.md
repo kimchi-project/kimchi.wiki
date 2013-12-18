@@ -48,9 +48,11 @@
 1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support) (Ming and Shaohe)
 1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Wen Ruo)
 1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Shaohe)
-1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D)
-1. [VM screen shoot customization in UI](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI)(shaohe)
+1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D) 
 
+1. [VM screen shoot customization in UI](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI)
+    * UI (Hongliang)
+    * backend
 **Network**  
 
 1. static and dynamic config of host devices
