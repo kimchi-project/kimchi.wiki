@@ -48,11 +48,11 @@
 1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support) (Ming and Sheldon)
 1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Royce)
 1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Sheldon)
-1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D) 
+1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D) （Sheldon）
 
 1. [VM screen shoot customization in UI](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI)
     * UI (Hongliang)
-    * backend
+    * backend (Ming)
 
 **Network**  
 
