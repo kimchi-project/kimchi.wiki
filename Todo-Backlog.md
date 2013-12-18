@@ -18,9 +18,9 @@
 1. add dynamic resources
 1. Convert another hypervisor's image
 1. (Royce)Discover available storage server targets
-1. NFS permission and prevalidation
-* Add kimchi group when installation
-* Prevalidate permission when create nfs pool
+1. NFS permission and prevalidation  
+   * Add kimchi group when installation  
+   * Prevalidate permission when create nfs pool  
 
 **Templates**  
 
