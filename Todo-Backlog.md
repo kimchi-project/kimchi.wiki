@@ -48,6 +48,7 @@
 1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support) (Ming and Shaohe)
 1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Wen Ruo)
 1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Shaohe)
+1. [Template cloning and customization]
 
 **Network**  
 
