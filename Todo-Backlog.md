@@ -45,9 +45,9 @@
 1. Improve Mobile device support
 1. Search/Sort/Filter/tag resources
 1. [History data view](https://github.com/kimchi-project/kimchi/wiki/Histroy-data-view) (Ming)
-1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support) (Ming and Shaohe)
-1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Wen Ruo)
-1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Shaohe)
+1. [Federation support](https://github.com/kimchi-project/kimchi/wiki/Federation-support) (Ming and Sheldon)
+1. [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (Royce)
+1. [Network-management](https://github.com/kimchi-project/kimchi/wiki/Network management)(Sheldon)
 1. [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization-%5B1.2%5D) 
 
 1. [VM screen shoot customization in UI](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI)
