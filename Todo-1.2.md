@@ -14,7 +14,7 @@
         - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
     - (royce) Discover available storage server targets
     - [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
-    -（Sheldon & royce）img search permission
+    - (Sheldon & royce）img search permission
 1. **UI**
     - (yxh) jQueryUI
         - Make use of jquery ui widgets wherever it is possible in kimchi.
