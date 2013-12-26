@@ -16,9 +16,9 @@
     - [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
     - (Sheldon & royce）img search permission
 1. **UI**
-    - (yxh) jQueryUI
-        - Make use of jquery ui widgets wherever it is possible in kimchi.
-        - For any reusable common UI component in Kimchi, make it a jquery widget.
+    - (yxh) jQuery widget
+        - Customize jquery ui widgets to match kimchi UI style.
+        - Apply jquery ui widgets wherever it is possible in kimchi.
     - (meina) Spice support
     - Add network to edit Template
     - iSCSI storage pool UI
@@ -45,6 +45,9 @@
     - Display discovered kimchi servers on UI
     - Manage authorization settings
     - Surfacing the help in the UI
+    - jQuery widget
+        - For any reusable common UI component in Kimchi, make it a jquery widget.
+        - Import 3rd party functional jquery widget for chart/table.
 
 1.2 Sprint 3 (ends 02/19/14)
 ------------
