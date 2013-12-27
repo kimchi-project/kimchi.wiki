@@ -45,7 +45,7 @@
     - Display discovered kimchi servers on UI
     - Manage authorization settings
     - Surfacing the help in the UI
-    - jQuery widget
+    - (yxh) jQuery widget
         - Apply jquery ui widgets wherever it is possible in kimchi.
         - Import 3rd party functional jquery widget for chart/table.
 
