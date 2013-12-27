@@ -3,7 +3,7 @@
 1. **Backend**
     - (alinefm) Restructure backend model (framework)
     	- Eliminate redundancy and make improvements
-    - (meina) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
+    - (apporc) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
     	- (meina) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
     - (zhshzhou) iSCSI storage pool
     	- Provide API to list devices candidates for iSCSI pool
@@ -21,9 +21,9 @@
         - Apply jquery ui widgets wherever it is possible in kimchi.
     - (meina) Spice support
     - Add network to edit Template
-    - iSCSI storage pool UI
+    - (meina)iSCSI storage pool UI
     - FC storage pool UI
-    - List export paths for NFS storage pool (provided by storage servers)
+    - (meina)List export paths for NFS storage pool (provided by storage servers)
 
 1.2 Sprint 2 (ends 01/29/14)
 ------------
