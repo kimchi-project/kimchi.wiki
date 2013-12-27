@@ -18,7 +18,7 @@
 1. **UI**
     - (yxh) jQuery widget
         - Customize jquery ui widgets to match kimchi UI style.
-        - Apply jquery ui widgets wherever it is possible in kimchi.
+        - For any reusable common UI component in Kimchi, make it a jquery widget.
     - (meina) Spice support
     - Add network to edit Template
     - (meina)iSCSI storage pool UI
@@ -46,7 +46,7 @@
     - Manage authorization settings
     - Surfacing the help in the UI
     - jQuery widget
-        - For any reusable common UI component in Kimchi, make it a jquery widget.
+        - Apply jquery ui widgets wherever it is possible in kimchi.
         - Import 3rd party functional jquery widget for chart/table.
 
 1.2 Sprint 3 (ends 02/19/14)
