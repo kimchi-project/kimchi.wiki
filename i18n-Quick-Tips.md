@@ -24,8 +24,9 @@ Since the patch i18n patch could include non-ASCII characters, you will get the 
 
 when you send the patch by git-send-email.  You could just press ENTER to accept the UTF-8 as the encoding.
 Or you could specify it you git config like this:
-[sendemail]
-assume8bitEncoding = UTF-8 
+
+    [sendemail]
+    assume8bitEncoding = UTF-8 
 
 
 
