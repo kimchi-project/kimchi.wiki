@@ -12,7 +12,7 @@ You can go to https://github.com/scrooloose/syntastic and follow the instruction
     _$ sudo easy_install flake8
 
 ### Configurations
-Syntastic can perform checking when file is opened, saved or closed. However, I do not like this behavior. I disable the automatic check, then map <F5> to activate the syntax checking.
+Syntastic can perform checking when file is opened, saved or closed. However, I do not like this behavior. I disable the automatic check, then map F5 to activate the syntax checking.
 Add the following lines to your /.vimrc
 
     let g:syntastic_mode_map = { 'mode': 'passive',     
@@ -23,14 +23,14 @@ Add the following lines to your /.vimrc
 
 
 
-In the latest version of flake8 and pep8 checking tools, the rules are very strict. The VDSM project applies a less strict rule set. To ignore some rules not needed by VDSM, create a file in ~/.config/pep8 and input the text as follow.
+In the latest version of flake8 and pep8 checking tools, the rules are very strict. If the project you working in applies a less strict rule set, you can ignore some rules not needed, create a file in ~/.config/pep8 and input the text as follow.
 
     [pep8]
     ignore=E121,E122,E123,E124,E125,E126,E127,E128,E241 
 
 
 ### Running Syntastic
-Just press <F5>, then all the errors will be marked, and a error list box will appear, showing the errors and the reasons. You can select a specific error in the box and press ENTER to jump to the error.
+Just press F5, then all the errors will be marked, and a error list box will appear, showing the errors and the reasons. You can select a specific error in the box and press ENTER to jump to the error.
 Here are a few commands taken from Syntastic's documentation.    
     
 
