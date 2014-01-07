@@ -47,7 +47,7 @@ _Manually cause a syntax check to be done. Useful in passive mode, or if the cur
 See |**syntastic_mode_map**| for more info.
 
 
-#### There is a screenshot.(where to put the image?)
+#### [There is a screenshot.](http://picpaste.com/SyntasticScreenshot-f6GDXlfA.png)
 ![SyntasticScreenshot.png](http://vdisk.weibo.com/share/embedImage?file=znAItjAYlk3g_)
 ![Syntastic](http://picpaste.com/pics/SyntasticScreenshot-f6GDXlfA.1389075771.png)
 
