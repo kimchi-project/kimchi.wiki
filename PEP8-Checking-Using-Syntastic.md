@@ -47,7 +47,7 @@ _Manually cause a syntax check to be done. Useful in passive mode, or if the cur
 See |**syntastic_mode_map**| for more info.
 
 
-#### There is a screenshot.
+#### There is a screenshot.(where to put the image?)
 
 To move cursor to the bottom box, press "CTRL+W" then press "j" or down arrow key, this means "move to the window downwards".
 Locate the cursor to a problem in the bottom box, then press "ENTER" to jump to the problem in the upper window.
