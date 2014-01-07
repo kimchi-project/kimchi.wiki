@@ -1,3 +1,16 @@
+# Date: 2014-01-07
+Attendee: Lv Wenruo, Feng Shaohe,  Huo Yuxin(On Line), Wang Hongliang, Ding Xing, Shu Ming(On line)
+Venue: @51352
+Recoder: Shu Ming
+
+I)   Introduction of the developer UI removal (Shu Ming)
+II)  Kimchi 1.2 Sprint 2 work item discussion, Authentication with privileged and non-privileged user, network detach and attach, CDROM insert and eject
+III) Round table
+
+AI-1) Investigate on if we can remove the HTML request from the front end. (Shuming)
+AI-2) Post the network detach and attach interfaces RFC, "/vms?networks=" or "/networks/virbr0/interface".  (Feng Shaohe)
+AI-3) CDROM insert and eject UI implementation (Wang hongliang)
+
 # Date: 2013-12-18
 Attendee: Huo Yuxin, Wang Hongliang, Shu Ming, Feng Shaohe, Lv Wenruo, Wu Dexin, Zhou Meina
 Venue: 51358RM@Ring building
