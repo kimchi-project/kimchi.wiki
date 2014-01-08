@@ -1,19 +1,13 @@
 1.2 Sprint 1 (ends 01/08/14)
 ------------
 1. **Backend**
-    - (alinefm) Restructure backend model (framework)
-    	- Eliminate redundancy and make improvements
     - (apporc) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
     	- (meina) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
-    - (zhshzhou) iSCSI storage pool
-    	- Provide API to list devices candidates for iSCSI pool
-    - (rotru) FC storage pool
-    	- Provide API to list wwnn/wwpn candidates
-        - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
+    - (COMPLETED) (zhshzhou) iSCSI storage pool
     - (mark) Bridges VLAN tagging
         - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
     - (royce) Discover available storage server targets
-    - [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
+    - (COMPLETED) [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
     - (Sheldon & royce）img search permission
 1. **UI**
     - (yxh) jQuery widget
@@ -21,13 +15,16 @@
         - For any reusable common UI component in Kimchi, make it a jquery widget.
     - (meina) Spice support
     - Add network to edit Template
-    - (meina)iSCSI storage pool UI
-    - FC storage pool UI
-    - (meina)List export paths for NFS storage pool (provided by storage servers)
+    - (COMPLETED) (meina) iSCSI storage pool UI
+    - (meina) List export paths for NFS storage pool (provided by storage servers)
 
 1.2 Sprint 2 (ends 01/29/14)
 ------------
 1. **Backend**
+    - (alinefm) Restructure backend model (framework)
+    	- Eliminate redundancy and make improvements
+    - (rotru) FC storage pool
+        - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
     - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (pvital) Update system (yum, apt, zypper)
     - (sheldon) [Add/remove network from guest](https://github.com/kimchi-project/kimchi/wiki/Network-management)
@@ -38,6 +35,7 @@
         - Add kimchi group when installation  
         - Prevalidate permission when create nfs pool
 1. **UI**
+    - FC storage pool UI
     - Update UI to make use of enriched responses
         * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
     - VM Edit: Add/remove network from guest
