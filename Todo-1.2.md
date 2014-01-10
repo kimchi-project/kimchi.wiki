@@ -4,7 +4,7 @@
     - (apporc) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
     	- (meina) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
     - (COMPLETED) (zhshzhou) iSCSI storage pool
-    - (mark) Bridges VLAN tagging
+    - (COMPLETED) (mark) Bridges VLAN tagging
         - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
     - (royce) Discover available storage server targets
     - (COMPLETED) [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
