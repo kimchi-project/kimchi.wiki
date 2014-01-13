@@ -20,4 +20,4 @@
   * a file system should be created if does not exist
 4. (2) **OR** User selects option 2
   * a SCSI pool is created
-  * **If this option is select, user could be able to choose the LUN to assign to a VM, when creating it**
+  * **User should then choose a LUN from this pool to assign to a VM, when creating it**
