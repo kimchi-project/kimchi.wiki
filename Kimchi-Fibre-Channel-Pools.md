@@ -21,3 +21,6 @@
 4. (2) **OR** User selects option 2
   * a SCSI pool is created
   * **User should then choose a LUN from this pool to assign to a VM, when creating it**
+
+The LUNS refresh system should be implemented and triggered any time before LUNs be shown.   
+A button can also be implemented.
