@@ -219,3 +219,37 @@ Qemu as of 0.12 does not have direct support for macvtap, so we have to (ab)use 
 
     qemu -net nic,model=virtio,addr=1a:46:0b:ca:bc:7b -net tap,fd=3 3<>/dev/tap11
    
+
+
+##### create a vlan bridge manully  
+
+    1. create a kimchi vlan tagged network, you can get a bridge, like:
+       kimchi-em1-1
+     edit a bridge network.
+> <interface type='bridge' name='kimchi-em1-1'>
+> 　　<start mode='onboot'/>
+> 　　<bridge>
+> 　　　　<interface type='vlan' name='em1.10'>
+> 　　　　　<vlan tag='10'>
+> 　　　　　　<interface name='em1'/>
+> 　　　　　</vlan>
+> 　　　　</interface>
+> 　</bridge>
+> </interface>
+
+    2. create a veth pair
+    sudo ip link add veth0 type veth peer name veth1
+    sudo ip link add link veth1 name veth1.1 type vlan id 1
+    sudo ip link add link veth0 name veth0.1 type vlan id 1
+    sudo brctl addif kimchi-em1-1 veth0.1
+     
+    sudo brctl addbr test2
+    sudo ip link set dev test2 up
+    sudo brctl addif test2 veth1.1
+     
+    sudo tunctl
+    sudo brctl addif test2 tap0
+     
+    sudo qemu-kvm -hda xxx.img -net nic, -net tap,ifname=tap0,script=no
+    ~                                                                      
+
