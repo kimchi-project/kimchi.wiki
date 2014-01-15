@@ -34,6 +34,7 @@
     - NFS permission and prevalidation  
         - Add kimchi group when installation  
         - Prevalidate permission when create nfs pool
+    - (pradeep) Support Image_formats  in template
 1. **UI**
     - FC storage pool UI
     - Update UI to make use of enriched responses
