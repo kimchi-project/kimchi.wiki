@@ -1,7 +1,7 @@
 1.2 Sprint 1 (ends 01/08/14)
 ------------
 1. **Backend**
-    - (apporc) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
+    - (COMPLETE) (apporc) [Spice support](https://github.com/kimchi-project/kimchi/wiki/Guest-access#spice-display-todo) 
     	- (meina) [websocket proxying directly from the cherrypy server on its given port](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure#fix-novnc-random-port)
     - (COMPLETED) (zhshzhou) iSCSI storage pool
     - (COMPLETED) (mark) Bridges VLAN tagging
@@ -10,11 +10,11 @@
     - (COMPLETED) [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
     - (Sheldon & royce）img search permission
 1. **UI**
-    - (yxh) jQuery widget
+    - (COMPLETE) (yxh) jQuery widget
         - Customize jquery ui widgets to match kimchi UI style.
         - For any reusable common UI component in Kimchi, make it a jquery widget.
     - (meina) Spice support
-    - Add network to edit Template
+    - (COMPLETE) Add network to edit Template
     - (COMPLETED) (meina) iSCSI storage pool UI
     - (meina) List export paths for NFS storage pool (provided by storage servers)
 
@@ -25,7 +25,6 @@
     	- Eliminate redundancy and make improvements
     - (rotru) FC storage pool
         - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
-    - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (pvital) Update system (yum, apt, zypper)
     - (sheldon) [Add/remove network from guest](https://github.com/kimchi-project/kimchi/wiki/Network-management)
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
@@ -51,8 +50,7 @@
 1.2 Sprint 3 (ends 02/19/14)
 ------------
 1. **Backend**
-    - (alinefm) Clone guest
-    - (alinefm) Create template from VM
+    - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (daniel) Add disk to an existing logical storage pool
     - (pvital) Register YUM, apt, zypper repos
     - (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
@@ -67,6 +65,8 @@
 1.2 Sprint 4 (ends 03/12/14)
 ------------
 1. **Backend**
+    - (alinefm) Clone guest
+    - (alinefm) Create template from VM
     - (sheldon) [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
     	- take a snapshot
     	- restore a snapshot
