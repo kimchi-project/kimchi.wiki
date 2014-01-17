@@ -13,7 +13,7 @@
     - (COMPLETE) (yxh) jQuery widget
         - Customize jquery ui widgets to match kimchi UI style.
         - For any reusable common UI component in Kimchi, make it a jquery widget.
-    - (meina) Spice support
+    - (COMPLETE) (meina) Spice support
     - (COMPLETE) Add network to edit Template
     - (COMPLETED) (meina) iSCSI storage pool UI
     - (meina) List export paths for NFS storage pool (provided by storage servers)
