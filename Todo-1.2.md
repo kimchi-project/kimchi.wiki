@@ -39,7 +39,6 @@
     - FC storage pool UI
     - VM Edit: Add/remove network from guest
     - (hlw) Update system UI
-    - Display discovered kimchi servers on UI
     - Manage authorization settings
     - Surfacing the help in the UI
     - (yxh) jQuery widget
@@ -89,3 +88,4 @@
         - VM Edit: snapshot revert
     - Responsive web design: use always relative size to UI widgets to enable resizing on browser
     - Responsive web design: use @media to specify UI for different screen sizes
+    - Display discovered kimchi servers on UI
