@@ -42,8 +42,8 @@
     - Manage authorization settings
     - Surfacing the help in the UI
     - (yxh) jQuery widget
-        - Apply jquery ui widgets wherever it is possible in kimchi.
-        - Import 3rd party functional jquery widget for chart/table.
+        - Apply jquery ui widgets created in kimchi.
+        - Import 3rd party jquery widget library.
 
 1.2 Sprint 3 (ends 02/19/14)
 ------------
