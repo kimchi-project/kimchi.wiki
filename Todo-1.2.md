@@ -31,7 +31,7 @@
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
     - Building the help manual
-    - NFS permission and prevalidation  
+    - (COMPLETED) NFS permission and prevalidation  
         - Add kimchi group when installation  
         - Prevalidate permission when create nfs pool
     - (pradeep) Support Image_formats  in template
