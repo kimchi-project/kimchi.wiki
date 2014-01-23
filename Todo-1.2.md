@@ -7,6 +7,7 @@
     - (COMPLETED) (mark) Bridges VLAN tagging
         - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
     - (COMPLETED) [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
+    - (COMPLETED) (royce) Discover available storage server targets
     
 1. **UI**
     - (COMPLETE) (yxh) jQuery widget
@@ -15,12 +16,11 @@
     - (COMPLETE) (meina) Spice support
     - (COMPLETE) Add network to edit Template
     - (COMPLETED) (meina) iSCSI storage pool UI
-    - (READY - BACKEND_BLOCK) (meina) List export paths for NFS storage pool (provided by storage servers)
+    - (COMPLETED) (meina) List export paths for NFS storage pool (provided by storage servers)
 
 1.2 Sprint 2 (ends 01/29/14)
 ------------
 1. **Backend**
-    - (royce) Discover available storage server targets
     - (Sheldon & royce）img search permission
     - (alinefm) Restructure backend model (framework)
     	- Eliminate redundancy and make improvements
