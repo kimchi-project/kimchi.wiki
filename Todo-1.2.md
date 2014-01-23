@@ -6,9 +6,8 @@
     - (COMPLETED) (zhshzhou) iSCSI storage pool
     - (COMPLETED) (mark) Bridges VLAN tagging
         - Reference: http://libvirt.org/formatnetwork.html (in 'Setting VLAN tag (on supported network types only)' section)
-    - (royce) Discover available storage server targets
     - (COMPLETED) [Add network to edit Template](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
-    - (Sheldon & royce）img search permission
+    
 1. **UI**
     - (COMPLETE) (yxh) jQuery widget
         - Customize jquery ui widgets to match kimchi UI style.
@@ -16,11 +15,13 @@
     - (COMPLETE) (meina) Spice support
     - (COMPLETE) Add network to edit Template
     - (COMPLETED) (meina) iSCSI storage pool UI
-    - (meina) List export paths for NFS storage pool (provided by storage servers)
+    - (READY - BACKEND_BLOCK) (meina) List export paths for NFS storage pool (provided by storage servers)
 
 1.2 Sprint 2 (ends 01/29/14)
 ------------
 1. **Backend**
+    - (royce) Discover available storage server targets
+    - (Sheldon & royce）img search permission
     - (alinefm) Restructure backend model (framework)
     	- Eliminate redundancy and make improvements
     - (rotru) FC storage pool
@@ -31,9 +32,8 @@
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
     - Building the help manual
-    - (COMPLETED) NFS permission and prevalidation  
-        - Add kimchi group when installation  
-        - Prevalidate permission when create nfs pool
+    - (COMPLETED) Prevalidate permission when create NFS pool
+    - NFS pool: Add kimchi group when installation  
     - (pradeep) Support Image_formats  in template
 1. **UI**
     - FC storage pool UI
