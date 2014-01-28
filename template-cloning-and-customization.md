@@ -6,7 +6,9 @@
     everything else is defaulted for the user, but can be edited later.
 #### template cloning:
 
-    The user may clone a template from an existing template with different name.  Later he can customize some parts of the template to save the effort to create a full new template. For example, he can update the network of the template cloned to have a new different template.
+    The user may clone a template from an existing template with different name.     
+    Later he can customize some parts of the template to save the effort to create a full new template.    
+    For example, he can update the network of the template cloned to have a new different template.  
 
 #### template update:
 now kimchi UI can just edit the template name, CPU numbers and memory size.  
