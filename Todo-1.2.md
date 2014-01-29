@@ -25,7 +25,7 @@
     - (alinefm) Restructure backend model (framework)
     	- Eliminate redundancy and make improvements
     - (rotru) FC storage pool
-        - [Descreption and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
+        - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
         - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
     - (pvital) Update system (yum, apt, zypper)
     - (COMPLETED) (sheldon) [Add/remove network from guest](https://github.com/kimchi-project/kimchi/wiki/Network-management)
