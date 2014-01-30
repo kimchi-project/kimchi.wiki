@@ -41,7 +41,7 @@
     - (hlw) Update system UI
     - Manage authorization settings
     - Surfacing the help in the UI
-    - [DROPPED](http://lists.ovirt.org/pipermail/kimchi-devel/2014-January/001513.html) (yxh) jQuery widget
+    - [(DROPPED)](http://lists.ovirt.org/pipermail/kimchi-devel/2014-January/001513.html) (yxh) jQuery widget
         - Apply jquery ui widgets created in kimchi.
         - Import 3rd party jquery widget library.
 
