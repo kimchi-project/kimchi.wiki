@@ -21,9 +21,8 @@
 1.2 Sprint 2 (ends 01/29/14)
 ------------
 1. **Backend**
-    - (Sheldon & royce）img search permission
-    - (alinefm) Restructure backend model (framework)
-    	- Eliminate redundancy and make improvements
+    - (COMPLETED) (Sheldon & royce）img search permission
+    - (COMPLETED) (alinefm) Restructure backend model (framework)
     - (rotru) FC storage pool
         - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
         - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
