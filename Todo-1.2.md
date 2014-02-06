@@ -80,16 +80,15 @@
     - ** (alinefm) Clone guest
 
 1. **UI**
-    - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
     - (meina) VM edit: list and attach/detach storage volume
     - *** Responsive web design
         - Use always relative size to UI widgets to enable resizing on browser
         - Use @media to specify UI for different screen sizes
-    - *** Responsive web design: 
     - *** Snapshot support
         - List/add/remove snapshots
         - VM Edit: snapshot revert
     - ** Display discovered kimchi servers on UI
+    - ** [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
 
 ------------
 * **  Low priority
