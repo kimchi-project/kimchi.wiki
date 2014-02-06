@@ -23,23 +23,11 @@
 1. **Backend**
     - (COMPLETED) (Sheldon & royce）img search permission
     - (COMPLETED) (alinefm) Restructure backend model (framework)
-    - (rotru) FC storage pool
-        - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
-        - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
-    - (pvital) Update system (yum, apt, zypper)
     - (COMPLETED) (sheldon) [Add/remove network from guest](https://github.com/kimchi-project/kimchi/wiki/Network-management)
-    - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
-        - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
-    - Building the help manual
     - (COMPLETED) Prevalidate permission when create NFS pool
-    - NFS pool: Add kimchi group when installation  
-    - (pradeep) Support Image_formats  in template
+    - ** NFS pool: Add kimchi group when installation  
+    - ** (pradeep) Support Image_formats  in template
 1. **UI**
-    - FC storage pool UI
-    - VM Edit: Add/remove network from guest
-    - (hlw) Update system UI
-    - Manage authorization settings
-    - Surfacing the help in the UI
     - [(DROPPED)](http://lists.ovirt.org/pipermail/kimchi-devel/2014-January/001513.html) (yxh) jQuery widget
         - Apply jquery ui widgets created in kimchi.
         - Import 3rd party jquery widget library.
@@ -47,24 +35,35 @@
 1.2 Sprint 3 (ends 02/19/14)
 ------------
 1. **Backend**
+    - (rotru) FC storage pool
+        - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
+        - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
+    - (pvital) Update system (yum, apt, zypper)
+    - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
+        - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
+    - (vianac) Building the help manual
     - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (daniel) Add disk to an existing logical storage pool
     - (pvital) Register YUM, apt, zypper repos
     - (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
         - REST API to show current CD and allow detach and attach of another ISO Volume
-    - (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
+    - ** (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
 1. **UI**
+    - FC storage pool UI
+    - VM Edit: Add/remove network from guest
+    - (hlw) Update system UI
+    - Manage authorization settings
+    - Surfacing the help in the UI
     - Update UI to make use of enriched responses
         * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
     - VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
     - (hlw) Add/remove/edit repos UI
     - Storage Pool Edit: allow add new disk to an existing logical pool
-    - Template clone UI
+    - ** Template clone UI
 
 1.2 Sprint 4 (ends 03/12/14)
 ------------
 1. **Backend**
-    - (alinefm) Clone guest
     - (alinefm) Create template from VM
     - (sheldon) [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
     	- take a snapshot
@@ -75,16 +74,24 @@
         - don't disable network/storagpool used by guest/template
         - verify template integrity: cdrom path exists
     - [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
-        - (mark) noVNC random port fix
+        - (COMPLETED) (mark) noVNC random port fix
         - (eli) Firewall configure
-    - (Sheldon&Ming) [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+    - ** (Sheldon&Ming) [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+    - ** (alinefm) Clone guest
 
 1. **UI**
     - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
     - (meina) VM edit: list and attach/detach storage volume
-    - Snapshot support
+    - *** Responsive web design
+        - Use always relative size to UI widgets to enable resizing on browser
+        - Use @media to specify UI for different screen sizes
+    - *** Responsive web design: 
+    - *** Snapshot support
         - List/add/remove snapshots
         - VM Edit: snapshot revert
-    - Responsive web design: use always relative size to UI widgets to enable resizing on browser
-    - Responsive web design: use @media to specify UI for different screen sizes
-    - Display discovered kimchi servers on UI
+    - ** Display discovered kimchi servers on UI
+
+------------
+* **  Low priority
+* *** Require a lot of work - specially on UI
+
