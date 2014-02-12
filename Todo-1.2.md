@@ -43,7 +43,7 @@
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
     - (vianac) Building the help manual
     - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
-    - (daniel) Add disk to an existing logical storage pool
+    - (COMPLETED) (daniel) Add disk to an existing logical storage pool
     - (pvital) Register YUM, apt, zypper repos
     - (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
         - REST API to show current CD and allow detach and attach of another ISO Volume
