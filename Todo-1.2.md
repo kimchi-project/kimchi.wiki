@@ -42,7 +42,7 @@
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
     - (vianac) Building the help manual
-    - (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
+    - (COMPLETED) (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (COMPLETED) (daniel) Add disk to an existing logical storage pool
     - (pvital) Register YUM, apt, zypper repos
     - (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
