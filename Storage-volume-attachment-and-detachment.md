@@ -22,18 +22,18 @@ POST /VMs/VM1/disks
 }  
 UI: We also need to enable create storage volume from UI  
 
-2) Detaching a storage volume to a VM:
-DELETE /VMs/vm1/disks/disk1:
-{
-"wipe_or_not": "yes"
-}
+2) Detaching a storage volume to a VM:  
+DELETE /VMs/vm1/disks/disk1:  
+{  
+"wipe_or_not": "yes"  
+}  
 
 Note: an active disk can not be detached
 
 3) Get /VMs/VM1/disk/disk1:
 {
-"storage_pool": "foo_pool",
-"storage_volume" "foo_volume"
+"storage_pool": "foo_pool",  
+"storage_volume" "foo_volume"  
 }  
 When a volume does not belong to any storage pool?  
 
@@ -46,7 +46,7 @@ We need to support this, to allow existing vm to leverage new storage extension.
 2) Do we support to tag the storage volume to be exclusive for one VM
 only or shareable to multiple VMs?  
 On first version we just support exclusive attatch, because we need to alert user  
-consistency will be gaurenteed by themsleves.
+consistency will be gaurenteed by themsleves. Or we just allow readonly share(such as cdrom) for the first version.  
 
 3) Do we support attach/detach a storage volume to/from a running VM?  
 Yes.  
