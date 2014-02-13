@@ -35,7 +35,7 @@
 1.2 Sprint 3 (ends 02/19/14)
 ------------
 1. **Backend**
-    - (rotru) FC storage pool
+    - (COMPLETED) (rotru) FC storage pool
         - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
         - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
     - (pvital) Update system (yum, apt, zypper)
