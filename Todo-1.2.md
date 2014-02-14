@@ -38,7 +38,7 @@
     - (COMPLETED) (rotru) FC storage pool
         - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
         - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
-    - (pvital) Update system (yum, apt, zypper)
+    - (COMPLETED) (pvital) Update system (yum, apt, zypper)
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
     - (vianac) Building the help manual
