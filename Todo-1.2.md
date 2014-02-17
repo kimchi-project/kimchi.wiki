@@ -52,6 +52,7 @@
     - FC storage pool UI
     - VM Edit: Add/remove network from guest
     - (hlw) Update system UI
+      * Patch sent: [PATCH] UI: Host Software Update Support
     - Manage authorization settings
     - Surfacing the help in the UI
     - Update UI to make use of enriched responses
