@@ -47,7 +47,7 @@
     - (pvital) Register YUM, apt, zypper repos
     - (COMPLETED) (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
         - REST API to show current CD and allow detach and attach of another ISO Volume
-    - ** (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
+    - (COMPLETED) ** (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
 1. **UI**
     - (YuXin) FC storage pool UI
     - VM Edit: Add/remove network from guest
