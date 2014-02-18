@@ -39,7 +39,7 @@
         - [Description and Use Cases](https://github.com/kimchi-project/kimchi/wiki/Kimchi-Fibre-Channel-Pools)
         - Reference: http://wiki.libvirt.org/page/NPIV_in_libvirt#NPIV_in_libvirt
     - (COMPLETED) (pvital) Update system (yum, apt, zypper)
-    - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
+    - (COMPLETED) (lagarcia) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
     - (COMPLETED) (vianac) Building the help manual
     - (COMPLETED) (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
