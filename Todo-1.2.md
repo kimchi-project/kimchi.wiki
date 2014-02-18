@@ -41,7 +41,7 @@
     - (COMPLETED) (pvital) Update system (yum, apt, zypper)
     - (ming) [Basic authorization](https://github.com/kimchi-project/kimchi/wiki/authorization)
         - Reference: http://tools.cherrypy.org/wiki/RestfulAuth
-    - (vianac) Building the help manual
+    - (COMPLETED) (vianac) Building the help manual
     - (COMPLETED) (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (COMPLETED) (daniel) Add disk to an existing logical storage pool
     - (pvital) Register YUM, apt, zypper repos
