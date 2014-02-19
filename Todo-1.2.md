@@ -44,7 +44,7 @@
     - (COMPLETED) (vianac) Building the help manual
     - (COMPLETED) (alinefm) [Improve error feedback](https://github.com/kimchi-project/kimchi/wiki/refactor-exception)
     - (COMPLETED) (daniel) Add disk to an existing logical storage pool
-    - (pvital) Register YUM, apt, zypper repos
+    - (COMPLETED) (pvital) Register YUM, apt, zypper repos
     - (COMPLETED) (rotru) [Manage guest CDROM device](https://github.com/kimchi-project/kimchi/wiki/customize-VM)
         - REST API to show current CD and allow detach and attach of another ISO Volume
     - (COMPLETED) ** (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
