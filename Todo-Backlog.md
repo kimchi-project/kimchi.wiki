@@ -8,6 +8,7 @@
 1. Resize lun
 1. [migrate to remote system](https://github.com/kimchi-project/kimchi/wiki/Live-migration)
 1. add dynamic resources
+1. Display each VM memory utilization in Guest tab
 1. Convert another hypervisor's image  
 
 **Templates**  
