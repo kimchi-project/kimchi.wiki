@@ -1,3 +1,9 @@
+**Kimchi Server**
+
+1. Save/Restore server session when Kimchi server 'stops' gracefully.
+    * Resulting from use of RAMSession
+    * http://lists.ovirt.org/pipermail/kimchi-devel/2014-February/002985.html
+
 **Guests** 
 
 1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) - [issue 63](https://github.com/kimchi-project/kimchi/issues/63)
