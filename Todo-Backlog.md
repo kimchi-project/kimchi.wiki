@@ -16,6 +16,7 @@
 1. add dynamic resources
 1. Display each VM memory utilization in Guest tab
 1. Convert another hypervisor's image  
+1. Create, restore, delete,[ manage] snapshots
 
 **Templates**  
 
