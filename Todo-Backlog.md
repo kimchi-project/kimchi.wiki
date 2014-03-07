@@ -43,6 +43,8 @@
   * List
   * Delete
   * Resize
+1. Create a logical pool from an existent VG
+  * Reference: http://ailoo.net/2011/02/use-a-lvm-volume-group-with-libvirt/
 
 **Host**  
 
