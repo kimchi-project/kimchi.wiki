@@ -71,25 +71,6 @@
     - [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
         - (COMPLETED) (mark) noVNC random port fix
         - (eli) Firewall configure
-    - ** (alinefm) Create template from VM
-    - ** (sheldon) [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
-    	- take a snapshot
-    	- restore a snapshot
-    	- manage snapshots (update, delete)
-    - ** (royce) [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
-    - ** (Sheldon&Ming) [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
-    - ** (alinefm) Clone guest
-
-1. **UI**
-    - ** (meina) VM edit: list and attach/detach storage volume
-    - *** Responsive web design
-        - Use always relative size to UI widgets to enable resizing on browser
-        - Use @media to specify UI for different screen sizes
-    - *** Snapshot support
-        - List/add/remove snapshots
-        - VM Edit: snapshot revert
-    - ** Display discovered kimchi servers on UI
-    - ** [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
 
 ------------
 * **  Low priority
