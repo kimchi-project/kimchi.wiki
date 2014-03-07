@@ -1,9 +1,3 @@
-**Kimchi Server**
-
-1. Save/Restore server session when Kimchi server 'stops' gracefully.
-    * Resulting from use of RAMSession
-    * http://lists.ovirt.org/pipermail/kimchi-devel/2014-February/002985.html
-
 **Guests** 
 
 1. [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) - [issue 63](https://github.com/kimchi-project/kimchi/issues/63)
@@ -14,13 +8,17 @@
 1. Resize lun
 1. [migrate to remote system](https://github.com/kimchi-project/kimchi/wiki/Live-migration)
 1. add dynamic resources
+1. (royce) [storage volume attach and detach](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
 1. Display each VM memory utilization in Guest tab
 1. Convert another hypervisor's image  
-1. Create, restore, delete,[ manage] snapshots
+1. [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
+   * Create, restore, delete [manage] snapshots
 
 **Templates**  
 
 1. [Clone](https://github.com/kimchi-project/kimchi/issues/196)
+1. (alinefm) Create template from VM
+1. [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
 
 **Framework**  
 
@@ -29,7 +27,13 @@
     * (pvital) openSUSE
     * debian
 1. Improve Mobile device support
-1. Search/Sort/Filter/tag resources 
+1. Search/Sort/Filter/tag resources
+1. Responsive web design
+   * Use always relative size to UI widgets to enable resizing on browser
+   * Use @media to specify UI for different screen sizes
+1. Save/Restore server session when Kimchi server 'stops' gracefully.
+    * Resulting from use of RAMSession
+    * http://lists.ovirt.org/pipermail/kimchi-devel/2014-February/002985.html
 
 **Network**  
 
@@ -67,4 +71,4 @@
 
 1. ovirt-node installer
 1. define peers
-1. discover peers
+1. [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
