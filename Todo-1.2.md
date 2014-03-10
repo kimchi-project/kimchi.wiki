@@ -57,7 +57,6 @@
     - Surfacing the help in the UI
     - (YuXin)Update UI to make use of enriched responses
         * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
-    - VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
     - (hlw) Add/remove/edit repos UI
     - (YuXin)Storage Pool Edit: allow add new disk to an existing logical pool
     - ** Template clone UI
@@ -71,6 +70,9 @@
     - [Firewall configure and noVNC random port fix](https://github.com/kimchi-project/kimchi/wiki/Firewall-configure)    
         - (COMPLETED) (mark) noVNC random port fix
         - (eli) Firewall configure
+1. **UI**
+    - (COMPLETED) VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
+
 
 ------------
 * **  Low priority
