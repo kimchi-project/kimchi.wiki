@@ -54,7 +54,6 @@
     - (hlw) Update system UI
       * Patch sent: [PATCH] UI: Host Software Update Support
     - (YuXin)Manage authorization settings
-    - Surfacing the help in the UI
     - (YuXin)Update UI to make use of enriched responses
         * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
     - (hlw) Add/remove/edit repos UI
@@ -72,7 +71,7 @@
         - (eli) Firewall configure
 1. **UI**
     - (COMPLETED) VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
-
+    - (COMPLETED) Surfacing the help in the UI
 
 ------------
 * **  Low priority
