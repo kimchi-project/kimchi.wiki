@@ -66,6 +66,7 @@
 1. backup configuration
 1. AJAX shell
 1. VNC
+1. Implement Debug Report renaming
 
 **Node**  
 
