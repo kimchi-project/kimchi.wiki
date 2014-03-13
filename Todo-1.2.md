@@ -51,8 +51,6 @@
 1. **UI**
     - (YuXin) FC storage pool UI
     - VM Edit: Add/remove network from guest
-    - (hlw) Update system UI
-      * Patch sent: [PATCH] UI: Host Software Update Support
     - (YuXin)Manage authorization settings
     - (YuXin)Update UI to make use of enriched responses
         * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
@@ -72,6 +70,8 @@
 1. **UI**
     - (COMPLETED) VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
     - (COMPLETED) Surfacing the help in the UI
+    - (COMPLETED) (hlw) Update system UI
+      * Patch sent: [PATCH] UI: Host Software Update Support
 
 ------------
 * **  Low priority
