@@ -10,7 +10,7 @@
 }
 </style>
 
-1.1 Release Text Matrix
+1.2 Release Text Matrix
 =======================
 
 Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, etc.
