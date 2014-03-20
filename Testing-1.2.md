@@ -18,10 +18,10 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | Item                          | RHEL 6.5 | Fedora 20 | Ubuntu 13.10 | openSUSE 13.1 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install**                                                                   |
-| autogen                       |      |       |          |           |
-| make                          |      |       |          |           |
-| make check                    |      |       |          |           |
-| make rpm / make deb           |      |       |          |           |
+| autogen                       |      |       |   PASS       |           |
+| make                          |      |       |   PASS       |           |
+| make check                    |      |       |   lack of pep8, [issue346](https://github.com/kimchi-project/kimchi/issues/346)      |           |
+| make rpm / make deb           |      |       |  PASS        |           |
 | rpm / deb install             |      |       |          |           |
 | autogen from dist tarball     |      |       |          |           |
 | make from dist tarball        |      |       |          |           |
