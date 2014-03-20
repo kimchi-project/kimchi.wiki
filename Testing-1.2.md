@@ -29,12 +29,12 @@ Also verify Kimchi in different browsers: Fiferox, Chrome, IE, mobile browsers, 
 | make rpm from dist tarball    |      |       |          |           |
 | service kimchid start         |      |       |          |           |
 | **Authentication** |
-| Authenticate over HTTP        |    |       |          |           |
-| Authenticate over HTTPS       |    |       |          |           |
+| Authenticate over HTTP        |    |       |     PASS     |           |
+| Authenticate over HTTPS       |    |       |     PASS     |           |
 | Authenticate as root          |    |       |          |           |
-| Authenticate as non-root      |    |       |          |           |
-| Change language at login      |    |       |          |           |
-| Logout                        |    |       |          |           |
+| Authenticate as non-root      |    |       |     PASS     |           |
+| Change language at login      |    |       |    PASS      |           |
+| Logout                        |    |       |    PASS      |           |
 | **Host Tab** |
 | Host information              |    |       |          |           |
 | CPU Usage display             |    |       |          |           |
