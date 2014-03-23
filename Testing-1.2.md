@@ -35,42 +35,42 @@ Back-end Matrix
 | Change language at login      |    |       |    PASS      |           |
 | Logout                        |    |       |    PASS      |           |
 | **Host Tab** |
-| Host information              |    |       |          |           |
-| CPU Usage display             |    |       |          |           |
-| Memory Usage display          |    |       |          |           |
-| Network bandwidth display     |    |       |          |           |
-| Disk bandwidth display        |    |       |          |           |
+| Host information              |    |       |      PASS    |           |
+| CPU Usage display             |    |       |          PASS|           |
+| Memory Usage display          |    |       |          PASS|           |
+| Network bandwidth display     |    |       |          PASS|           |
+| Disk bandwidth display        |    |       |          PASS|           |
 | Reboot / Shutdown             |    |       |          |           |
-| Debug Reports                 |    |       |          |(disabled) |
-| Software Update               |    |       |          |           |
+| Debug Reports                 |    |       |          PASS|(disabled) |
+| Software Update               |    |       |          BUG|           |
 | Repository Management         |    |       |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     |    |       |          |           |
-| Start VM                      |    |       |          |           |
-| Stop VM                       |    |       |          |           |
-| Delete VM                     |    |       |          |           |
-| Restart VM                    |    |       |          |           |
+| Create VM                     |    |       |          PASS|           |
+| Start VM                      |    |       |          PASS|           |
+| Stop VM                       |    |       |          PASS|           |
+| Delete VM                     |    |       |          PASS|           |
+| Restart VM                    |    |       |          PASS|           |
 | Edit VM                       |    |       |          |           |
-| Manage CDROM                  |    |       |          |           |
-| Screenshot                    |    |       |          |           |
+| Manage CDROM                  |    |       |          BUG|           |
+| Screenshot                    |    |       |          PASS|           |
 | VNC                           |    |       |          |           |
-| CPU Usage display             |    |       |          |           |
-| Network bandwidth display     |    |       |          |           |
-| Disk bandwidth display        |    |       |          |           |
+| CPU Usage display             |    |       |          PASS|           |
+| Network bandwidth display     |    |       |          PASS|           |
+| Disk bandwidth display        |    |       |          PASS|           |
 | **Templates Tab**|
 | New template from local path  |    |       |          |           |
 | New template from remote URL  | (disabled)|    |          |     |
-| Shallow scan choose file      |    |       |          |           |
+| Shallow scan choose file      |    |       |      PASS    |           |
 | Shallow scan choose link      |        |       |              |               |
-| Deep scan                     |    |       |              |           |
-| Update template (all fields)  |        |       |          |               |
-| Delete template               |    |       |          |           |
+| Deep scan                     |    |       |      PASS        |           |
+| Update template (all fields)  |        |       |    PASS      |               |
+| Delete template               |    |       |       PASS   |           |
 | **Storage Tab** |
 | Deactivate/Activate pool      |      |       |          |           |
 | View volumes for a pool       |      |       |          |           |
-| Create a new dir pool         |      |       |          |           |
-| Create a new nfs pool         |          |           |              |               |
-| Create a new logical pool     |          |           |              |               |
+| Create a new dir pool         |      |       |         PASS |           |
+| Create a new nfs pool         |          |           |     PASS         |               |
+| Create a new logical pool     |          |           |         PASS     |               |
 | Create a new iSCSI pool     |          |           |              |               |
 | Delete a pool                 |      |       |          |           |
 | **Network Tab** |
