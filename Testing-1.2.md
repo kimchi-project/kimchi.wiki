@@ -30,7 +30,7 @@ Back-end Matrix
 | **Authentication** |
 | Authenticate over HTTP        |    |       |     PASS     |           |
 | Authenticate over HTTPS       |    |       |     PASS     |           |
-| Authenticate as root          |    |       |          |           |
+| Authenticate as root          |    |       |   PASS       |           |
 | Authenticate as non-root      |    |       |     PASS     |           |
 | Change language at login      |    |       |    PASS      |           |
 | Logout                        |    |       |    PASS      |           |
