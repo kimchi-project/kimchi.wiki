@@ -21,12 +21,12 @@ Back-end Matrix
 | make                          |      |       |   PASS       |           |
 | make check                    |      |       |   lack of pep8, [issue346](https://github.com/kimchi-project/kimchi/issues/346)      |           |
 | make rpm / make deb           |      |       |  PASS        |           |
-| rpm / deb install             |      |       |          |           |
+| rpm / deb install             |      |       |    FAIL      |           |
 | autogen from dist tarball     |      |       |          |           |
 | make from dist tarball        |      |       |          |           |
 | make check from dist tarball  |      |       |          |           |
 | make rpm from dist tarball    |      |       |          |           |
-| service kimchid start         |      |       |          |           |
+| service kimchid start         |      |       |   PASS       |           |
 | **Authentication** |
 | Authenticate over HTTP        |    |       |     PASS     |           |
 | Authenticate over HTTPS       |    |       |     PASS     |           |
