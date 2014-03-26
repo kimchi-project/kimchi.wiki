@@ -50,7 +50,7 @@ Back-end Matrix
 | Stop VM                       |    |       |          PASS|           |
 | Delete VM                     |    |       |          PASS|           |
 | Restart VM                    |    |       |          PASS|           |
-| Edit VM                       |    |       |          |           |
+| Edit VM                       |    |       |     PASS     |           |
 | Manage CDROM                  |    |       |          BUG|           |
 | Screenshot                    |    |       |          PASS|           |
 | VNC                           |    |       |          |           |
@@ -66,13 +66,13 @@ Back-end Matrix
 | Update template (all fields)  |        |       |    PASS      |               |
 | Delete template               |    |       |       PASS   |           |
 | **Storage Tab** |
-| Deactivate/Activate pool      |      |       |          |           |
-| View volumes for a pool       |      |       |          |           |
+| Deactivate/Activate pool      |      |       |   PASS       |           |
+| View volumes for a pool       |      |       |      PASS    |           |
 | Create a new dir pool         |      |       |         PASS |           |
 | Create a new nfs pool         |          |           |     PASS         |               |
 | Create a new logical pool     |          |           |         PASS     |               |
-| Create a new iSCSI pool     |          |           |              |               |
-| Delete a pool                 |      |       |          |           |
+| Create a new iSCSI pool     |          |           |   PASS           |               |
+| Delete a pool                 |      |       |   bug       |           |
 | **Network Tab** |
 | Create new bridged network      |      |       |          |           |
 | Create new bridged VLAN network |      |       |          |           |
