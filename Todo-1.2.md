@@ -49,12 +49,10 @@
         - REST API to show current CD and allow detach and attach of another ISO Volume
     - (COMPLETED) ** (sheldon) [Template cloning and customization](https://github.com/kimchi-project/kimchi/wiki/template-cloning-and-customization)
 1. **UI**
-    - (YuXin) FC storage pool UI
     - VM Edit: Add/remove network from guest
     - (YuXin)Manage authorization settings
     - (YuXin)Update UI to make use of enriched responses
         * [The messageField should show more failed information.](https://github.com/kimchi-project/kimchi/issues/17)
-    - (hlw) Add/remove/edit repos UI
     - (YuXin)Storage Pool Edit: allow add new disk to an existing logical pool
     - ** Template clone UI
 
@@ -68,6 +66,8 @@
         - (COMPLETED) (mark) noVNC random port fix
         - (eli) Firewall configure
 1. **UI**
+    - (COMPLETED) (YuXin) FC storage pool UI
+    - (COMPLETED) (hlw) Add/remove/edit repos UI
     - (COMPLETED) VM Edit: show current CDROM attached to guest and allow attach/detach another iso volume
     - (COMPLETED) Surfacing the help in the UI
     - (COMPLETED) (hlw) Update system UI
