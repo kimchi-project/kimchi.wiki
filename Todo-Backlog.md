@@ -13,6 +13,7 @@
 1. Convert another hypervisor's image  
 1. [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot)
    * Create, restore, delete [manage] snapshots
+1. shutdown the vm.(now we just support force poweroff. we need gracefully poweroff.)
 
 **Templates**  
 
