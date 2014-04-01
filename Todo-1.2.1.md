@@ -30,7 +30,6 @@
     - List iSCSI targets available for initiator while creating iSCSI Pool
     - [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)
     - [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250)
-    - Template Edit: allow user change template icon
     - Support CDROM eject
 
 1. **UI**
@@ -38,7 +37,6 @@
     - Display iSCSI targets when iSCSI server is provided
     - [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296)
     - Properly display about template type (local or remote) using icon or text information
-    - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
     - Login flow: Switch to a traditional login flow
         - Display a dedicated login window and redirect user after login succeed (instead of displaying login window on top of Kimchi page)
 
