@@ -7,7 +7,7 @@
         - Warn user about IDE limit or use SCSI devices instead of IDE for CDROM
     - VM Edit: CPU and memory
     - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
-    - [History data view](https://github.com/kimchi-project/kimchi/wiki/Histroy-data-view)
+    - [History data view](https://github.com/kimchi-project/kimchi/issues/314)
     - Authorization: Add users and groups to VMs
     - Migration: investigate how discover Kimchi peers
     
@@ -19,7 +19,7 @@
     - Display help pages according to user language
     - VM Edit: CPU and memory
     - Manage guest disks
-    - Display history data
+    - [Display history data](https://github.com/kimchi-project/kimchi/issues/314)
     - Authorization: Properly display UI for non-root users
 
 1.2.1 Sprint 2 (ends 06/04/14)
