@@ -1,0 +1,57 @@
+1.2.1 Sprint 1 (ends 04/23/14)
+------------
+1. **Backend**
+    - Add Version/build number
+    - Add mechanism to translate help pages
+    - CDROM limit devices
+        - Warn user about IDE limit or use SCSI devices instead of IDE for CDROM
+    - VM Edit: CPU and memory
+    - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
+    - [History data view](https://github.com/kimchi-project/kimchi/wiki/Histroy-data-view)
+    - Authorization: Add users and groups to VMs
+    - Migration: investigate how discover Kimchi peers
+    
+1. **UI**
+    - Template clone
+    - Extend logical storage pool
+    - VM Edit: Manage guest network interfaces
+    - Display version/build number in UI
+    - Display help pages according to user language
+    - VM Edit: CPU and memory
+    - Manage guest disks
+    - Display history data
+    - Authorization: Properly display UI for non-root users
+
+1.2.1 Sprint 2 (ends 06/04/14)
+------------
+1. **Backend**
+    - Authorization: List VMs according to its users/groups
+    - Rename debug reports
+    - List iSCSI targets available for initiator while creating iSCSI Pool
+    - [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)
+    - [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250)
+    - Template Edit: allow user change template icon
+    - Support CDROM eject
+
+1. **UI**
+    - Enable rename debug reports button
+    - Display iSCSI targets when iSCSI server is provided
+    - [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296)
+    - Properly display about template type (local or remote) using icon or text information
+    - [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
+    - Login flow: Switch to a traditional login flow
+        - Display a dedicated login window and redirect user after login succeed (instead of displaying login window on top of Kimchi page)
+
+1.2.1 Stabilization
+------------
+1. **Backend**
+    - Add firewall configuration for openSUSE
+    - Resources integrity
+    - Bug fixes
+
+1. **UI**
+    - Allow delete multiple debug reports at once
+    - Warn user about template integrity
+    - [Update UI to make use of enriched responses](https://github.com/kimchi-project/kimchi/issues/17)                           
+    - Restructure host tab
+    - Responsive design
