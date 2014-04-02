@@ -12,15 +12,15 @@
     - Migration: investigate how discover Kimchi peers
     
 1. **UI**
-    - Template clone
-    - Extend logical storage pool
-    - VM Edit: Manage guest network interfaces
-    - Display version/build number in UI
-    - Display help pages according to user language
-    - VM Edit: CPU and memory
-    - Manage guest disks
-    - [Display history data](https://github.com/kimchi-project/kimchi/issues/314)
-    - Authorization: Properly display UI for non-root users
+    - [Template clone](https://github.com/kimchi-project/kimchi/issues/196) (adamkingit)
+    - Extend logical storage pool (hlwanghl)
+    - VM Edit: Manage guest network interfaces (YuXinHuo)
+    - Display version/build number in UI (hlwanghl)
+    - Display help pages according to user language  (adamkingit)
+    - VM Edit: CPU and memory  (adamkingit)
+    - Manage guest disks (YuXinHuo)
+    - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (hlwanghl)
+    - Authorization: Properly display UI for non-root users (hlwanghl)
 
 1.2.1 Sprint 2 (ends 06/04/14)
 ------------
