@@ -2,7 +2,7 @@
 ------------
 1. **Backend**
     - Add Version/build number (sheldon)
-    - Add mechanism to translate help pages
+    - Add mechanism to translate help pages (alinefm)
     - CDROM limit devices (royce)
         - Warn user about IDE limit or use SCSI devices instead of IDE for CDROM
     - VM Edit: CPU and memory (rotru)
