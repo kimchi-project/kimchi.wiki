@@ -12,7 +12,7 @@
     - Migration: investigate how discover Kimchi peers
     
 1. **UI**
-    - [Template clone](https://github.com/kimchi-project/kimchi/issues/196) (adamkingit)
+    - (COMPLETED) [Template clone](https://github.com/kimchi-project/kimchi/issues/196) (adamkingit)
     - Extend logical storage pool (hlwanghl)
     - VM Edit: Manage guest network interfaces (YuXinHuo)
     - Display version/build number in UI (hlwanghl)
