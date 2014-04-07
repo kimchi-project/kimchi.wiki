@@ -16,7 +16,7 @@
     - Extend logical storage pool (hlwanghl)
     - VM Edit: Manage guest network interfaces (YuXinHuo)
     - Display version/build number in UI (hlwanghl)
-    - Display help pages according to user language  (adamkingit)
+    - Display help pages according to user language  (alinefm)
     - VM Edit: CPU and memory  (adamkingit)
     - Manage guest disks (YuXinHuo)
     - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (hlwanghl)
