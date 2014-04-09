@@ -7,8 +7,8 @@
         - Warn user about IDE limit or use SCSI devices instead of IDE for CDROM
     - VM Edit: CPU and memory (rotru)
     - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)
-    - [History data view](https://github.com/kimchi-project/kimchi/issues/314)
-    - Authorization: Add users and groups to VMs
+    - [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
+    - Authorization: Add users and groups to VMs (vianac/alinefm)
     - Migration: investigate how discover Kimchi peers
     
 1. **UI**
