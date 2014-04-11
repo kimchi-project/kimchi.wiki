@@ -2,7 +2,7 @@
 ------------
 1. **Backend**
     - Add Version/build number (sheldon)
-    - Add mechanism to translate help pages (alinefm)
+    - (COMPLETED) Add mechanism to translate help pages (alinefm)
     - CDROM limit devices (royce)
         - Warn user about IDE limit or use SCSI devices instead of IDE for CDROM
     - VM Edit: CPU and memory (rotru)
@@ -16,7 +16,7 @@
     - Extend logical storage pool (hlwanghl)
     - VM Edit: Manage guest network interfaces (YuXinHuo)
     - Display version/build number in UI (hlwanghl)
-    - Display help pages according to user language  (alinefm)
+    - (COMPLETED) Display help pages according to user language  (alinefm)
     - VM Edit: CPU and memory  (adamkingit)
     - Manage guest disks (YuXinHuo)
     - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (hlwanghl)
