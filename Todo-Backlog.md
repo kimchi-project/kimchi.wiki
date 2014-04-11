@@ -68,6 +68,7 @@
 1. AJAX shell
 1. VNC
 1. Implement Debug Report renaming
+1. Add overall and detailed views to indicate progress on update packages section
 
 **Node**  
 
