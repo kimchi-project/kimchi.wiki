@@ -18,7 +18,7 @@
     - Display version/build number in UI (hlwanghl)
     - (COMPLETED) Display help pages according to user language  (alinefm)
     - VM Edit: CPU and memory  (adamkingit)
-    - Manage guest disks (YuXinHuo)
+    - Manage guest disks (Royce)
     - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (hlwanghl)
     - Authorization: Properly display UI for non-root users (hlwanghl)
 
