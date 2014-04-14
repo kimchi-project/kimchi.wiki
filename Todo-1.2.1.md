@@ -3,8 +3,8 @@
 1. **Backend**
     - Add Version/build number (sheldon)
     - (COMPLETED) Add mechanism to translate help pages (alinefm)
-    - CDROM limit devices (royce)
-        - Warn user about IDE limit or use SCSI devices instead of IDE for CDROM
+    - (COMPLETED) CDROM limit devices (royce)
+        - **Warn user about IDE limit** or use SCSI devices instead of IDE for CDROM
     - VM Edit: CPU and memory (rotru)
     - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (royce)
     - [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
