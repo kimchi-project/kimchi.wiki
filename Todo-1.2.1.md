@@ -1,7 +1,7 @@
 1.2.1 Sprint 1 (ends 04/23/14)
 ------------
 1. **Backend**
-    - Add Version/build number (sheldon)
+    - (COMPLETED) Add Version/build number (sheldon)
     - (COMPLETED) Add mechanism to translate help pages (alinefm)
     - (COMPLETED) CDROM limit devices (royce)
         - **Warn user about IDE limit** or use SCSI devices instead of IDE for CDROM
