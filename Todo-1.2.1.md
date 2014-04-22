@@ -15,7 +15,7 @@
     - (COMPLETED) [Template clone](https://github.com/kimchi-project/kimchi/issues/196) (adamkingit)
     - Extend logical storage pool (hlwanghl)
     - VM Edit: Manage guest network interfaces (YuXinHuo)
-    - Display version/build number in UI (adamkingit)
+    - (COMPLETED) Display version/build number in UI (adamkingit)
     - (COMPLETED) Display help pages according to user language  (alinefm)
     - VM Edit: CPU and memory  (adamkingit)
     - Manage guest disks (Royce)
