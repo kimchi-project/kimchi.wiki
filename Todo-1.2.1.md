@@ -8,7 +8,7 @@
     - VM Edit: CPU and memory (rotru)
     - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (royce)
     - [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
-    - Authorization: Add users and groups to VMs (vianac/alinefm)
+    - (COMPLETED) Authorization: Add users and groups to VMs (vianac/alinefm)
     - Migration: investigate how discover Kimchi peers (sheldon/ming)
     
 1. **UI**
