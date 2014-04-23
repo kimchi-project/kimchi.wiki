@@ -19,7 +19,7 @@
     - (COMPLETED) Display help pages according to user language  (alinefm)
     - VM Edit: CPU and memory  (adamkingit)
     - Manage guest disks (Royce)
-    - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (hlwanghl)
+    - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (adamkingit)
     - Authorization: Properly display UI for non-root users (hlwanghl)
 
 1.2.1 Sprint 2 (ends 06/04/14)
