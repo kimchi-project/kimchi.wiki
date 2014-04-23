@@ -5,7 +5,7 @@
     - (COMPLETED) Add mechanism to translate help pages (alinefm)
     - (COMPLETED) CDROM limit devices (royce)
         - **Warn user about IDE limit** or use SCSI devices instead of IDE for CDROM
-    - VM Edit: CPU and memory (rotru)
+    - (COMPLETED) VM Edit: CPU and memory (rotru)
     - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (royce)
     - [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
     - (COMPLETED) Authorization: Add users and groups to VMs (vianac/alinefm)
@@ -17,7 +17,7 @@
     - VM Edit: Manage guest network interfaces (YuXinHuo)
     - (COMPLETED) Display version/build number in UI (adamkingit)
     - (COMPLETED) Display help pages according to user language  (alinefm)
-    - VM Edit: CPU and memory  (adamkingit)
+    - (COMPLETED) VM Edit: CPU and memory  (adamkingit)
     - Manage guest disks (Royce)
     - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (adamkingit)
     - Authorization: Properly display UI for non-root users (hlwanghl)
