@@ -7,7 +7,7 @@
         - **Warn user about IDE limit** or use SCSI devices instead of IDE for CDROM
     - (COMPLETED) VM Edit: CPU and memory (rotru)
     - [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (royce)
-    - [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
+    - (COMPLETED) [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
     - (COMPLETED) Authorization: Add users and groups to VMs (vianac/alinefm)
     - Migration: investigate how discover Kimchi peers (sheldon/ming)
     
@@ -19,7 +19,7 @@
     - (COMPLETED) Display help pages according to user language  (alinefm)
     - (COMPLETED) VM Edit: CPU and memory  (adamkingit)
     - Manage guest disks (Royce)
-    - [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (adamkingit)
+    - (COMPLETED) [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (adamkingit)
     - Authorization: Properly display UI for non-root users (hlwanghl)
 
 1.2.1 Sprint 2 (ends 06/04/14)
