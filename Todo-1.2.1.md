@@ -30,7 +30,7 @@
     - List iSCSI targets available for initiator while creating iSCSI Pool
     - [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)
     - [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250)
-    - Support CDROM eject
+    - Support CDROM eject (royce)
     - Secure VM connection (shaohef)
 
 1. **UI**
