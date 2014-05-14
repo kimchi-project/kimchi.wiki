@@ -31,13 +31,14 @@
     - [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)
     - [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250)
     - Support CDROM eject
+    - Secure VM connection (shaohef)
 
 1. **UI**
     - Enable rename debug reports button
     - Display iSCSI targets when iSCSI server is provided
     - [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296) (wenwang)
     - Properly display about template type (local or remote) using icon or text information
-    - Login flow: Switch to a traditional login flow
+    - Login flow: Switch to a traditional login flow (YuXin)
         - Display a dedicated login window and redirect user after login succeed (instead of displaying login window on top of Kimchi page)
 
 1.2.1 Stabilization
