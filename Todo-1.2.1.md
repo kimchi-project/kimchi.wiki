@@ -25,7 +25,7 @@
 1.2.1 Sprint 2 (ends 06/04/14)
 ------------
 1. **Backend**
-    - Authorization: List VMs according to its users/groups
+    - Authorization: List VMs according to its users/groups (vianac)
     - Rename debug reports
     - List iSCSI targets available for initiator while creating iSCSI Pool
     - [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)
@@ -35,7 +35,7 @@
 1. **UI**
     - Enable rename debug reports button
     - Display iSCSI targets when iSCSI server is provided
-    - [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296)
+    - [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296) (wenwang)
     - Properly display about template type (local or remote) using icon or text information
     - Login flow: Switch to a traditional login flow
         - Display a dedicated login window and redirect user after login succeed (instead of displaying login window on top of Kimchi page)
