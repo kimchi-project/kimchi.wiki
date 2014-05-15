@@ -34,7 +34,7 @@
     - [ ] Secure VM connection (shaohef)
 
 1. **UI**
-    - [ ] Enable rename debug reports button
+    - [ ] Enable rename debug reports button (Hongliang)
     - [ ] Display iSCSI targets when iSCSI server is provided
     - [ ] [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296) (wenwang)
     - [ ] Properly display about template type (local or remote) using icon or text information
