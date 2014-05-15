@@ -32,6 +32,7 @@
     - [ ] [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250) 
     - [ ] Support CDROM eject (royce)
     - [ ] Secure VM connection (shaohef)
+    - [ ] PCI passthrough (zhengsheng)
 
 1. **UI**
     - [ ] Enable rename debug reports button (Hongliang)
