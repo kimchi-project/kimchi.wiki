@@ -9,7 +9,7 @@
     - [x] [Manage guest disks](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment) (royce)
     - [x] [History data view](https://github.com/kimchi-project/kimchi/issues/314) (alinefm)
     - [x] Authorization: Add users and groups to VMs (vianac/alinefm)
-    - Migration: investigate how discover Kimchi peers (sheldon/ming)
+    - [ ] Migration: investigate how discover Kimchi peers (sheldon/ming)
     
 1. **UI**
     - [x] [Template clone](https://github.com/kimchi-project/kimchi/issues/196) (adamkingit)
@@ -20,7 +20,7 @@
     - [x] VM Edit: CPU and memory  (adamkingit)
     - [x] Manage guest disks (Royce)
     - [x] [Display history data](https://github.com/kimchi-project/kimchi/issues/314) (adamkingit)
-    - Authorization: Properly display UI for non-root users (hlwanghl)
+    - [ ] Authorization: Properly display UI for non-root users (hlwanghl)
 
 1.2.1 Sprint 2 (ends 06/04/14)
 ------------
