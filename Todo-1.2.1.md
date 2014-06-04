@@ -13,7 +13,7 @@
     
 1. **UI**
     - [x] [Template clone](https://github.com/kimchi-project/kimchi/issues/196) (adamkingit)
-    - Extend logical storage pool (hlwanghl)
+    - [x] Extend logical storage pool (hlwanghl)
     - [x] VM Edit: Manage guest network interfaces (YuXinHuo)
     - [x] Display version/build number in UI (adamkingit)
     - [x] Display help pages according to user language  (alinefm)
