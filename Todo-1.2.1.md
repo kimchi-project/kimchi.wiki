@@ -29,7 +29,7 @@
     - [ ] Rename debug reports (Hongliang)
     - [ ] List iSCSI targets available for initiator while creating iSCSI Pool (shaohef)
     - [ ] [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)(royce)
-    - [ ] [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250) 
+    - [ ] [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250) (YuXinHuo/shaohef)
     - [ ] Support CDROM eject (royce)
     - [ ] Secure VM connection (shaohef)
     - [ ] PCI passthrough (zhengsheng)
