@@ -7,7 +7,6 @@ There are several ways to communicate with the Kimchi team:
   * Subscribe to mail lists:
      * kimchi-devel: http://lists.ovirt.org/mailman/listinfo/kimchi-devel
      * kimchi-users: http://lists.ovirt.org/mailman/listinfo/kimchi-users
-  * Meeting logs are at [http://kimchi-project.github.io/kimchi/meetings/](http://kimchi-project.github.io/kimchi/meetings/)
 
 ### IRC
 
@@ -16,3 +15,4 @@ There are several ways to communicate with the Kimchi team:
 
 ### Scrum
 Weekly scrums are held by IRC at 09:00AM EDT on Wednesdays
+  * Meeting logs are at [http://kimchi-project.github.io/kimchi/meetings/](http://kimchi-project.github.io/kimchi/meetings/)
