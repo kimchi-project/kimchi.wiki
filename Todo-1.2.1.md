@@ -37,7 +37,7 @@
 1. **UI**
     - [ ] Enable rename debug reports button (Hongliang)
     - [ ] Display iSCSI targets when iSCSI server is provided
-    - [ ] [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296) (wenwang)
+    - [x] [debug report: kimchi UI should not waiting while generating reports](https://github.com/kimchi-project/kimchi/issues/296) (wenwang)
     - [x] Properly display about template type (local or remote) using icon or text information (sheldon)
     - [ ] Login flow: Switch to a traditional login flow (YuXin)
         - Display a dedicated login window and redirect user after login succeed (instead of displaying login window on top of Kimchi page)
