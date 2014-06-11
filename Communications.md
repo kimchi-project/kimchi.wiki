@@ -1,6 +1,6 @@
 There are several ways to communicate with the Kimchi team:
 
-### Google Group
+### E-Mail
   * Mailing Lists:
      * For developers: kimchi-devel@ovirt.org
      * For users feedback: kimchi-users@ovirt.org
