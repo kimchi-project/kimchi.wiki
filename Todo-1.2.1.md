@@ -27,7 +27,7 @@
 1. **Backend**
     - [ ] ~~Authorization: List VMs according to its users/groups (vianac)~~ (moved to next release)
     - [ ] Rename debug reports (Hongliang)
-    - [ ] List iSCSI targets available for initiator while creating iSCSI Pool (shaohef)
+    - [x] List iSCSI targets available for initiator while creating iSCSI Pool (shaohef)
     - [x] [Create a default pool for ISO images ootb](https://github.com/kimchi-project/kimchi/issues/313)(royce)
     - [x] [Network template and local template should be distinguished](https://github.com/kimchi-project/kimchi/issues/250) (YuXinHuo/shaohef)
     - [x] Support CDROM eject (royce)
