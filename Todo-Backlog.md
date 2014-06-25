@@ -20,6 +20,7 @@
 1. [Clone](https://github.com/kimchi-project/kimchi/issues/196)
 1. (alinefm) Create template from VM
 1. [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231)
+1. Import existed disk image and make template from it
 
 **Framework**  
 
@@ -35,6 +36,7 @@
 1. Save/Restore server session when Kimchi server 'stops' gracefully.
     * Resulting from use of RAMSession
     * http://lists.ovirt.org/pipermail/kimchi-devel/2014-February/002985.html
+1. Download iso/image disk and make it available in ootb ISO pool.
 
 **Network**  
 
