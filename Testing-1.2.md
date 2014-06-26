@@ -17,9 +17,9 @@ Back-end Matrix
 | Item                          | RHEL 6.5 | Fedora 20 | Ubuntu 13.10 | openSUSE 13.1 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install**                                                                   |
-| autogen                       |      |       |   PASS       |           |
-| make                          |      |       |   PASS       |           |
-| make check                    |      |       |   lack of pep8, [issue346](https://github.com/kimchi-project/kimchi/issues/346)      |           |
+| autogen                       |  PASS    |       |   PASS       |           |
+| make                          |  PASS    |       |   PASS       |           |
+| make check                    |  PASS    |       |   lack of pep8, [issue346](https://github.com/kimchi-project/kimchi/issues/346)      |           |
 | make rpm / make deb           |      |       |  PASS        |           |
 | rpm / deb install             |      |       |    FAIL      |           |
 | autogen from dist tarball     |      |       |          |           |
