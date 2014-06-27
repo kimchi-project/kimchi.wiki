@@ -88,5 +88,5 @@ root users: console settings and virtualization resources management
 non-root users: manage or use VMs assigned to them
         admin role: edit & delete their VMs
         user role: stop, start, vnc their VMs
-	they only have access to 'Guests' tab
-	In 'Guests' tab, only list VMs that they have a admin or user role
+        they only have access to 'Guests' tab
+        In 'Guests' tab, only list VMs that they have a admin or user role
