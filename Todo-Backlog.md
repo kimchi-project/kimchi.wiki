@@ -77,3 +77,16 @@
 1. ovirt-node installer
 1. define peers
 1. [Discover kimchi servers on same network](https://github.com/kimchi-project/kimchi/wiki/Federation-support)
+
+**Security**  
+
+root users: console settings and virtualization resources management
+	full access to 'Host', 'Guests', 'Templates', 'Storage', 'Network'
+	all root users can see all the guests, templates, storage pools and volumns, networks no matter who created it
+	for created vms, assign to non-root users with either an admin or user role
+                    
+non-root users: manage or use VMs assigned to them
+        admin role: edit & delete their VMs
+        user role: stop, start, vnc their VMs
+	they only have access to 'Guests' tab
+	In 'Guests' tab, only list VMs that they have a admin or user role
