@@ -7,7 +7,4 @@
 ####Earlier releases 
 Released content will be linked here:
 
-
-[Kimchi 1.1 content](https://github.com/kimchi-project/kimchi/wiki/Todo-1.1) and [test results](https://github.com/kimchi-project/kimchi/wiki/Testing-1.1)
-
-[Kimchi 1.2](https://github.com/kimchi-project/kimchi/wiki/Todo-1.2)
+[Kimchi 1.2.1 content](https://github.com/kimchi-project/kimchi/wiki/Todo-1.2.1)
