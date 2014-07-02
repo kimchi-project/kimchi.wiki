@@ -1,9 +1,19 @@
 1.2.1 Sprint 1 (ends 07/23/14)
 ------------
 1. **Backend**
-    
+    [ ] Authorization: Filter VMs according to logged user and users/groups info
+    [ ] Authorization: Add API to list system users and groups
+    [ ] ISO pool: Support to upload ISO
+    [ ] ISO pool: Support to download ISO from URL
+    [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool
     
 1. **UI**
+    [ ] Authorization: remove/disable [+] icon from non-root users view
+    [ ] Authorization: remove/disable actions menu from templates/storages/networks for non-rooot users
+    [ ] Authorization: remove/disable repositories/packages update/debug reports for non-root users
+    [ ] Authorization: allow root user specify users/groups to a VM
+    [ ] ISO pool: Support to upload ISO
+    [ ] ISO pool: Support to download ISO from URL
     
 1.2.1 Sprint 2 (ends 09/03/14)
 ------------
