@@ -4,8 +4,8 @@
     - [ ] Authorization: Filter VMs according to logged user and users/groups info
     - [ ] Authorization: Add API to list system users and groups
     - [ ] ISO pool: Support to upload ISO
-    - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool
-    - [ ] Create template from img file 
+    - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool(lvroyce)
+    - [ ] Create template from img file (lvroyce)
     
 1. **UI**
     - [ ] Authorization: remove/disable [+] icon from non-root users view
