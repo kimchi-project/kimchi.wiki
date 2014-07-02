@@ -4,8 +4,8 @@
     - [ ] Authorization: Filter VMs according to logged user and users/groups info
     - [ ] Authorization: Add API to list system users and groups
     - [ ] ISO pool: Support to upload ISO
-    - [ ] ISO pool: Support to download ISO from URL
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool
+    - [ ] Create template from img file 
     
 1. **UI**
     - [ ] Authorization: remove/disable [+] icon from non-root users view
@@ -18,7 +18,7 @@
 1.3 Sprint 2 (ends 09/03/14)
 ------------
 1. **Backend**
-    
+    - [ ] ISO pool: Support to download ISO from URL    
 
 1. **UI**
     
