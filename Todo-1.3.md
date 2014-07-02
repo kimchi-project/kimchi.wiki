@@ -19,6 +19,7 @@
 ------------
 1. **Backend**
     - [ ] ISO pool: Support to download ISO from URL    
+    - [ ] Create template from VM
 
 1. **UI**
     
