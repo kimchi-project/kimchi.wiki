@@ -10,7 +10,7 @@
 1. **UI**
     - [ ] Authorization: remove/disable [+] icon from non-root users view
     - [ ] Authorization: remove/disable actions menu from templates/storages/networks for non-rooot users
-    - [ ] Authorization: remove/disable repositories/packages update/debug reports for non-root users
+    - [ ] Authorization: remove/disable repositories/packages update/debug reports for non-root users(wenwang)
     - [ ] Authorization: allow root user specify users/groups to a VM
     - [ ] ISO pool: Support to upload ISO
     - [ ] ISO pool: Support to download ISO from URL
