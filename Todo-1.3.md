@@ -1,4 +1,4 @@
-1.2.1 Sprint 1 (ends 07/23/14)
+1.3 Sprint 1 (ends 07/23/14)
 ------------
 1. **Backend**
     - [ ] Authorization: Filter VMs according to logged user and users/groups info
@@ -15,7 +15,7 @@
     - [ ] ISO pool: Support to upload ISO
     - [ ] ISO pool: Support to download ISO from URL
     
-1.2.1 Sprint 2 (ends 09/03/14)
+1.3 Sprint 2 (ends 09/03/14)
 ------------
 1. **Backend**
     
@@ -23,7 +23,7 @@
 1. **UI**
     
 
-1.2.1 Stabilization
+1.3 Stabilization
 ------------
 1. **Backend**
     
