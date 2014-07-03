@@ -1,6 +1,7 @@
 1.3 Sprint 1 (ends 07/23/14)
 ------------
 1. **Backend**
+    - [ ] Backend/frontend API to get user's role root/non-root
     - [ ] Authorization: Add API to list system users and groups
     - [ ] Authorization: Add API to assign users/groups to a VM
     - [ ] Authorization: Filter VMs according to logged user and users/groups info
