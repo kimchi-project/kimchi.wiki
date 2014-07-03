@@ -8,10 +8,10 @@
     - [ ] Create template from img file (lvroyce)
     
 1. **UI**
-    - [ ] Authorization: remove/disable [+] icon from non-root users view(wenwang)
-    - [ ] Authorization: remove/disable actions menu from templates/storages/networks for non-rooot users(wenwang)
-    - [ ] Authorization: remove/disable repositories/packages update/debug reports for non-root users(wenwang)
-    - [ ] Authorization: allow root user specify users/groups to a VM
+    - [ ] Authorization: remove host/template tabs for non-root users(wenwang)
+    - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users(wenwang)
+    - [ ] Authorization: remove [+] icon from non-root users view(wenwang)
+    - [ ] Authorization: allow root user specify users/groups to a VM(Yu Xin)
     - [ ] ISO pool: Support to upload ISO
     - [ ] ISO pool: Support to download ISO from URL
     
