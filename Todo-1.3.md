@@ -4,7 +4,7 @@
     - [ ] Backend/frontend API to get user's role root/non-root
     - [ ] Authorization: Add API to list system users and groups
     - [ ] Authorization: Add API to assign users/groups to a VM
-    - [ ] Authorization: Filter VMs according to logged user and users/groups info
+    - [ ] Authorization: Filter VMs according to logged user and users/groups info (cd1)
     - [ ] ISO pool: Support to upload ISO
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool(lvroyce)
     - [ ] Create template from img file (lvroyce)
