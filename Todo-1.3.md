@@ -1,8 +1,9 @@
 1.3 Sprint 1 (ends 07/23/14)
 ------------
 1. **Backend**
-    - [ ] Authorization: Filter VMs according to logged user and users/groups info
     - [ ] Authorization: Add API to list system users and groups
+    - [ ] Authorization: Add API to assign users/groups to a VM
+    - [ ] Authorization: Filter VMs according to logged user and users/groups info
     - [ ] ISO pool: Support to upload ISO
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool(lvroyce)
     - [ ] Create template from img file (lvroyce)
