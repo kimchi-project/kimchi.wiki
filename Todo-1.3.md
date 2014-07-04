@@ -23,9 +23,11 @@
 1. **Backend**
     - [ ] ISO pool: Support to download ISO from URL    
     - [ ] Create template from VM
+    - [ ] Discover Kimchi peers
 
 1. **UI**
     - [ ] ISO pool: Support to download ISO from URL(Hong Liang)
+    - [ ] List Kimchi peers
 
 1.3 Stabilization
 ------------
