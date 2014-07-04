@@ -14,8 +14,8 @@
     - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users(wenwang)
     - [ ] Authorization: remove [+] icon from non-root users view(wenwang)
     - [ ] Authorization: allow root user specify users/groups to a VM(Yu Xin)
-    - [ ] ISO pool: Support to upload ISO
-    - [ ] ISO pool: Support to download ISO from URL
+    - [ ] ISO pool: Support to upload ISO(Hong Liang)
+    - [ ] ISO pool: Support to download ISO from URL(Hong Liang)
     
 1.3 Sprint 2 (ends 09/03/14)
 ------------
