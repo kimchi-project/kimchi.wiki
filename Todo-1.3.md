@@ -6,15 +6,17 @@
     - [x] Authorization: Add API to assign users/groups to a VM (commit 4c7c402)
     - [ ] Authorization: Filter VMs according to logged user and users/groups info (cd1)
     - [ ] ISO pool: Support to upload ISO
-    - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool(lvroyce)
+    - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Create template from img file (lvroyce)
+    - [ ] SMT support on templates (christy)
     
 1. **UI**
-    - [ ] Authorization: remove host/template tabs for non-root users(wenwang)
-    - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users(wenwang)
-    - [ ] Authorization: remove [+] icon from non-root users view(wenwang)
-    - [ ] Authorization: allow root user specify users/groups to a VM(Yu Xin)
-    - [ ] ISO pool: Support to upload ISO(Hong Liang)
+    - [ ] Authorization: remove host/template tabs for non-root users (wenwang)
+    - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
+    - [ ] Authorization: remove [+] icon from non-root users view (wenwang)
+    - [ ] Authorization: allow root user specify users/groups to a VM (Yu Xin)
+    - [ ] ISO pool: Support to upload ISO (Hong Liang)
+    - [ ] SMT support on templates
     
 1.3 Sprint 2 (ends 09/03/14)
 ------------
