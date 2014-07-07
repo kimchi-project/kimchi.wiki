@@ -9,7 +9,7 @@
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Create template from img file (lvroyce)
     - [ ] SMT support on templates (christy)
-    - [ ] VM ticket support (sheldon)
+    - [ ] VM ticket support (Sheldon)
     - [ ] PCI passthrough (Zhengsheng Zhou)
     
 1. **UI**
