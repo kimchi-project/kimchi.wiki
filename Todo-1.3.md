@@ -1,7 +1,7 @@
 1.3 Sprint 1 (ends 07/23/14)
 ------------
 1. **Backend**
-    - [ ] Update /login API to return user's role root/non-root
+    - [ ] Update /login API to return user's role root/non-root (alinefm)
     - [x] Authorization: Add API to list system users and groups (commit fe2fd1db)
     - [x] Authorization: Add API to assign users/groups to a VM (commit 4c7c402)
     - [ ] Authorization: Filter VMs according to logged user and users/groups info (cd1)
