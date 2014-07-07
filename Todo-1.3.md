@@ -9,7 +9,7 @@
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Create template from img file (lvroyce)
     - [ ] SMT support on templates (christy)
-    - [ ] VM ticket support (Sheldon)
+    - [ ] VM ticket support (Sheldon Feng)
     - [ ] PCI passthrough (Zhengsheng Zhou)
     
 1. **UI**
@@ -26,10 +26,12 @@
     - [ ] ISO pool: Support to download ISO from URL    
     - [ ] Create template from VM
     - [ ] Discover Kimchi peers （Simon Jin）
+    - [ ] Asynchronous event notify （Sheldon Feng/Zhengsheng Zhou）
 
 1. **UI**
     - [ ] ISO pool: Support to download ISO from URL(Hong Liang)
     - [ ] List Kimchi peers
+    - [ ] Asynchronous event notify （WenWang）
 
 1.3 Stabilization
 ------------
