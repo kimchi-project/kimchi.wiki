@@ -9,6 +9,8 @@
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Create template from img file (lvroyce)
     - [ ] SMT support on templates (christy)
+    - [ ] VM ticket support (sheldon)
+    - [ ] PCI passthrough (Zhengsheng Zhou)
     
 1. **UI**
     - [ ] Authorization: remove host/template tabs for non-root users (wenwang)
@@ -23,7 +25,7 @@
 1. **Backend**
     - [ ] ISO pool: Support to download ISO from URL    
     - [ ] Create template from VM
-    - [ ] Discover Kimchi peers
+    - [ ] Discover Kimchi peers （Simon Jin）
 
 1. **UI**
     - [ ] ISO pool: Support to download ISO from URL(Hong Liang)
