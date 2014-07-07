@@ -25,7 +25,7 @@
 1. **Backend**
     - [ ] ISO pool: Support to download ISO from URL    
     - [ ] Create template from VM
-    - [ ] Discover Kimchi peers （Simon Jin）
+    - [ ] Discover Kimchi peers （alinefm）
     - [ ] Asynchronous event notify （Sheldon Feng/Zhengsheng Zhou）
 
 1. **UI**
