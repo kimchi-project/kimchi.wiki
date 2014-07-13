@@ -5,20 +5,19 @@
     - [x] Authorization: Add API to list system users and groups (commit fe2fd1db)
     - [x] Authorization: Add API to assign users/groups to a VM (commit 4c7c402)
     - [ ] Authorization: Filter VMs according to logged user and users/groups info (cd1)
-    - [ ] ISO pool: Support to upload ISO
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Create template from img file (lvroyce)
-    - [ ] SMT support on templates (christy)
     - [ ] VM ticket support (Sheldon Feng)
     - [ ] PCI passthrough (Zhengsheng Zhou)
+    - [ ] Rename debug reports (Hongliang)
     
 1. **UI**
     - [ ] Authorization: remove host/template tabs for non-root users (wenwang)
     - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
     - [ ] Authorization: remove [+] icon from non-root users view (wenwang)
     - [ ] Authorization: allow root user specify users/groups to a VM (Yu Xin)
-    - [ ] ISO pool: Support to upload ISO (Hong Liang)
-    - [ ] SMT support on templates
+    - [ ] VM Edit: Enable PCI passthrough support
+    - [ ] Rename debug reports (Hongliang)
     
 1.3 Sprint 2 (ends 09/03/14)
 ------------
@@ -27,15 +26,25 @@
     - [ ] Create template from VM (alinefm)
     - [ ] Discover Kimchi peers（alinefm)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
+    - [ ] ISO pool: Support to upload ISO
 
 1. **UI**
     - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
     - [ ] List Kimchi peers
     - [ ] Asynchronous event notify（WenWang）
+    - [ ] ISO pool: Support to upload ISO (Hong Liang)
+    - [ ] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c)
 
 1.3 Stabilization
 ------------
 1. **Backend**
-    
+    - [ ] Add firewall configuration for openSUSE
+    - [ ] Resources integrity
+    - [ ] Bug fixes
 
 1. **UI**
+    - [ ] Allow delete multiple debug reports at once
+    - [ ] Warn user about template integrity
+    - [ ] [Update UI to make use of enriched responses](https://github.com/kimchi-project/kimchi/issues/17)                           
+    - [ ] Restructure host tab
+    - [ ] Responsive design
