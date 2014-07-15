@@ -12,11 +12,11 @@
     - [ ] Rename debug reports (Hongliang)
     
 1. **UI**
+    - [ ] VM Edit: Enable PCI passthrough support
     - [ ] Authorization: remove host/template tabs for non-root users (wenwang)
     - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
     - [ ] Authorization: remove [+] icon from non-root users view (wenwang)
     - [ ] Authorization: allow root user specify users/groups to a VM (Yu Xin)
-    - [ ] VM Edit: Enable PCI passthrough support
     - [ ] Rename debug reports (Hongliang)
     
 1.3 Sprint 2 (ends 09/03/14)
@@ -29,7 +29,7 @@
     - [ ] ISO pool: Support to upload ISO
 
 1. **UI**
-    - [ ] Host device passthrough(PCI passthrough)
+    - [ ] Improve Host device passthrough(PCI passthrough)
     - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
     - [ ] List Kimchi peers
     - [ ] Asynchronous event notify（WenWang）
