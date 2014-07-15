@@ -9,7 +9,7 @@
     - [ ] Create template from img file (lvroyce)
     - [ ] VM ticket support (Sheldon Feng)
     - [ ] Host device passthrough(PCI passthrough) (Zhengsheng Zhou)
-    - [ ] Rename debug reports (Hongliang)
+    - [x] Rename debug reports (Hongliang)
     
 1. **UI**
     - [ ] VM Edit: Enable PCI passthrough support (Yu Xin)
@@ -17,7 +17,7 @@
     - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
     - [ ] Authorization: remove [+] icon from non-root users view (wenwang)
     - [ ] Authorization: allow root user specify users/groups to a VM (Yu Xin)
-    - [ ] Rename debug reports (Hongliang)
+    - [x] Rename debug reports (Hongliang)
     
 1.3 Sprint 2 (ends 09/03/14)
 ------------
