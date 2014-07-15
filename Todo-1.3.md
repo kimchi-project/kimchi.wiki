@@ -12,7 +12,7 @@
     - [ ] Rename debug reports (Hongliang)
     
 1. **UI**
-    - [ ] VM Edit: Enable PCI passthrough support
+    - [ ] VM Edit: Enable PCI passthrough support (Yu Xin)
     - [ ] Authorization: remove host/template tabs for non-root users (wenwang)
     - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
     - [ ] Authorization: remove [+] icon from non-root users view (wenwang)
