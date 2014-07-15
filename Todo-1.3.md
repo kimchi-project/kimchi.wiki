@@ -29,12 +29,12 @@
     - [ ] ISO pool: Support to upload ISO
 
 1. **UI**
+    - [ ] Host device passthrough(PCI passthrough)
     - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
     - [ ] List Kimchi peers
     - [ ] Asynchronous event notify（WenWang）
     - [ ] ISO pool: Support to upload ISO (Hong Liang)
     - [ ] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c)
-    - [ ] Host device passthrough(PCI passthrough)
 
 1.3 Stabilization
 ------------
