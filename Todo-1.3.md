@@ -8,7 +8,7 @@
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Create template from img file (lvroyce)
     - [ ] VM ticket support (Sheldon Feng)
-    - [ ] PCI passthrough (Zhengsheng Zhou)
+    - [ ] Host device passthrough(PCI passthrough) (Zhengsheng Zhou)
     - [ ] Rename debug reports (Hongliang)
     
 1. **UI**
@@ -34,6 +34,7 @@
     - [ ] Asynchronous event notify（WenWang）
     - [ ] ISO pool: Support to upload ISO (Hong Liang)
     - [ ] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c)
+    - [ ] Host device passthrough(PCI passthrough)
 
 1.3 Stabilization
 ------------
