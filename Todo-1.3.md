@@ -27,6 +27,7 @@
     - [ ] Discover Kimchi peers（alinefm)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
     - [ ] ISO pool: Support to upload ISO
+    - [ ] Migration（Simon Jin)
 
 1. **UI**
     - [ ] Improve Host device passthrough(PCI passthrough)
