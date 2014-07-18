@@ -19,6 +19,9 @@
     - [ ] Authorization: allow root user specify users/groups to a VM (Yu Xin)
     - [x] Rename debug reports (Hongliang)
     
+1.3 Sprint 1 Stabilization (ends 08/13/14)
+------------
+
 1.3 Sprint 2 (ends 09/03/14)
 ------------
 1. **Backend**
@@ -36,6 +39,9 @@
     - [ ] Asynchronous event notify（WenWang）
     - [ ] ISO pool: Support to upload ISO (Hong Liang)
     - [ ] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c)
+
+1.3 Sprint 2 Stabilization (ends 09/24/14)
+------------
 
 1.3 Stabilization
 ------------
