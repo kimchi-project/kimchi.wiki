@@ -21,6 +21,7 @@
     
 1.3 Sprint 1 Stabilization (ends 08/13/14)
 ------------
+Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/kimchi/issues?milestone=14&state=open
 
 1.3 Sprint 2 (ends 09/03/14)
 ------------
@@ -42,13 +43,13 @@
 
 1.3 Sprint 2 Stabilization (ends 09/24/14)
 ------------
+Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/kimchi/issues?milestone=14&state=open
 
 1.3 Stabilization
 ------------
 1. **Backend**
     - [ ] Add firewall configuration for openSUSE
     - [ ] Resources integrity
-    - [ ] Bug fixes
 
 1. **UI**
     - [ ] Allow delete multiple debug reports at once
