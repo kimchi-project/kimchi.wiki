@@ -29,7 +29,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
 ------------
 1. **Backend**
     - [ ] ISO pool: Support to download ISO from URL    
-    - [ ] Create template from VM (alinefm)
+    - [ ] Create template from VM
     - [ ] Discover Kimchi peers（alinefm)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
     - [ ] ISO pool: Support to upload ISO
