@@ -13,9 +13,9 @@
     
 1. **UI**
     - [ ] VM Edit: Enable PCI passthrough support (Yu Xin)
-    - [ ] Authorization: remove host/template tabs for non-root users (wenwang)
-    - [ ] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
-    - [ ] Authorization: remove [+] icon from non-root users view (wenwang)
+    - [x] Authorization: remove host/template tabs for non-root users (wenwang)
+    - [x] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
+    - [x] Authorization: remove [+] icon from non-root users view (wenwang)
     - [ ] Authorization: allow root user specify users/groups to a VM (Yu Xin)
     - [x] Rename debug reports (Hongliang)
     
