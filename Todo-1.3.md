@@ -4,16 +4,13 @@
     - [x] Update /login API to return user's roles (alinefm)
     - [x] Authorization: Add API to list system users and groups (commit fe2fd1db)
     - [x] Authorization: Add API to assign users/groups to a VM (commit 4c7c402)
-    - [ ] Authorization: Filter VMs according to logged user and users/groups info (cd1)
-    - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
+    - [x] Authorization: Filter VMs according to logged user and users/groups info (cd1)
     - [ ] Create template from img file (lvroyce)
     - [x] VM ticket support (Sheldon Feng)
         * Still need to update novnc/spice code (task added to sprint 2)
-    - [ ] Host device passthrough(PCI passthrough) (Zhengsheng Zhou)
     - [x] Rename debug reports (Hongliang)
     
 1. **UI**
-    - [ ] VM Edit: Enable PCI passthrough support (Yu Xin)
     - [x] Authorization: remove host/template tabs for non-root users (wenwang)
     - [x] Authorization: remove actions menu from storage/network tabs for non-rooot users (wenwang)
     - [x] Authorization: remove [+] icon from non-root users view (wenwang)
@@ -28,15 +25,17 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
 1.3 Sprint 2 (ends 09/03/14)
 ------------
 1. **Backend**
+    - [ ] Host device passthrough (PCI passthrough) (Zhengsheng Zhou)
     - [ ] ISO pool: Support to download ISO from URL (vianac)
     - [ ] Create template from VM
     - [ ] Discover Kimchi peers（alinefm)
+    - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
     - [ ] ISO pool: Support to upload ISO
     - [ ] Migration（Simon Jin)
 
 1. **UI**
-    - [ ] Improve Host device passthrough(PCI passthrough)
+    - [ ] VM Edit: Enable PCI passthrough support (Yu Xin)
     - [ ] Authorization: Allow admin user change permission settings when VM is running
     - [ ] VM ticket: update novnc/spice code (sheldon)
     - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
