@@ -5,7 +5,7 @@
     - [x] Authorization: Add API to list system users and groups (commit fe2fd1db)
     - [x] Authorization: Add API to assign users/groups to a VM (commit 4c7c402)
     - [x] Authorization: Filter VMs according to logged user and users/groups info (cd1)
-    - [ ] Create template from img file (lvroyce)
+    - [x] Create template from img file (lvroyce)
     - [x] VM ticket support (Sheldon Feng)
         * Still need to update novnc/spice code (task added to sprint 2)
     - [x] Rename debug reports (Hongliang)
