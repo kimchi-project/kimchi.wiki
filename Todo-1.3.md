@@ -51,7 +51,6 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
 1.3 Stabilization
 ------------
 1. **Backend**
-    - [ ] Add firewall configuration for openSUSE
     - [ ] Resources integrity
 
 1. **UI**
