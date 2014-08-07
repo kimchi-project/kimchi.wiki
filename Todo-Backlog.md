@@ -27,9 +27,3 @@
 | Host      | Energy management policy |
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 
-
-
-                                     
-   
-
-
