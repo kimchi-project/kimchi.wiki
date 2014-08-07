@@ -28,6 +28,6 @@
 | Host      | Energy management policy |
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 | Host      | UI: Allow delete multiple debug reports at once |
-| Host      | Restructure host tab |
+| Host      | UI: Restructure host tab |
 
 
