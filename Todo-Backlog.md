@@ -13,6 +13,7 @@
 | Guests    | [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot) |
 | Guests    | [Live migration](https://github.com/kimchi-project/kimchi/wiki/Live-migration) |
 | Guests    | Stats: Display memory utilization (use virt-df or virt-top or ...) |
+| Guests    | Simple text console |
 | Guests    | [VM screen shot customization](https://github.com/kimchi-project/kimchi/wiki/VM-screen-shot-customization-in-UI) |
 | Guests    | Convert another hypervisor's image |
 | Guests    | Add dynamic resources (hotplug attachment) |
