@@ -20,6 +20,8 @@
 | Guests    | Resize lun |
 | Templates | [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231) |
 | Templates | Add multiple disks |
+| Templates | Template hooks |
+| Templates | Create templates from imported JSON file |
 | Storage   | Basic Storage Volume Management (create, delete, list, resize) |
 | Storage   | [Create a logical pool from an existent VG](http://ailoo.net/2011/02/use-a-lvm-volume-group-with-libvirt/) |
 | Host      | AJAX shell |
