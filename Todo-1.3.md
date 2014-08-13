@@ -42,7 +42,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
     - [ ] List Kimchi peers (Yu Xin)
     - [ ] Asynchronous event notify（WenWang）
     - [ ] ISO pool: Support to upload ISO (Hong Liang)
-    - [ ] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c)
+    - [ ] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c) (Yu Xin)
 
 1.3 Sprint 2 Stabilization (ends 09/24/14)
 ------------
