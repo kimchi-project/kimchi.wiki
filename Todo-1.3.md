@@ -27,7 +27,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
 1. **Backend**
     - [ ] Host device passthrough (PCI passthrough) (Zhengsheng Zhou)
     - [ ] ISO pool: Support to download ISO from URL (vianac)
-    - [ ] Create template from VM
+    - [ ] Create template from VM (rotru)
     - [ ] Discover Kimchi peers（alinefm)
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
