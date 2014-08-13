@@ -5,6 +5,7 @@
 | Framework | ovirt-node integration |
 | Framework | Command line tool to access REST API |
 | Framework | Resources integrity |
+| Framework | Make session timeout value to be configurable |
 | Framework | Responsive web design - Always use relative size to UI elements to enable resizing on browser; Use @media to specify UI for different screen sizes |
 | Framework | Distrubution packaging - Fedora, openSUSE, Ubuntu |
 | Guests    | Clone guest |
