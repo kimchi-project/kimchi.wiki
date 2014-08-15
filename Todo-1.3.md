@@ -31,7 +31,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
     - [ ] Discover Kimchi peers（alinefm)
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
-    - [ ] ISO pool: Support to upload ISO
+    - [ ] ISO pool: Support to upload ISO (lvroyce)
     - [ ] Migration（Simon Jin)
 
 1. **UI**
