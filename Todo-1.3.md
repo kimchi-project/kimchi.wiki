@@ -36,7 +36,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
 
 1. **UI**
     - [ ] VM Edit: Enable PCI passthrough support (Yu Xin)
-    - [ ] Authorization: Allow admin user change permission settings when VM is running (WenWang)
+    - [x] Authorization: Allow admin user change permission settings when VM is running (WenWang)
     - [ ] VM ticket: update novnc/spice code (sheldon)
     - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
     - [ ] List Kimchi peers (Yu Xin)
