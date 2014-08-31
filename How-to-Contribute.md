@@ -1,6 +1,6 @@
 # Getting the source code
 
-Kimchi Project uses Git to source versioning/controlling/management, and it's remote and official repository is hosted at GitHub. To clone the source code into your local repository, you only need to execute this command:
+Kimchi Project uses Git for source versioning/controlling/management, and its remote and official repository is hosted at GitHub. To clone the source code into your local repository, you only need to execute this command:
 
 `    $ git clone https://github.com/kimchi-project/kimchi.git`
 
