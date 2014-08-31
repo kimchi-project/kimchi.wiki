@@ -1,51 +1,51 @@
 [libvirt network](http://libvirt.org/formatnetwork.html)　　　　　       
-**kimchi will support 3 kinds of network.**  
+**Kimchi will support 3 kinds of network.**  
 
-1. **Private Virtual Network(Isolated network)**:     
+1. **Private Virtual Network (Isolated network)**:     
 The VM will be connected to a new or existing private LAN and will only
 be able to communicate with other VMs on that same network. 
 The VMs attached to it can not be reached by the systems outside of this network and vice versa.  
-2. **Masqueraded Virtual Network(Outside-reach Network)**:   
+2. **Masqueraded Virtual Network (Outside-reach Network)**:   
 The VM will have internet access via the host but other computers will
 not be able to connect to the VM.
 We can setup a NAT network for this Masqueraded Virtual Network.
 
-3. **Aggregated Public Network(In-outside reach network)**:   
+3. **Aggregated Public Network (In-outside reach network)**:   
 The VM will join one of the host's networks.  It will be seen as a peer
 on that network and it may offer network services such as HTTP or SSH.   
-we will support both linux bridge or macvtap bridge for Aggregated Public Network  
+we will support both Linux bridge or macvtap bridge for Aggregated Public Network  
 
-### cons and pros between linux bridge and macvtap bridge. 
-#### pros of macvtap
-1. macvtap is light weight and doesn't require any extra configuration on host.    
+### Pros and Cons between the Linux bridge and macvtap bridge. 
+#### Pros of macvtap
+1. macvtap is lightweight and doesn't require any extra configuration on host.    
 2. macvtap could achieve better performance after it supports mac-programming,  which can avoid running promiscuous mode.   
-This work is done in latest qemu code, but still not supported by libvirt. Considering it's far to get support on the platforms which kimchi supports,  so this item doesn't value much.  
+This work is done in latest QEMU code, but still not supported by libvirt. Considering it's far to get support on the platforms which Kimchi supports,  so this item doesn't value much.  
 3.  vhost+macvtap is a good solution for sriov support because it make live migration simpler and remove the restriction of pinning all guest memory.  
-4.  macvtap can make the network traffic in VMs visible on the external switch if it has VEPA support. it's not very popular now.   
+4.  macvtap can make the network traffic in VMs visible on the external switch if it has VEPA support. It's not very popular now.   
 
-#### cons of macvtap  
-1.  The biggest problem of macvtap is that without the VEPA support on external switch,  the host can't communicate with VMs running on that host.   
+#### Cons of macvtap  
+1.  The biggest problem of macvtap is that without the VEPA support on external switch, the host can't communicate with VMs running on that host.   
  The restriction exists in its implementation in kernel.   
 [libvirt support 2 solutions](http://wiki.libvirt.org/page/Guest_can_reach_outside_network,_but_can%27t_reach_host_%28macvtap%29)  
-    * create a separate macvtap interface for host use.   
-    it requires kimchi check and create the macvlan interface on every time the server starts, because it doesn't have a persist configuration for the macvlan interface. Obviously, it's not a clean resolution.   
-    * create an extra isolated network, and give each guest a second interface that is connected to this network.   
-    it's clean from the perspective of implementation. But it could cause confusion for users since it has to be accessed via an internal ip address on the kimchi host.   
+    * Create a separate macvtap interface for host use.   
+    It requires Kimchi check and to create the macvlan interface every time the server starts, because it doesn't have a persistent configuration for the macvlan interface. Obviously, it's not a clean resolution.   
+    * Create an extra isolated network, and give each guest a second interface that is connected to this network.   
+    It's clean from the perspective of implementation. But it could cause confusion for users since it has to be accessed via an internal IP address on the Kimchi host.   
 
-#### pros of linux bridge  
-1. If bond/vlan support is considered in near future kimchi development plan. If yes, definitely linux bridge.
+#### pros of Linux bridge  
+1. If bond/vlan support is considered in near future Kimchi development plan. If yes, definitely Linux bridge.
 
-#### cons of linux bridge  
-1. The only drawback of linux bridge is that we need create and configure the bridge before creating the vm network.  
-This work can be done by the libvirt's host interface management API, which also support vlan and bond interfaces. It supports fedora/rhel, debian/ubuntu and suse. But on older distro, it could be conflict
+#### cons of Linux bridge  
+1. The only drawback of Linux bridge is that we need to create and configure the bridge before creating the vm network.  
+This work can be done by the libvirt's host interface management API, which also supports vlan and bond interfaces. It supports Fedora/RHEL, Debian/Ubuntu and SUSE. But on older distros, there could be a conflict
 with NetworkManager.  
  
 #### Conclusion
 The only disadvantage of bridged networking that I can see is the difficulty of setting up the bridge.  But if the host happens to have a bridge already, then we could very easily use it for VM interfaces.   
-Or,the combination of macvtap and isolated network is good. It's based on the assumption there's much network communitcation between kimchi host and guest. VMs running on desktop are configured with NAT network, and VMs running on server are configured with bridge network. So the access to VM from kimchi host could be avoided.  
+Or, the combination of macvtap and isolated network is good. It's based on the assumption there's much network communication between the Kimchi host and guest. VMs running on desktop are configured with NAT network, and VMs running on server are configured with bridge network. So the access to VMs from the Kimchi host could be avoided.  
 
 We should enable in our design the ability to use a bridge when implementing the "bridged" network type according the the following rule:    
-   For both macvtap bridge and linux bridge,  we should expose the all physical interfaces to the user, and let user choose one of them to set up bridged or as macvtap.  
+   For both macvtap bridge and Linux bridge, we should expose all the physical interfaces to the user, and let users choose one of them to set up bridged or as macvtap.  
 * If an ethernet device is selected, then macvtap will be used automatically.     
 * If a bridged device is selected, then the bridge will be used as-is.  
 
@@ -80,7 +80,7 @@ get the interface manually
 #### Basic bridge API[TBD Support]   
 * list-all: Retrieve a summarized list of all bridge interfaces.    
 * create: Create a bridge on an physical available interfaces.   
-* delete: delete a bridge.
+* delete: Delete a bridge.
 
 A bridge can be create as follow:
 >        br --------------------- nic
@@ -97,8 +97,8 @@ A bridge can be create as follow:
 >                     /      \
 >        br2 --- v2 --        -- nic2
   
-##### support linux vlan bridge(DONE)   
-create a interface network xml.  
+##### support linux vlan bridge (DONE)   
+Create a interface network XML.  
 kimchi-em1-1.xml   
   
     <interface type='bridge' name='br10'>
@@ -114,8 +114,8 @@ kimchi-em1-1.xml
   
     $ sudo virsh iface-define kimchi-em1-1.xml   
   
-##### create linux bridge manually     
-we can use several commands to create a linux bridge before kimchi support to create linux bridge.         
+##### Create Linux bridge manually     
+We can use several commands to create a Linux bridge before Kimchi support to create Linux bridge.         
 
         $ sudo virsh iface-bridge em1 kimchi-brg0  
         $ sudo brctl addbr kimchi-brg0;  sudo brctl addif kimchi-brg0 em1   
@@ -134,7 +134,7 @@ investigation is there a available python lib for this. otherwise we need to wri
 
 #### bond/vlan support  
 This will allow us a future path for adding bonding and vlans at a later date.    
-My opinion is that bonding is out of scope for kimchi but vlans could be in-scope.   
+My opinion is that bonding is out of scope for Kimchi but vlans could be in-scope.   
 user can use setup a vlan manually.    
 
     $ sudo ip link add link em1 name em1.10 type vlan id 10
@@ -201,7 +201,7 @@ The UI should list all the networks, and let the USER to choose one of them  for
 > 　\</bridge>    
 >\</interface>    
 
-* create a network xml named as kimchinet.xml, and the content as follow:    
+* create a network XML named as kimchinet.xml, and the content as follow:    
 >\<network>    
 > 　\<name>kimchi\</name>    
 > 　\<forward mode='bridge'/>    
@@ -231,16 +231,16 @@ A macvtap interface is created an configured using the ip link command from ipro
 
 At the same time a character device gets created by udev. Unless configured otherwise, udev names this device /dev/tapn, with n corresponding to the number of network interface index of the new macvtap endpoint, in the above example '12'. Unlike tun/tap, the character device only represents a single network interface, and we can give the ownership to a user or group that we want to be able to use the new tap. Configuring the mac address of the endpoint is important, because this address is used on the external network, the guest is not able to spoof or change that address and has to be configured with the same address.
 
-##### Qemu on macvtap
-Qemu as of 0.12 does not have direct support for macvtap, so we have to (ab)use the tun/tap configuration interface. To start a guest on the interface from the above example, we need to pass the device node as an open file descriptor to qemu and tell it about the mac address. The scripts normally used for bridge configuration must be disabled. A bash redirect can be used to open the character device in read/write mode and pass it as file descriptor 3.
+##### QEMU on macvtap
+QEMU as of 0.12 does not have direct support for macvtap, so we have to (ab)use the tun/tap configuration interface. To start a guest on the interface from the above example, we need to pass the device node as an open file descriptor to QEMU and tell it about the mac address. The scripts normally used for bridge configuration must be disabled. A bash redirect can be used to open the character device in read/write mode and pass it as file descriptor 3.
 
     qemu -net nic,model=virtio,addr=1a:46:0b:ca:bc:7b -net tap,fd=3 3<>/dev/tap11
    
 
 
-##### create a vlan bridge manully  
+##### create a vlan bridge manually  
 
-* create a kimchi vlan tagged network, you can get a bridge, like: kimchi-em1-1    
+* create a Kimchi vlan tagged network, you can get a bridge, like: kimchi-em1-1    
 create a bridge network file.     
 kimchi-em1-1.xml  
    
