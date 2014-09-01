@@ -28,7 +28,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
     - [ ] Host device passthrough (PCI passthrough) (Zhengsheng Zhou)
     - [ ] ISO pool: Support to download ISO from URL (vianac)
     - [ ] Create template from VM (rotru)
-    - [ ] Discover Kimchi peers（alinefm)
+    - [x] Discover Kimchi peers（alinefm)
     - [ ] ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)
     - [ ] Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou）
     - [ ] ISO pool: Support to upload ISO (lvroyce)
@@ -39,7 +39,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
     - [x] Authorization: Allow admin user change permission settings when VM is running (WenWang)
     - [ ] VM ticket: update novnc/spice code (sheldon)
     - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
-    - [ ] List Kimchi peers (Yu Xin)
+    - [x] List Kimchi peers (Yu Xin)
     - [ ] Asynchronous event notify（WenWang）
     - [ ] ISO pool: Support to upload ISO (Hong Liang)
     - [x] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c) (Yu Xin)
