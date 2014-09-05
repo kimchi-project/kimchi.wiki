@@ -32,7 +32,7 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
     - [ ] ~~ISO pool: add trigger to fix ISO permission when new file is added to pool (lvroyce)~~ (DROPPED)
         * By default libvirt already takes ownership of any file in the storage pool
     - [ ] ~~Asynchronous event notify（Sheldon Feng/Zhengsheng Zhou~~ (moved to backlog)
-    - [ ] ISO pool: Support to upload ISO (lvroyce)
+    - [x] ISO pool: Support to upload ISO (lvroyce)
     - [ ] ~~Migration（Simon Jin)~~ (moved to backlog)
 
 1. **UI**
