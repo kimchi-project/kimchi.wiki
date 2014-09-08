@@ -1,0 +1,90 @@
+<style>
+.blocker {
+    background-color: rgb(255,128,128);
+}
+.minor {
+    background-color: rgb(255,255,128);
+}
+.pass {
+    backgroubd-color: rgb(128,255,128);
+}
+</style>
+
+1.2 Release Text Matrix
+=======================
+Back-end Matrix
+
+| Item                          | RHEL 7   | Fedora 20 | Ubuntu 14.04 | openSUSE 13.1 | 
+| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
+| **Build/Install** |
+| autogen                       |      |       |          |           |
+| make                          |      |       |          |           |
+| make check                    |      |       |          |           |
+| make rpm / make deb           |      |       |          |           |
+| rpm / deb install             |      |       |          |           |
+| autogen from dist tarball     |      |       |          |           |
+| make from dist tarball        |      |       |          |           |
+| make check from dist tarball  |      |       |          |           |
+| make rpm from dist tarball    |      |       |          |           |
+| service kimchid start         |      |       |          |           |
+| **Authentication** |
+| Authenticate as root          |    |       |          |           |
+| Authenticate as non-root      |    |       |          |           |
+| Change language at login      |    |       |          |           |
+| Logout (in all tabs)          |    |       |          |           |
+| **Peers** |
+| Discover Kimchi peers         |    |       |          |           |
+| **Host Tab** |
+| Host information              |    |       |          |           |
+| CPU Usage display             |    |       |          |           |
+| Memory Usage display          |    |       |          |           |
+| Network bandwidth display     |    |       |          |           |
+| Disk bandwidth display        |    |       |          |           |
+| Reboot / Shutdown             |    |       |          |           |
+| Debug Reports                 |    |       |          |(disabled) |
+| Software Update               |    |       |          |           |
+| Repository Management         |    |       |          |(disabled) |
+| **Guests Tab** |
+| Create VM                     |    |       |          |           |
+| Start VM                      |    |       |          |           |
+| Stop VM                       |    |       |          |           |
+| Delete VM                     |    |       |          |           |
+| Restart VM                    |    |       |          |           |
+| Edit VM                       |    |       |          |           |
+| Manage VM storages            |    |       |          |           |
+| Manage VM networks            |    |       |          |           |
+| Manage VM permissions         |    |       |          |           |
+| Screenshot                    |    |       |          |           |
+| VNC / Spice                   |    |       |          |           |
+| CPU Usage display             |    |       |          |           |
+| Network bandwidth display     |    |       |          |           |
+| Disk bandwidth display        |    |       |          |           |
+| **Templates Tab**|
+| New template from local ISO   |    |       |          |           |
+| New template from local image |    |       |          |           |
+| New template from remote URL  |    |       |          |           |
+| Shallow scan choose file      |    |       |          |           |
+| Shallow scan choose link      |    |       |          |           |
+| Deep scan                     |    |       |          |           |
+| Update template (all fields)  |    |       |          |           |
+| Delete template               |    |       |          |           |
+| Clone template                |    |       |          |           |
+| **Storage Tab** |
+| Deactivate/Activate pool      |      |       |          |           |
+| View volumes for a pool       |      |       |          |           |
+| Create a new dir pool         |      |       |          |           |
+| Create a new nfs pool         |      |       |          |           |
+| Create a new logical pool     |      |       |          |           |
+| Extend a logical pool         |      |       |          |           |
+| Create a new iSCSI pool       |      |       |          |           |
+| Create a new SCSI FC pool     |      |       |          |           |
+| Download file to a pool       |      |       |          |           |
+| Upload file to a pool         |      |       |          |           |
+| Delete a pool                 |      |       |          |           |
+| **Network Tab** |
+| Create new bridged network      |      |       |          |           |
+| Create new bridged VLAN network |      |       |          |           |
+| Create new isolated network     |      |       |          |           |
+| Create new NAT network          |      |       |          |           |
+| Deactivate/Activate network     |      |       |          |           |
+| Delete network                  |      |       |          |           |
