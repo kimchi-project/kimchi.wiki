@@ -17,15 +17,15 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Item                          | RHEL 7   | Fedora 20 | Ubuntu 14.04 | openSUSE 13.1 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install** |
-| autogen                       |      | PASS |          |           |
-| make                          |      | PASS |          |           |
-| make check                    |      |       |          |           |
-| make rpm / make deb           |      | PASS |          |           |
-| rpm / deb install             |      | PASS |          |           |
-| autogen from dist tarball     |      | PASS |          |           |
-| make from dist tarball        |      | PASS |          |           |
-| make check from dist tarball  |      |       |          |           |
-| make rpm from dist tarball    |      | PASS |          |           |
+| autogen                       |      | PASS |          |   PASS    |
+| make                          |      | PASS |          |   PASS    |
+| make check                    |      |      |          |           |
+| make rpm / make deb           |      | PASS |          |   PASS    |
+| rpm / deb install             |      | PASS |          |   PASS    |
+| autogen from dist tarball     |      | PASS |          |   PASS    |
+| make from dist tarball        |      | PASS |          |   PASS    |
+| make check from dist tarball  |      |      |          |           |
+| make rpm from dist tarball    |      | PASS |          |   PASS    |
 | service kimchid start         |      | PASS |          |           |
 | **Authentication** |
 | Authenticate as root          |    | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
