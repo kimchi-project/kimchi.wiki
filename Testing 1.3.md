@@ -41,7 +41,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Network bandwidth display     |    | PASS |          |           |
 | Disk bandwidth display        |    | PASS |          |           |
 | Reboot / Shutdown             |    |       |          |           |
-| Debug Reports                 |    |       |          |(disabled) |
+| Debug Reports                 |    | [#415](https://github.com/kimchi-project/kimchi/issues/415) |          |(disabled) |
 | Software Update               |    |       |          |           |
 | Repository Management         |    |       |          |(disabled) |
 | **Guests Tab** |
