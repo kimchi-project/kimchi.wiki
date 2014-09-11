@@ -30,8 +30,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Authentication** |
 | Authenticate as root          |    |       |          |           |
 | Authenticate as non-root      |    |       |          |           |
-| Change language at login      |    |       |          |           |
-| Logout (in all tabs)          |    |       |          |           |
+| Change language at login      |    | PASS |          |           |
+| Logout (in all tabs)          |    | PASS |          |           |
 | **Peers** |
 | Discover Kimchi peers         |    |       |          |           |
 | **Host Tab** |
