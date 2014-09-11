@@ -35,11 +35,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Peers** |
 | Discover Kimchi peers         |    |       |          |           |
 | **Host Tab** |
-| Host information              |    |       |          |           |
-| CPU Usage display             |    |       |          |           |
-| Memory Usage display          |    |       |          |           |
-| Network bandwidth display     |    |       |          |           |
-| Disk bandwidth display        |    |       |          |           |
+| Host information              |    | PASS |          |           |
+| CPU Usage display             |    | PASS |          |           |
+| Memory Usage display          |    | PASS |          |           |
+| Network bandwidth display     |    | PASS |          |           |
+| Disk bandwidth display        |    | PASS |          |           |
 | Reboot / Shutdown             |    |       |          |           |
 | Debug Reports                 |    |       |          |(disabled) |
 | Software Update               |    |       |          |           |
