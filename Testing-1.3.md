@@ -19,12 +19,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Build/Install** |
 | autogen                       |      | PASS |          |   PASS    |
 | make                          |      | PASS |          |   PASS    |
-| make check                    |      |      |          |           |
+| make check                    |      |      |          |   PASS    |
 | make rpm / make deb           |      | PASS |          |   PASS    |
 | rpm / deb install             |      | PASS |          |   PASS    |
 | autogen from dist tarball     |      | PASS |          |   PASS    |
 | make from dist tarball        |      | PASS |          |   PASS    |
-| make check from dist tarball  |      |      |          |           |
+| make check from dist tarball  |      |      |          |   PASS    |
 | make rpm from dist tarball    |      | PASS |          |   PASS    |
 | service kimchid start         |      | PASS |          |           |
 | **Authentication** |
