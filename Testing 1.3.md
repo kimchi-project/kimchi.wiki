@@ -66,7 +66,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Shallow scan choose file      |    | PASS |          |           |
 | Shallow scan choose link      |    | PASS |          |           |
 | Deep scan                     |    | PASS |          |           |
-| Update template (all fields)  |    |       |          |           |
+| Update template (all fields)  |    | PASS |          |           |
 | Delete template               |    |  PASS |          |           |
 | Clone template                |    |  PASS |          |           |
 | **Storage Tab** |
