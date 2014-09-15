@@ -55,7 +55,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM networks            |    |       |          |           |
 | Manage VM permissions         |    |       |          |           |
 | Screenshot                    |Passed|       |          |           |
-| VNC / Spice                   |Passed|       |          |           |
+| VNC / Spice                   | #427 |       |          |           |
 | CPU Usage display             |Passed|       |          |           |
 | Network bandwidth display     |Passed|       |          |           |
 | Disk bandwidth display        |Passed|       |          |           |
