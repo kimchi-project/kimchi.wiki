@@ -45,20 +45,20 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               |PASS| PASS |          |   #430    |
 | Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     |Passed|       |          |           |
-| Start VM                      |Passed|       |          |           |
-| Stop VM                       |Passed|       |          |           |
-| Delete VM                     |Passed|       |          |           |
-| Restart VM                    |Passed|       |          |           |
+| Create VM                     |Passed| PASS |          |           |
+| Start VM                      |Passed| PASS |          |           |
+| Stop VM                       |Passed| PASS |          |           |
+| Delete VM                     |Passed| PASS |          |           |
+| Restart VM                    |Passed| PASS |          |           |
 | Edit VM                       |    |       |          |           |
 | Manage VM storages            |    |       |          |           |
 | Manage VM networks            |    |       |          |           |
 | Manage VM permissions         |    |       |          |           |
-| Screenshot                    |Passed|       |          |           |
+| Screenshot                    |Passed| PASS |          |           |
 | VNC / Spice                   | #427 |       |          |           |
-| CPU Usage display             |Passed|       |          |           |
+| CPU Usage display             |Passed| PASS |          |           |
 | Network bandwidth display     |Passed|       |          |           |
-| Disk bandwidth display        |Passed|       |          |           |
+| Disk bandwidth display        |Passed| PASS |          |           |
 | **Templates Tab**|
 | New template from local ISO   |PASS| PASS |          |           |
 | New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417), [#418](https://github.com/kimchi-project/kimchi/issues/418), [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
