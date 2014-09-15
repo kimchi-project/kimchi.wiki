@@ -63,9 +63,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | New template from local ISO   |PASS| PASS |          |           |
 | New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417), [#418](https://github.com/kimchi-project/kimchi/issues/418), [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
 | New template from remote URL  |#423| PASS |          |           |
-| Shallow scan choose file      |    | PASS |          |           |
-| Shallow scan choose link      |    | PASS |          |           |
-| Deep scan                     |    | PASS |          |           |
+| Shallow scan choose file      |PASS| PASS |          |           |
+| Shallow scan choose link      |PASS| PASS |          |           |
+| Deep scan                     |PASS| PASS |          |           |
 | Update template (all fields)  |#424| [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
 | Delete template               |PASS|  PASS |          |           |
 | Clone template                |PASS|  PASS |          |           |
