@@ -17,8 +17,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Item                          | RHEL 7   | Fedora 20 | Ubuntu 14.04 | openSUSE 13.1 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install** |
-| autogen                       |      | PASS |          |   PASS    |
-| make                          |      | PASS |          |   PASS    |
+| autogen                       | PASS | PASS |          |   PASS    |
+| make                          | PASS | PASS |          |   PASS    |
 | make check                    |      |      |          |   PASS    |
 | make rpm / make deb           |      | PASS |          |   PASS    |
 | rpm / deb install             |      | PASS |          |   PASS    |
@@ -26,12 +26,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make from dist tarball        |      | PASS |          |   PASS    |
 | make check from dist tarball  |      |      |          |   PASS    |
 | make rpm from dist tarball    |      | PASS |          |   PASS    |
-| service kimchid start         |      | PASS |          |           |
+| service kimchid start         | PASS | PASS |          |           |
 | **Authentication** |
 | Authenticate as root          |    | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
 | Authenticate as non-root      |    | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
-| Change language at login      |    | PASS |          |           |
-| Logout (in all tabs)          |    | PASS |          |           |
+| Change language at login      | PASS | PASS |          |           |
+| Logout (in all tabs)          | PASS | PASS |          |           |
 | **Peers** |
 | Discover Kimchi peers         |    |       |          |           |
 | **Host Tab** |
