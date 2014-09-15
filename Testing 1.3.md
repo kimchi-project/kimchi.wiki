@@ -26,12 +26,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make from dist tarball        |      | PASS |          |   PASS    |
 | make check from dist tarball  |      |      |          |   PASS    |
 | make rpm from dist tarball    |      | PASS |          |   PASS    |
-| service kimchid start         | PASS | PASS |          |           |
+| service kimchid start         | PASS | PASS |          |   PASS    |
 | **Authentication** |
-| Authenticate as root          | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
-| Authenticate as non-root      | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
-| Change language at login      | PASS | PASS |          |           |
-| Logout (in all tabs)          | PASS | PASS |          |           |
+| Authenticate as root          | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |   PASS    |
+| Authenticate as non-root      | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |   PASS    |
+| Change language at login      | PASS | PASS |          |   PASS    |
+| Logout (in all tabs)          | PASS | PASS |          |   PASS    |
 | **Peers** |
 | Discover Kimchi peers         |    |       |          |           |
 | **Host Tab** |
