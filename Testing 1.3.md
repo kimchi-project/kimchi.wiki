@@ -72,7 +72,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Storage Tab** |
 | Deactivate/Activate pool      |      |       |          |           |
 | View volumes for a pool       |      |       |          |           |
-| Create a new dir pool         |      |       |          |           |
+| Create a new dir pool         | Pass |       |          |           |
 | Create a new nfs pool         |      |       |          |           |
 | Create a new logical pool     |      |       |          |           |
 | Extend a logical pool         |      |       |          |           |
