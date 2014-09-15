@@ -82,9 +82,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Upload file to a pool         |      |       |          |           |
 | Delete a pool                 |      |       |          |           |
 | **Network Tab** |
-| Create new bridged network      | #426 |       |          |           |
-| Create new bridged VLAN network | #425 |       |          |           |
-| Create new isolated network     | Pass |       |          |           |
-| Create new NAT network          | Pass |       |          |           |
-| Deactivate/Activate network     | Pass |       |          |           |
-| Delete network                  | Pass |       |          |           |
+| Create new bridged network      | #426 |       |          |   #426    |
+| Create new bridged VLAN network | #425 |       |          |   #429    |
+| Create new isolated network     | Pass |       |          |   PASS    |
+| Create new NAT network          | Pass |       |          |   PASS    |
+| Deactivate/Activate network     | Pass |       |          |   PASS    |
+| Delete network                  | Pass |       |          |   PASS    |
