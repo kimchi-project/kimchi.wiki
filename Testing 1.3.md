@@ -42,7 +42,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Disk bandwidth display        |PASS| PASS |          |   PASS    |
 | Reboot / Shutdown             |    | PASS |          |           |
 | Debug Reports                 |#421| [#415](https://github.com/kimchi-project/kimchi/issues/415) |          |(disabled) |
-| Software Update               |PASS| PASS |          |           |
+| Software Update               |PASS| PASS |          |   #430    |
 | Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
 | **Guests Tab** |
 | Create VM                     |Passed|       |          |           |
