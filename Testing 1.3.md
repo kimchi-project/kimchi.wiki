@@ -66,9 +66,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Shallow scan choose file      |    | PASS |          |           |
 | Shallow scan choose link      |    | PASS |          |           |
 | Deep scan                     |    | PASS |          |           |
-| Update template (all fields)  |    | [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
-| Delete template               |    |  PASS |          |           |
-| Clone template                |    |  PASS |          |           |
+| Update template (all fields)  |#424| [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
+| Delete template               |PASS|  PASS |          |           |
+| Clone template                |PASS|  PASS |          |           |
 | **Storage Tab** |
 | Deactivate/Activate pool      |      |       |          |           |
 | View volumes for a pool       |      |       |          |           |
