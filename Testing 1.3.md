@@ -70,17 +70,17 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete template               |PASS|  PASS |          |           |
 | Clone template                |PASS|  PASS |          |           |
 | **Storage Tab** |
-| Deactivate/Activate pool      |      |       |          |           |
-| View volumes for a pool       |      |       |          |           |
+| Deactivate/Activate pool      |      |       |          |   PASS    |
+| View volumes for a pool       |      |       |          |   PASS    |
 | Create a new dir pool         | Pass |       |          |   PASS    |
 | Create a new nfs pool         |      |       |          |   PASS    |
 | Create a new logical pool     |      |       |          |   PASS    |
 | Extend a logical pool         |      |       |          |   #431    |
-| Create a new iSCSI pool       |      |       |          |           |
+| Create a new iSCSI pool       |      |       |          |   #432    |
 | Create a new SCSI FC pool     |      |       |          |           |
 | Download file to a pool       |      |       |          |           |
 | Upload file to a pool         |      |       |          |           |
-| Delete a pool                 |      |       |          |           |
+| Delete a pool                 |      |       |          |   PASS    |
 | **Network Tab** |
 | Create new bridged network      | #426 |       |          |   #426    |
 | Create new bridged VLAN network | #425 |       |          |   #429    |
