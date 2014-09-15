@@ -45,20 +45,20 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               |PASS| PASS |          |           |
 | Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     |    |       |          |           |
-| Start VM                      |    |       |          |           |
-| Stop VM                       |    |       |          |           |
-| Delete VM                     |    |       |          |           |
-| Restart VM                    |    |       |          |           |
+| Create VM                     |Passed|       |          |           |
+| Start VM                      |Passed|       |          |           |
+| Stop VM                       |Passed|       |          |           |
+| Delete VM                     |Passed|       |          |           |
+| Restart VM                    |Passed|       |          |           |
 | Edit VM                       |    |       |          |           |
 | Manage VM storages            |    |       |          |           |
 | Manage VM networks            |    |       |          |           |
 | Manage VM permissions         |    |       |          |           |
-| Screenshot                    |    |       |          |           |
-| VNC / Spice                   |    |       |          |           |
-| CPU Usage display             |    |       |          |           |
-| Network bandwidth display     |    |       |          |           |
-| Disk bandwidth display        |    |       |          |           |
+| Screenshot                    |Passed|       |          |           |
+| VNC / Spice                   |Passed|       |          |           |
+| CPU Usage display             |Passed|       |          |           |
+| Network bandwidth display     |Passed|       |          |           |
+| Disk bandwidth display        |Passed|       |          |           |
 | **Templates Tab**|
 | New template from local ISO   |PASS| PASS |          |           |
 | New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417), [#418](https://github.com/kimchi-project/kimchi/issues/418), [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
