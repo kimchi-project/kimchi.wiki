@@ -28,8 +28,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make rpm from dist tarball    |      | PASS |          |   PASS    |
 | service kimchid start         | PASS | PASS |          |           |
 | **Authentication** |
-| Authenticate as root          |    | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
-| Authenticate as non-root      |    | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
+| Authenticate as root          | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
+| Authenticate as non-root      | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |          |           |
 | Change language at login      | PASS | PASS |          |           |
 | Logout (in all tabs)          | PASS | PASS |          |           |
 | **Peers** |
