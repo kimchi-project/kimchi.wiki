@@ -80,7 +80,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new SCSI FC pool     |      |       |          |           |
 | Download file to a pool       |      |       |          |           |
 | Upload file to a pool         |      |       |          |           |
-| Delete a pool                 |      |       |          |   PASS    |
+| Delete a pool                 | #434 |       |          |   PASS    |
 | **Network Tab** |
 | Create new bridged network      | #426 |       |          |   #426    |
 | Create new bridged VLAN network | #425 |       |          |   #429    |
