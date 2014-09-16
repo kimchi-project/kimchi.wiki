@@ -39,10 +39,10 @@ Check out the bugs targeted for 1.3 release: https://github.com/kimchi-project/k
     - [ ] ~~VM Edit: Enable PCI passthrough support (Yu Xin)~~
     - [x] Authorization: Allow admin user change permission settings when VM is running (WenWang)
     - [ ] VM ticket: update novnc/spice code (sheldon)
-    - [ ] ISO pool: Support to download ISO from URL (Hong Liang)
+    - [x] ISO pool: Support to download ISO from URL (Hong Liang)
     - [x] List Kimchi peers (Yu Xin)
     - [ ] ~~Asynchronous event notify（WenWang)~~
-    - [ ] ISO pool: Support to upload ISO (Hong Liang)
+    - [x] ISO pool: Support to upload ISO (Hong Liang)
     - [x] Display iSCSI targets when iSCSI server is provided (backend done in 3c6c5c) (Yu Xin)
 
 1.3 Sprint 2 Stabilization (ends 09/24/14)
