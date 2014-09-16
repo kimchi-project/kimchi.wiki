@@ -79,7 +79,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new iSCSI pool       |      |       |          |   #432    |
 | Create a new SCSI FC pool     |      |       |          |           |
 | Download file to a pool       |      |       |          |           |
-| Upload file to a pool         |      |       |          |           |
+| Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | #434 |       |          |   PASS    |
 | **Network Tab** |
 | Create new bridged network      | #426 |       |          |   #426    |
