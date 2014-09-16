@@ -50,10 +50,10 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Stop VM                       |Passed| PASS |          |           |
 | Delete VM                     |Passed| PASS |          |           |
 | Restart VM                    |Passed| PASS |          |           |
-| Edit VM                       |    |       |          |           |
+| Edit VM                       |    | PASS |          |           |
 | Manage VM storages            |    |       |          |           |
 | Manage VM networks            |    |       |          |           |
-| Manage VM permissions         |    |       |          |           |
+| Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435) |          |           |
 | Screenshot                    |Passed| PASS |          |           |
 | VNC / Spice                   | #427 |       |          |           |
 | CPU Usage display             |Passed| PASS |          |           |
