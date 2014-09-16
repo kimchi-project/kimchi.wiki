@@ -45,14 +45,14 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               |PASS| PASS |          |   #430    |
 | Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     |Passed| PASS |          |           |
-| Start VM                      |Passed| PASS |          |           |
-| Stop VM                       |Passed| PASS |          |           |
-| Delete VM                     |Passed| PASS |          |           |
-| Restart VM                    |Passed| PASS |          |           |
-| Edit VM                       |    | PASS |          |           |
-| Manage VM storages            |    |       |          |           |
-| Manage VM networks            |    | [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
+| Create VM                     |Passed| PASS |          |   PASS    |
+| Start VM                      |Passed| PASS |          |   PASS    |
+| Stop VM                       |Passed| PASS |          |   PASS    |
+| Delete VM                     |Passed| PASS |          |   PASS    |
+| Restart VM                    |Passed| PASS |          |   PASS    |
+| Edit VM                       |      | PASS |          |   PASS    |
+| Manage VM storages            |      |      |          |           |
+| Manage VM networks            |      | [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
 | Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435), [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
 | Screenshot                    |Passed| PASS |          |    PASS   |
 | VNC / Spice                   | #427 |      |          |    PASS   |
