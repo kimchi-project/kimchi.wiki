@@ -6,7 +6,7 @@
     background-color: rgb(255,255,128);
 }
 .pass {
-    backgroubd-color: rgb(128,255,128);
+    background-color: rgb(128,255,128);
 }
 </style>
 
@@ -22,7 +22,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make check                    |      | [#450](https://github.com/kimchi-project/kimchi/issues/450) |         #441 #433  |   PASS    |
 | make rpm / make deb           |      | PASS |      PASS    |   PASS    |
 | rpm / deb install             |      | PASS |    PASS      |   PASS    |
-| rpm / deb unstall             |      |  |    PASS      |     |
+| rpm / deb uninstall             |      |  |    PASS      |     |
 | autogen from dist tarball     |      | PASS |          |   PASS    |
 | make from dist tarball        |      | PASS |          |   PASS    |
 | make check from dist tarball  |      | [#450](https://github.com/kimchi-project/kimchi/issues/450) |          |   PASS    |
@@ -35,7 +35,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Change language at login      | PASS | PASS |  PASS        |   PASS    |
 | Logout (in all tabs)          | PASS | [#420](https://github.com/kimchi-project/kimchi/issues/420) |      PASS    |   #420    |
 | **Peers** |
-| Discover Kimchi peers         |    |       | #443,#444,#445         |           |
+| Discover Kimchi peers         |    |       | #443, #444, #445         |           |
 | **Host Tab** |
 | Host information              |PASS| PASS |   PASS       |   PASS    |
 | CPU Usage display             |PASS| PASS |    PASS      |   PASS    |
