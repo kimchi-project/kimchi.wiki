@@ -19,13 +19,13 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Build/Install** |
 | autogen                       | PASS | PASS |      PASS    |   PASS    |
 | make                          | PASS | PASS |          PASS|   PASS    |
-| make check                    |      |      |         #441 #433  |   PASS    |
+| make check                    |      | [#450](https://github.com/kimchi-project/kimchi/issues/450) |         #441 #433  |   PASS    |
 | make rpm / make deb           |      | PASS |      PASS    |   PASS    |
 | rpm / deb install             |      | PASS |    PASS      |   PASS    |
 | rpm / deb unstall             |      |  |    PASS      |     |
 | autogen from dist tarball     |      | PASS |          |   PASS    |
 | make from dist tarball        |      | PASS |          |   PASS    |
-| make check from dist tarball  |      |      |          |   PASS    |
+| make check from dist tarball  |      | [#450](https://github.com/kimchi-project/kimchi/issues/450) |          |   PASS    |
 | make rpm from dist tarball    |      | PASS |          |   PASS    |
 | service kimchid start         | PASS | PASS |   #442       |   PASS    |
 | **Authentication** |
