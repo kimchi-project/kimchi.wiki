@@ -42,7 +42,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Memory Usage display          |PASS| PASS |          |   PASS    |
 | Network bandwidth display     |PASS| PASS |          |   PASS    |
 | Disk bandwidth display        |PASS| PASS |          |   PASS    |
-| Reboot / Shutdown             |    | PASS |          |           |
+| Reboot / Shutdown             |PASS| PASS |          |           |
 | Debug Reports                 |#421| [#415](https://github.com/kimchi-project/kimchi/issues/415) |          |(disabled) |
 | Software Update               |PASS| PASS |          |   #430    |
 | Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
