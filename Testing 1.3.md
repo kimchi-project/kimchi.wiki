@@ -73,7 +73,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Deactivate/Activate pool      |      |       |          |   PASS    |
 | View volumes for a pool       |      |       |          |   PASS    |
 | Create a new dir pool         | Pass |       |          |   PASS    |
-| Create a new nfs pool         |      |       |          |   PASS    |
+| Create a new nfs pool         | Pass |       |          |   PASS    |
 | Create a new logical pool     | Pass |       |          |   PASS    |
 | Extend a logical pool         | Pass |       |          |   #431    |
 | Create a new iSCSI pool       |      |       |          |   #432    |
