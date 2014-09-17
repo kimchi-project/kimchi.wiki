@@ -22,7 +22,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make check                    |      | [#450](https://github.com/kimchi-project/kimchi/issues/450) |         #441 #433  |   PASS    |
 | make rpm / make deb           |      | PASS |      PASS    |   PASS    |
 | rpm / deb install             |      | PASS |    PASS      |   PASS    |
-| rpm / deb uninstall             |      |  |    PASS      |     |
+| rpm / deb uninstall             |      | PASS |    PASS      |     |
 | autogen from dist tarball     |      | PASS |          |   PASS    |
 | make from dist tarball        |      | PASS |          |   PASS    |
 | make check from dist tarball  |      | [#450](https://github.com/kimchi-project/kimchi/issues/450) |          |   PASS    |
