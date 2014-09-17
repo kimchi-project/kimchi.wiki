@@ -14,7 +14,7 @@
 =======================
 Please, make sure to test on different browsers (Firefox, IE, Chrome) and also on mobile ones.
 
-| Item                          | RHEL 7   | Fedora 20 | Ubuntu 14.04 | openSUSE 13.1 | 
+| Item                          | RHEL 6.5   | Fedora 20 | Ubuntu 14.04 | openSUSE 13.1 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install** |
 | autogen                       | PASS | PASS |      PASS    |   PASS    |
