@@ -80,7 +80,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Extend a logical pool         | Pass |       |          |   #431    |
 | Create a new iSCSI pool       |      |       |          |   #432    |
 | Create a new SCSI FC pool     |      |       |          |           |
-| Download file to a pool       |      |       |          |           |
+| Download file to a pool       | #447 |       |          |           |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | #434 |       |          |   PASS    |
 | **Network Tab** |
