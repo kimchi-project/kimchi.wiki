@@ -35,7 +35,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Change language at login      | PASS | PASS |  PASS        |   PASS    |
 | Logout (in all tabs)          | PASS | [#420](https://github.com/kimchi-project/kimchi/issues/420) |      PASS    |   #420    |
 | **Peers** |
-| Discover Kimchi peers         |    |       |          |           |
+| Discover Kimchi peers         |    |       | #443,#444,#445         |           |
 | **Host Tab** |
 | Host information              |PASS| PASS |   PASS       |   PASS    |
 | CPU Usage display             |PASS| PASS |    PASS      |   PASS    |
@@ -47,11 +47,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               |PASS| PASS |          |   #430    |
 | Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     |Passed| PASS |          |   PASS    |
-| Start VM                      |Passed| PASS |          |   PASS    |
-| Stop VM                       |Passed| PASS |          |   PASS    |
+| Create VM                     |Passed| PASS |    PASS      |   PASS    |
+| Start VM                      |Passed| PASS |    PASS      |   PASS    |
+| Stop VM                       |Passed| PASS |    PASS      |   PASS    |
 | Delete VM                     |Passed| PASS |          |   PASS    |
-| Restart VM                    |Passed| PASS |          |   PASS    |
+| Restart VM                    |Passed| PASS |    PASS      |   PASS    |
 | Edit VM                       |      | PASS |          |   PASS    |
 | Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440) |          |           |
 | Manage VM networks            | #446 | [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
