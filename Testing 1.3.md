@@ -72,8 +72,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete template               |PASS|  PASS |          |   PASS    |
 | Clone template                |PASS|  PASS |          |   PASS    |
 | **Storage Tab** |
-| Deactivate/Activate pool      |      |       |          |   PASS    |
-| View volumes for a pool       |      |       |          |   PASS    |
+| Deactivate/Activate pool      | Pass |       |          |   PASS    |
+| View volumes for a pool       | Pass |       |          |   PASS    |
 | Create a new dir pool         | Pass |       |          |   PASS    |
 | Create a new nfs pool         | Pass |       |          |   PASS    |
 | Create a new logical pool     | Pass |       |          |   PASS    |
