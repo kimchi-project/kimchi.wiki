@@ -56,21 +56,21 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440) |    #449       |           |
 | Manage VM networks            | #446 | [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
 | Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435), [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
-| Screenshot                    |Passed| PASS |          |    PASS   |
+| Screenshot                    |Passed| PASS |    PASS      |    PASS   |
 | VNC / Spice                   | #427 |      |          |    PASS   |
-| CPU Usage display             |Passed| PASS |          |    PASS   |
+| CPU Usage display             |Passed| PASS |         |    PASS   |
 | Network bandwidth display     |Passed|      |          |    PASS   |
 | Disk bandwidth display        |Passed| PASS |          |    PASS   |
 | **Templates Tab**|
-| New template from local ISO   |PASS| PASS |          |   PASS    |
-| New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417), [#418](https://github.com/kimchi-project/kimchi/issues/418), [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
-| New template from remote URL  |#423| PASS |          |   #436    |
-| Shallow scan choose file      |PASS| PASS |          |   PASS    |
-| Shallow scan choose link      |PASS| PASS |          |   PASS    |
-| Deep scan                     |PASS| PASS |          |   PASS    |
+| New template from local ISO   |PASS| PASS |    PASS      |   PASS    |
+| New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417), [#418](https://github.com/kimchi-project/kimchi/issues/418), [#419](https://github.com/kimchi-project/kimchi/issues/419) |   #418       |           |
+| New template from remote URL  |#423| PASS |    PASS      |   #436    |
+| Shallow scan choose file      |PASS| PASS |    PASS      |   PASS    |
+| Shallow scan choose link      |PASS| PASS |    PASS      |   PASS    |
+| Deep scan                     |PASS| PASS |    PASS      |   PASS    |
 | Update template (all fields)  |#424| [#419](https://github.com/kimchi-project/kimchi/issues/419) |          |           |
-| Delete template               |PASS|  PASS |          |   PASS    |
-| Clone template                |PASS|  PASS |          |   PASS    |
+| Delete template               |PASS|  PASS | PASS         |   PASS    |
+| Clone template                |PASS|  PASS |  PASS        |   PASS    |
 | **Storage Tab** |
 | Deactivate/Activate pool      | Pass |       |          |   PASS    |
 | View volumes for a pool       | Pass |       |          |   PASS    |
