@@ -74,12 +74,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Storage Tab** |
 | Deactivate/Activate pool      | Pass |       |          |   PASS    |
 | View volumes for a pool       | #454 |       |          |   PASS    |
-| Create a new dir pool         | Pass |       |          |   PASS    |
-| Create a new nfs pool         | Pass |       |          |   PASS    |
-| Create a new logical pool     | Pass |       |          |   PASS    |
+| Create a new dir pool         | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
+| Create a new nfs pool         | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
+| Create a new logical pool     | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
 | Extend a logical pool         | Pass |       |          |   #431    |
-| Create a new iSCSI pool       | Pass |       |          |   #432    |
-| Create a new SCSI FC pool     |      |       |          |           |
+| Create a new iSCSI pool       | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   #432    |
+| Create a new SCSI FC pool     |      | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |           |
 | Download file to a pool       | #447 |       |          |           |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | #434 |       |          |   PASS    |
