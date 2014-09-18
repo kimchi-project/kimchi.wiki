@@ -57,9 +57,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM networks            | #446 | [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
 | Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435), [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
 | Screenshot                    |Passed| PASS |    PASS      |    PASS   |
-| VNC / Spice                   | #427 |      |          |    PASS   |
+| VNC / Spice                   | #427 | PASS |          |    PASS   |
 | CPU Usage display             |Passed| PASS |         |    PASS   |
-| Network bandwidth display     |Passed|      |          |    PASS   |
+| Network bandwidth display     |Passed| PASS |          |    PASS   |
 | Disk bandwidth display        |Passed| PASS |          |    PASS   |
 | **Templates Tab**|
 | New template from local ISO   |PASS| PASS |    PASS      |   PASS    |
