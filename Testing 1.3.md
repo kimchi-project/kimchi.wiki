@@ -73,7 +73,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Clone template                |PASS|  PASS |  PASS        |   PASS    |
 | **Storage Tab** |
 | Deactivate/Activate pool      | Pass |       |          |   PASS    |
-| View volumes for a pool       | #454 |       |          |   PASS    |
+| View volumes for a pool       | #454 | [#458](https://github.com/kimchi-project/kimchi/issues/458) |          |   PASS    |
 | Create a new dir pool         | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
 | Create a new nfs pool         | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
 | Create a new logical pool     | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
