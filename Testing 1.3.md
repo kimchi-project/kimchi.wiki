@@ -54,8 +54,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Restart VM                    |Passed| PASS |    PASS      |   PASS    |
 | Edit VM                       |      | PASS |          |   PASS    |
 | Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440), [#451](https://github.com/kimchi-project/kimchi/issues/451), [#455](https://github.com/kimchi-project/kimchi/issues/455) |    #449       |           |
-| Manage VM networks            | #446 | [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
-| Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435), [#439](https://github.com/kimchi-project/kimchi/issues/439) |          |           |
+| Manage VM networks            | #446 | PASS |          |           |
+| Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435) |          |           |
 | Screenshot                    |Passed| PASS |    PASS      |    PASS   |
 | VNC / Spice                   | #427 | PASS |          |    PASS   |
 | CPU Usage display             |Passed| PASS |         |    PASS   |
@@ -74,12 +74,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Storage Tab** |
 | Deactivate/Activate pool      | Pass |       |          |   PASS    |
 | View volumes for a pool       | #454 | [#458](https://github.com/kimchi-project/kimchi/issues/458) |          |   PASS    |
-| Create a new dir pool         | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
-| Create a new nfs pool         | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
-| Create a new logical pool     | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   PASS    |
+| Create a new dir pool         | Pass | PASS |          |   PASS    |
+| Create a new nfs pool         | Pass | PASS |          |   PASS    |
+| Create a new logical pool     | Pass | PASS |          |   PASS    |
 | Extend a logical pool         | Pass |       |          |   #431    |
-| Create a new iSCSI pool       | Pass | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |   #432    |
-| Create a new SCSI FC pool     |      | [#457](https://github.com/kimchi-project/kimchi/issues/457) |          |           |
+| Create a new iSCSI pool       | Pass | PASS |          |   #432    |
+| Create a new SCSI FC pool     |      | PASS |          |           |
 | Download file to a pool       | #447 |       |          |           |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | #434 |       |          |   PASS    |
