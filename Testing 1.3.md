@@ -33,7 +33,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Authenticate as non-root      | PASS | [#414](https://github.com/kimchi-project/kimchi/issues/414) |    PASS      |   PASS    |
 | Authenticate with invalid user/pwd    | Pass | PASS |    PASS      |      |
 | Change language at login      | PASS | PASS |  PASS        |   PASS    |
-| Logout (in all tabs)          | PASS | [#420](https://github.com/kimchi-project/kimchi/issues/420) |      PASS    |   #420    |
+| Logout (in all tabs)          | PASS | [#420](https://github.com/kimchi-project/kimchi/issues/420) |      PASS    |   PASS    |
 | **Peers** |
 | Discover Kimchi peers         |    |       | #443, #444, #445         |           |
 | **Host Tab** |
