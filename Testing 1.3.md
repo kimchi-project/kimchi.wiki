@@ -78,9 +78,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new nfs pool         | Pass | PASS |          |   PASS    |
 | Create a new logical pool     | Pass | PASS |          |   PASS    |
 | Extend a logical pool         | Pass |       |          |   #431    |
-| Create a new iSCSI pool       | Pass | PASS |          |   #432    |
-| Create a new SCSI FC pool     |      | PASS |          |           |
-| Download file to a pool       | #447 |       |          |           |
+| Create a new iSCSI pool       | Pass |       |          |   #432    |
+| Create a new SCSI FC pool     |      |       |          |           |
+| Download file to a pool       | #447 | PASS |          |           |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | #434 |       |          |   PASS    |
 | **Network Tab** |
