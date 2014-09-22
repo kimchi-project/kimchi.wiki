@@ -53,7 +53,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete VM                     |Passed| PASS |          |   PASS    |
 | Restart VM                    |Passed| PASS |    PASS      |   PASS    |
 | Edit VM                       |      | PASS |          |   PASS    |
-| Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440), [#451](https://github.com/kimchi-project/kimchi/issues/451), [#455](https://github.com/kimchi-project/kimchi/issues/455) |    #449       |           |
+| Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440) |    #449       |           |
 | Manage VM networks            | #446 | PASS |          |           |
 | Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435) |          |           |
 | Screenshot                    |Passed| PASS |    PASS      |    PASS   |
