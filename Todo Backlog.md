@@ -12,6 +12,7 @@
 | Guests    | Clone guest |
 | Guests    | [Attach and create storage volume to guest](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)|
 | Guests    | Host device passthrough (PCI passthrough) |
+| Guests    | Change boot order |
 | Guests    | [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) |
 | Guests    | [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot) |
 | Guests    | Migration |
@@ -33,6 +34,7 @@
 | Host      | VNC/Spice console |
 | Host      | Add overall and detailed views to indicate progress on update packages section |
 | Host      | Define peers manually |
+| Host      | Historical trend views of data |
 | Host      | Energy management policy |
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 | Host      | UI: Allow delete multiple debug reports at once |
