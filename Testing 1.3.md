@@ -45,7 +45,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Reboot / Shutdown             |PASS| PASS |   PASS       |           |
 | Debug Reports                 |#421| [#415](https://github.com/kimchi-project/kimchi/issues/415) |          |(disabled) |
 | Software Update               |PASS| PASS |          |   PASS    |
-| Repository Management         |#421| [#416](https://github.com/kimchi-project/kimchi/issues/416) |          |(disabled) |
+| Repository Management         |#421| PASS |          |(disabled) |
 | **Guests Tab** |
 | Create VM                     |Passed| PASS |    PASS      |   PASS    |
 | Start VM                      |Passed| PASS |    PASS      |   PASS    |
@@ -63,7 +63,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Disk bandwidth display        |Passed| PASS |          |    PASS   |
 | **Templates Tab**|
 | New template from local ISO   |PASS| PASS |    PASS      |   PASS    |
-| New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417), [#418](https://github.com/kimchi-project/kimchi/issues/418) |   #418       |           |
+| New template from local image |#422| [#417](https://github.com/kimchi-project/kimchi/issues/417) |   #418       |           |
 | New template from remote URL  |#423| PASS |    PASS      |   #436    |
 | Shallow scan choose file      |PASS| PASS |    PASS      |   PASS    |
 | Shallow scan choose link      |PASS| PASS |    PASS      |   PASS    |
