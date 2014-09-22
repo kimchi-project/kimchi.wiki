@@ -13,6 +13,7 @@
 | Guests    | [Attach and create storage volume to guest](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)|
 | Guests    | Host device passthrough (PCI passthrough) |
 | Guests    | Change boot order |
+| Guests    | Display guests in a hierarchical fashion (ie, folders) |
 | Guests    | [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) |
 | Guests    | [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot) |
 | Guests    | Migration |
