@@ -52,7 +52,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Stop VM                       |Passed| PASS |    PASS      |   PASS    |
 | Delete VM                     |Passed| PASS |          |   PASS    |
 | Restart VM                    |Passed| PASS |    PASS      |   PASS    |
-| Edit VM                       |      | PASS |          |   PASS    |
+| Edit VM                       |      | [#463](https://github.com/kimchi-project/kimchi/issues/463) |          |   PASS    |
 | Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440) |    #449       |           |
 | Manage VM networks            | #446 | PASS |          |           |
 | Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435) |          |           |
@@ -68,7 +68,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Shallow scan choose file      |PASS| PASS |    PASS      |   PASS    |
 | Shallow scan choose link      |PASS| PASS |    PASS      |   PASS    |
 | Deep scan                     |PASS| PASS |    PASS      |   PASS    |
-| Update template (all fields)  |#424| PASS |          |           |
+| Update template (all fields)  |#424| [#463](https://github.com/kimchi-project/kimchi/issues/463) |          |           |
 | Delete template               |PASS|  PASS | PASS         |   PASS    |
 | Clone template                |PASS|  PASS |  PASS        |   PASS    |
 | **Storage Tab** |
