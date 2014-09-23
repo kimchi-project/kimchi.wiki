@@ -77,7 +77,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new dir pool         | Pass | PASS |          |   PASS    |
 | Create a new nfs pool         | Pass | PASS |          |   PASS    |
 | Create a new logical pool     | Pass | PASS |          |   PASS    |
-| Extend a logical pool         | Pass |       |          |   #431    |
+| Extend a logical pool         | Pass |       |          | PASS |
 | Create a new iSCSI pool       | Pass |       |          |   #432    |
 | Create a new SCSI FC pool     |      |       |          |           |
 | Download file to a pool       | #447 | PASS |          |           |
