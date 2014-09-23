@@ -85,7 +85,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete a pool                 | #434 |       |          |   PASS    |
 | **Network Tab** |
 | Create new bridged network      | #426 |       |          |   #426    |
-| Create new bridged VLAN network | #425 |       |          |   #429    |
+| Create new bridged VLAN network | #425 |       |          | PASS |
 | Create new isolated network     | Pass |       |          |   PASS    |
 | Create new NAT network          | Pass |       |          |   PASS    |
 | Deactivate/Activate network     | Pass | [#438](https://github.com/kimchi-project/kimchi/issues/438) |          |   PASS    |
