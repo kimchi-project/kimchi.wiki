@@ -55,7 +55,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Edit VM                       |      | [#463](https://github.com/kimchi-project/kimchi/issues/463) |          |   PASS    |
 | Manage VM storages            |Passed| [#440](https://github.com/kimchi-project/kimchi/issues/440) |    #449       |           |
 | Manage VM networks            | PASS | PASS |          |           |
-| Manage VM permissions         |    | [#435](https://github.com/kimchi-project/kimchi/issues/435) |          |           |
+| Manage VM permissions         |    | PASS |          |           |
 | Screenshot                    |Passed| PASS |    PASS      |    PASS   |
 | VNC / Spice                   | #427 | PASS |          |    PASS   |
 | CPU Usage display             |Passed| PASS |         |    PASS   |
