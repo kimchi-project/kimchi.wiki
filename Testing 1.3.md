@@ -68,7 +68,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Shallow scan choose file      |PASS| PASS |    PASS      |   PASS    |
 | Shallow scan choose link      |PASS| PASS |    PASS      |   PASS    |
 | Deep scan                     |PASS| PASS |    PASS      |   PASS    |
-| Update template (all fields)  |#424| [#463](https://github.com/kimchi-project/kimchi/issues/463) |          |           |
+| Update template (all fields)  | PASS | [#463](https://github.com/kimchi-project/kimchi/issues/463) |          |           |
 | Delete template               |PASS|  PASS | PASS         |   PASS    |
 | Clone template                |PASS|  PASS |  PASS        |   PASS    |
 | **Storage Tab** |
