@@ -24,6 +24,7 @@
 | Guests    | Convert another hypervisor's image |
 | Guests    | Add dynamic resources (hotplug attachment) |
 | Guests    | Resize lun |
+| Guests    | PCI Device tab under "Edit" should provide view of "added-device" and "to-add-device" view |
 | Templates | Create template from VM |
 | Templates | [Enhancement: Icons List](https://github.com/kimchi-project/kimchi/issues/231) |
 | Templates | Add multiple disks |
