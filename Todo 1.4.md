@@ -15,8 +15,10 @@ For reference:
 - [ ] Snapshot support
 - [ ] MockModel refactor
 - [ ] LDAP authentication support
-- [ ] Allow user changes graphics type on guest
-- [ ] Add support for serial console
+- [ ] Allow user changes graphics type on guest (baude)
+- [ ] Add support for serial console (baude)
+- [ ] Select custom mac address on guest network interface (baude)
+    - It is a requirement for netboot
 - [ ] Live migration investigation
 
 **UI**
@@ -29,3 +31,4 @@ For reference:
 - [ ] LDAP authorization will require a re-design on guest "Permission" tab
 - [ ] Graphics support on VM Edit
 - [ ] Add serial as a valid graphics type
+- [ ] Allow user select a custom mac when adding a new network interface
