@@ -1,0 +1,31 @@
+1.4 Development Phase (ends 11/19/14)
+------------
+For reference:
+- [http://lists.ovirt.org/pipermail/kimchi-devel/2014-September/007995.html](http://lists.ovirt.org/pipermail/kimchi-devel/2014-September/007995.html)
+- [http://lists.ovirt.org/pipermail/kimchi-devel/2014-September/008004.html](http://lists.ovirt.org/pipermail/kimchi-devel/2014-September/008004.html)
+
+**Backend**
+- [ ] PCI passthrough (zhshzhou)
+- [ ] SMT support (christy)
+- [ ] Reduce imported code (alinefm)
+- [ ] VM Template refactor (alinefm)
+- [ ] Guest disk hot plug (depends on VM template refactor)
+- [ ] Allow user adds volumes from different pools to a Template (depends on VM template refactor)
+- [ ] Guest cloning
+- [ ] Snapshot support
+- [ ] MockModel refactor
+- [ ] LDAP authentication support
+- [ ] Allow user changes graphics type on guest
+- [ ] Add support for serial console
+- [ ] Live migration investigation
+
+**UI**
+- [ ] Fix and upload file to a storage pool
+- [ ] PCI passthough UI
+- [ ] Guest disk hot plug UI
+- [ ] UI to allow user adds volumes from different pools to a Template
+- [ ] Guest clonning
+- [ ] Change page header to to new UI design
+- [ ] LDAP authorization will require a re-design on guest "Permission" tab
+- [ ] Graphics support on VM Edit
+- [ ] Add serial as a valid graphics type
