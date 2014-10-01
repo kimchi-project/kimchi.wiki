@@ -10,9 +10,9 @@ For reference:
 - [ ] Reduce imported code (alinefm)
 - [ ] VM Template refactor (alinefm)
 - [ ] Guest disk hot plug (depends on VM template refactor)
-- [ ] Allow user adds volumes from different pools to a Template (depends on VM template refactor)
-- [ ] Guest cloning
-- [ ] Snapshot support
+- [ ] Allow user adds volumes from different pools to a Template (depends on VM template refactor) (vianac)
+- [ ] Guest cloning (vianac)
+- [ ] Snapshot support (vianac)
 - [ ] MockModel refactor
 - [ ] LDAP authentication support
 - [ ] Allow user changes graphics type on guest (baude)
