@@ -10,7 +10,7 @@ For reference:
 - [ ] Reduce imported code (alinefm)
 - [ ] VM Template refactor (alinefm)
 - [ ] Guest disk hot plug (depends on VM template refactor) (royce)
-- [ ] Allow user adds volumes from different pools to a Template (depends on VM template refactor) (vianac)
+- [ ] Allow user adds disks from different pools to a Template (depends on VM template refactor) (vianac)
 - [ ] Guest cloning (vianac)
 - [ ] Snapshot support (vianac)
 - [ ] MockModel refactor
@@ -20,15 +20,17 @@ For reference:
 - [ ] Select custom mac address on guest network interface (baude)
     - It is a requirement for netboot
 - [ ] Live migration investigation
+- [ ] Move iSCSI/SCSI volume selection to VM creation instead of Template view
 
 **UI**
 - [ ] Fix and upload file to a storage pool
 - [ ] PCI passthough UI
 - [ ] Guest disk hot plug UI
-- [ ] UI to allow user adds volumes from different pools to a Template
+- [ ] UI to allow user adds disks from different pools to a Template
 - [ ] Guest clonning
 - [ ] Change page header to to new UI design
 - [ ] LDAP authorization will require a re-design on guest "Permission" tab
 - [ ] Graphics support on VM Edit
 - [ ] Add serial as a valid graphics type
 - [ ] Allow user select a custom mac when adding a new network interface
+- [ ] Move iSCSI/SCSI volume selection to VM creation instead of Template view
