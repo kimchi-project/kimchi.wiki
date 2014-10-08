@@ -9,12 +9,12 @@ For reference:
 - [ ] SMT support (christy)
 - [ ] Reduce imported code (alinefm)
 - [ ] VM Template refactor (alinefm)
-- [ ] Guest disk hot plug (depends on VM template refactor)
+- [ ] Guest disk hot plug (depends on VM template refactor) (royce)
 - [ ] Allow user adds volumes from different pools to a Template (depends on VM template refactor) (vianac)
 - [ ] Guest cloning (vianac)
 - [ ] Snapshot support (vianac)
 - [ ] MockModel refactor
-- [ ] LDAP authentication support
+- [ ] LDAP authentication support (royce)
 - [ ] Allow user changes graphics type on guest (baude)
 - [ ] Add support for serial console (baude)
 - [ ] Select custom mac address on guest network interface (baude)
