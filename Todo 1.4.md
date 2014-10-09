@@ -24,7 +24,7 @@ For reference:
 
 **UI**
 - [ ] Fix and upload file to a storage pool
-- [ ] PCI passthough UI --YuXin
+- [ ] PCI passthough UI <YuXin>
 - [ ] Guest disk hot plug UI
 - [ ] UI to allow user adds disks from different pools to a Template
 - [ ] Guest clonning --YuXin
