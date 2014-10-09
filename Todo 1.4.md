@@ -30,7 +30,7 @@ For reference:
 - [ ] Guest clonning (YuXin)
 - [ ] Change page header to to new UI design (YuXin)
 - [ ] LDAP authorization will require a re-design on guest "Permission" tab (royce)
-- [ ] Graphics support on VM Edit
+- [ ] Graphics support on VM Edit (royce)
 - [ ] Add serial as a valid graphics type (YuXin)
 - [ ] Allow user select a custom mac when adding a new network interface (royce)
 - [ ] Move iSCSI/SCSI volume selection to VM creation instead of Template view
