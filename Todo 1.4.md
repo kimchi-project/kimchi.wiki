@@ -21,6 +21,7 @@ For reference:
     - It is a requirement for netboot
 - [ ] Live migration investigation
 - [ ] Move iSCSI/SCSI volume selection to VM creation instead of Template view
+- [ ] Prevent disks from being added more than once to guest (christy)
 
 **UI**
 - [ ] Fix and upload file to a storage pool（wenwang)
