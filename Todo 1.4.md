@@ -5,7 +5,7 @@ For reference:
 - [http://lists.ovirt.org/pipermail/kimchi-devel/2014-September/008004.html](http://lists.ovirt.org/pipermail/kimchi-devel/2014-September/008004.html)
 
 **Backend**
-- [ ] PCI passthrough (zhshzhou)
+- [x] PCI passthrough (zhshzhou)
 - [ ] SMT support (christy)
 - [ ] Reduce imported code (alinefm)
 - [ ] VM Template refactor (alinefm)
@@ -25,7 +25,7 @@ For reference:
 
 **UI**
 - [ ] Fix and upload file to a storage pool（wenwang)
-- [ ] PCI passthough UI (YuXin)
+- [x] PCI passthough UI (YuXin)
 - [ ] Guest disk hot plug UI(wenwang)
 - [ ] UI to allow user adds disks from different pools to a Template(wenwang)
 - [ ] Guest clonning (YuXin)
