@@ -7,6 +7,8 @@
 | Framework | Command line tool to access REST API |
 | Framework | Resources integrity |
 | Framework | Make session timeout value to be configurable |
+| Framework | Allow user set and change user roles on Kimchi UI |
+| Framework | Allow user import authorization schema from other Kimchi server |
 | Framework | Responsive web design - Always use relative size to UI elements to enable resizing on browser; Use @media to specify UI for different screen sizes |
 | Framework | Distrubution packaging - Fedora, openSUSE, Ubuntu |
 | Guests    | Clone guest |
