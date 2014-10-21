@@ -7,7 +7,7 @@ For reference:
 **Backend**
 - [x] PCI passthrough (zhshzhou)
 - [ ] SMT support (christy)
-- [ ] Reduce imported code (alinefm)
+- [x] Reduce imported code (alinefm)
 - [ ] VM Template refactor (alinefm)
 - [ ] Guest disk hot plug (depends on VM template refactor) (royce)
 - [ ] Allow user adds disks from different pools to a Template (depends on VM template refactor) (vianac)
