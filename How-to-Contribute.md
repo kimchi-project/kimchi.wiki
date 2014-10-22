@@ -16,6 +16,8 @@ All patches are sent through our development mailing list hosted at [oVirt Proje
 
 [http://lists.ovirt.org/mailman/listinfo/kimchi-devel](http://lists.ovirt.org/mailman/listinfo/kimchi-devel)
 
+**Make sure to be subscribed to mailing list prior to send patches.** Otherwise, your patches will not be delivered.
+
 Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
 
 1. Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
