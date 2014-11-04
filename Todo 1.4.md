@@ -9,11 +9,11 @@ For reference:
 - [ ] SMT support (christy)
 - [x] Reduce imported code (alinefm)
 - [ ] VM Template refactor (alinefm)
-- [ ] Guest disk hot plug (depends on VM template refactor) (royce)
+- [x] Guest disk hot plug (depends on VM template refactor) (royce)
 - [ ] Allow user adds disks from different pools to a Template (depends on VM template refactor) (vianac)
 - [ ] Guest cloning (vianac)
 - [ ] Snapshot support (vianac)
-- [ ] MockModel refactor
+- [ ] MockModel refactor (alinefm)
 - [ ] LDAP authentication support (royce)
 - [ ] Allow user changes graphics type on guest (baude)
 - [ ] Add support for serial console (baude)
@@ -26,7 +26,7 @@ For reference:
 **UI**
 - [ ] Fix and upload file to a storage pool（wenwang)
 - [x] PCI passthough UI (YuXin)
-- [ ] Guest disk hot plug UI(wenwang)
+- [x] Guest disk hot plug UI(wenwang)
 - [ ] UI to allow user adds disks from different pools to a Template(wenwang)
 - [ ] Guest clonning (YuXin)
 - [ ] Change page header to to new UI design (YuXin)
