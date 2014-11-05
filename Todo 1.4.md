@@ -29,6 +29,7 @@ For reference:
 - [x] Guest disk hot plug UI(wenwang)
 - [ ] UI to allow user adds disks from different pools to a Template(wenwang)
 - [ ] Guest clonning (YuXin)
+- [ ] Snapshot UI
 - [ ] Change page header to to new UI design (YuXin)
 - [ ] LDAP authorization will require a re-design on guest "Permission" tab (royce)
 - [ ] Graphics support on VM Edit (royce)
