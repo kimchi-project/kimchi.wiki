@@ -11,7 +11,7 @@ For reference:
 - [ ] VM Template refactor (alinefm)
 - [x] Guest disk hot plug (depends on VM template refactor) (royce)
 - [ ] Allow user adds disks from different pools to a Template (depends on VM template refactor) (vianac)
-- [ ] Guest cloning (vianac)
+- [x] Guest cloning (vianac)
 - [ ] Snapshot support (vianac)
 - [ ] MockModel refactor (alinefm)
 - [ ] LDAP authentication support (royce)
@@ -28,7 +28,7 @@ For reference:
 - [x] PCI passthough UI (YuXin)
 - [x] Guest disk hot plug UI(wenwang)
 - [ ] UI to allow user adds disks from different pools to a Template(wenwang)
-- [ ] Guest clonning (YuXin)
+- [x] Guest clonning (YuXin)
 - [ ] Snapshot UI
 - [ ] Change page header to to new UI design (YuXin)
 - [ ] LDAP authorization will require a re-design on guest "Permission" tab (royce)
