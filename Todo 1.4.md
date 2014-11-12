@@ -20,8 +20,7 @@ For reference:
 - [ ] Select custom mac address on guest network interface (baude)
     - It is a requirement for netboot
 - [ ] Live migration investigation
-- [ ] Move iSCSI/SCSI volume selection to VM creation instead of Template view
-- [ ] Prevent disks from being added more than once to guest (christy)
+- [x] Prevent disks from being added more than once to guest (christy)
 
 **UI**
 - [ ] Fix and upload file to a storage pool（wenwang)
@@ -35,4 +34,3 @@ For reference:
 - [ ] Graphics support on VM Edit (royce)
 - [ ] Add serial as a valid graphics type (YuXin)
 - [ ] Allow user select a custom mac when adding a new network interface (royce)
-- [ ] Move iSCSI/SCSI volume selection to VM creation instead of Template view(wenwang)
