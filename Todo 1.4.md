@@ -12,7 +12,7 @@ For reference:
 - [x] Guest disk hot plug (depends on VM template refactor) (royce)
 - [ ] Allow user adds disks from different pools to a Template (depends on VM template refactor) (vianac)
 - [x] Guest cloning (vianac)
-- [ ] Snapshot support (vianac)
+- [x] Snapshot support (vianac)
 - [ ] MockModel refactor (alinefm)
 - [ ] LDAP authentication support (royce)
 - [ ] Allow user changes graphics type on guest (baude)
