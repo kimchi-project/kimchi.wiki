@@ -6,7 +6,7 @@ For reference:
 
 **Backend**
 - [x] PCI passthrough (zhshzhou)
-- [ ] SMT support (christy)
+- [x] SMT support (christy)
 - [x] Reduce imported code (alinefm)
 - [x] VM Template refactor (alinefm)
 - [x] Guest disk hot plug (depends on VM template refactor) (royce)
@@ -29,7 +29,7 @@ For reference:
 - [ ] UI to allow user adds disks from different pools to a Template(wenwang)
 - [x] Guest clonning (YuXin)
 - [x] Snapshot UI (YuXin)
-- [ ] SMT/Hyper-Threading UI (YuXin)
+- [x] SMT/Hyper-Threading UI (YuXin)
 - [ ] Change page header to to new UI design (YuXin)
 - [ ] LDAP authorization will require a re-design on guest "Permission" tab (royce)
 - [ ] Graphics support on VM Edit (royce)
