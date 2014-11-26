@@ -31,7 +31,7 @@ For reference:
 - [x] Snapshot UI (YuXin)
 - [x] SMT/Hyper-Threading UI (YuXin)
 - [ ] ~~Change page header to to new UI design (YuXin)~~
-- [ ] LDAP authorization will require a re-design on guest "Permission" tab (royce)
+- [x] LDAP authorization will require a re-design on guest "Permission" tab (royce)
 - [ ] ~~Graphics support on VM Edit (royce)~~
 - [ ] ~~Add serial as a valid graphics type (YuXin)~~
 - [ ] ~~Allow user select a custom mac when adding a new network interface (royce)~~
