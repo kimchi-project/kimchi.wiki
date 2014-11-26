@@ -17,76 +17,81 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Item                          | RHEL 7 | Fedora 20 | Ubuntu 14.10 | openSUSE 13.2 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install** |
-| autogen                       |          |           |              |               |
-| make                          |          |           |              |               |
-| make check                    |      |  |           |       |
+| autogen                       |      |  |          |       |
+| make                          |      |  |          |       |
+| make check                    |      |  |          |       |
 | make rpm / make deb           |      |  |          |       |
 | rpm / deb install             |      |  |          |       |
-| rpm / deb uninstall             |      |  |          |     |
+| rpm / deb uninstall           |      |  |          |       |
 | autogen from dist tarball     |      |  |          |       |
 | make from dist tarball        |      |  |          |       |
 | make check from dist tarball  |      |  |          |       |
 | make rpm from dist tarball    |      |  |          |       |
-| service kimchid start         |  |  |         |       |
+| service kimchid start         |      |  |          |       |
 | **Authentication** |
-| Authenticate as root          |  |  |          |       |
-| Authenticate as non-root      |  |  |          |       |
-| Authenticate with invalid user/pwd    |  |  |          |      |
-| Change language at login      |  |  |          |       |
-| Logout (in all tabs)          |  |  |          |       |
+| Authenticate as admin (PAM and LDAP) |  |  |          |       |
+| Authenticate as user (PAM and LDAP)  |  |  |          |       |
+| Authenticate with invalid user/pwd   |  |  |          |       |
+| Change language at login             |  |  |          |       |
+| Logout (in all tabs)                 |  |  |          |       |
 | **Peers** |
-| Discover Kimchi peers         |    |       |          |           |
+| Discover Kimchi peers                |  |  |          |       |
 | **Host Tab** |
-| Host information              ||  |          |       |
-| CPU Usage display             ||  |          |       |
-| Memory Usage display          ||  |          |       |
-| Network bandwidth display     ||  |          |       |
-| Disk bandwidth display        ||  |          |       |
-| Reboot / Shutdown             ||  |          |           |
-| Debug Reports                 |  |  |          |(disabled) |
-| Software Update               ||  |          |       |
-| Repository Management         |  |  |          |(disabled) |
+| Host information              |   |  |          |       |
+| CPU Usage display             |   |  |          |       |
+| Memory Usage display          |   |  |          |       |
+| Network bandwidth display     |   |  |          |       |
+| Disk bandwidth display        |   |  |          |       |
+| Reboot / Shutdown             |   |  |          |       |
+| Debug Reports                 |   |  |          |(disabled) |
+| Software Update               |   |  |          |       |
+| Repository Management         |   |  |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     ||  |          |       |
-| Start VM                      ||  |          |       |
-| Stop VM                       ||  |          |       |
-| Delete VM                     ||  |          |       |
-| Restart VM                    ||  |          |       |
-| Edit VM                       |      |  |          |       |
-| Manage VM storages            ||  |           |           |
-| Manage VM networks            |  |  |          |           |
-| Manage VM permissions         |    |  |          |           |
-| Screenshot                    ||  |          |       |
-| VNC / Spice                   |  |  |          |       |
-| CPU Usage display             ||  |         |       |
-| Network bandwidth display     ||  |          |       |
-| Disk bandwidth display        ||  |          |       |
+| Create VM                     |   |  |          |       |
+| Start VM                      |   |  |          |       |
+| Stop VM                       |   |  |          |       |
+| Delete VM                     |   |  |          |       |
+| Restart VM                    |   |  |          |       |
+| Clone VM                      |   |  |          |       |
+| Edit VM                       |   |  |          |       |
+| Manage VM storages            |   |  |          |       |
+| Hot plug VM storages          |   |  |          |       |
+| Manage VM PCI passthrough storages |   |  |          |       |
+| Manage VM networks            |   |  |          |       |
+| Manage VM permissions (PAM)   |   |  |          |       |
+| Manage VM permissions (LDAP)  |   |  |          |       |
+| Manage VM snapshots           |   |  |          |       |
+| Screenshot                    |   |  |          |       |
+| VNC / Spice                   |   |  |          |       |
+| CPU Usage display             |   |  |          |       |
+| Network bandwidth display     |   |  |          |       |
+| Disk bandwidth display        |   |  |          |       |
 | **Templates Tab**|
-| New template from local ISO   ||  |          |       |
-| New template from local image ||  |  |           |
-| New template from remote URL  | |  |          |       |
-| Shallow scan choose file      ||  |          |       |
-| Shallow scan choose link      ||  |          |       |
-| Deep scan                     ||  |          |       |
-| Update template (all fields)  |  |  |          |           |
-| Delete template               ||   |          |       |
-| Clone template                ||   |          |       |
+| New template from local ISO   |   |  |          |       |
+| New template from local image |   |  |          |       |
+| New template from remote URL  |   |  |          |       |
+| Shallow scan choose file      |   |  |          |       |
+| Shallow scan choose link      |   |  |          |       |
+| Deep scan                     |   |  |          |       |
+| Update template (all fields)  |   |  |          |       |
+| Delete template               |   |  |          |       |
+| Clone template                |   |  |          |       |
 | **Storage Tab** |
-| Deactivate/Activate pool      |  |       |          |       |
+| Deactivate/Activate pool      |  |  |          |       |
 | View volumes for a pool       |  |  |          |       |
 | Create a new dir pool         |  |  |          |       |
 | Create a new nfs pool         |  |  |          |       |
 | Create a new logical pool     |  |  |          |       |
-| Extend a logical pool         |  |       |          |  |
-| Create a new iSCSI pool       |  |       |          |       |
-| Create a new SCSI FC pool     |      |       |          |           |
-| Download file to a pool       |  |  |          |           |
+| Extend a logical pool         |  |  |          |       |
+| Create a new iSCSI pool       |  |  |          |       |
+| Create a new SCSI FC pool     |  |  |          |       |
+| Download file to a pool       |  |  |          |       |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
-| Delete a pool                 |  |       |          |       |
+| Delete a pool                 |  |  |          |       |
 | **Network Tab** |
-| Create new bridged network      |  |       |          |  |
-| Create new bridged VLAN network |  |       |          |  |
+| Create new bridged network      |  |       |          |       |
+| Create new bridged VLAN network |  |       |          |       |
 | Create new isolated network     |  |       |          |       |
 | Create new NAT network          |  |       |          |       |
-| Deactivate/Activate network     |  |  |          |       |
+| Deactivate/Activate network     |  |       |          |       |
 | Delete network                  |  |       |          |       |
