@@ -17,10 +17,10 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Item                          | RHEL 7 | Fedora 20 | Ubuntu 14.10 | openSUSE 13.2 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install** |
-| autogen                       |      |  |          |       |
-| make                          |      |  |          |       |
+| autogen                       |      |  |          |  PASS     |
+| make                          |      |  |          |  PASS     |
 | make check                    |      |  |          |       |
-| make rpm / make deb           |      |  |          |       |
+| make rpm / make deb           |      |  |          |  PASS     |
 | rpm / deb install             |      |  |          |       |
 | rpm / deb uninstall           |      |  |          |       |
 | autogen from dist tarball     |      |  |          |       |
