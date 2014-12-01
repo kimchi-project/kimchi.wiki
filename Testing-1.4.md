@@ -69,7 +69,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Templates Tab**|
 | New template from local ISO   |   |  |          |       |
 | New template from local image |   |  |          |       |
-| New template from remote URL  |   |  |          |       |
+| New template from remote URL  | (disabled) |  |          |       |
 | Shallow scan choose file      |   |  |          |       |
 | Shallow scan choose link      |   |  |          |       |
 | Deep scan                     |   |  |          |       |
