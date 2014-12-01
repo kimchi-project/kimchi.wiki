@@ -25,7 +25,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | rpm / deb uninstall           |      |  |          |       |
 | autogen from dist tarball     | PASS |  |          |       |
 | make from dist tarball        | PASS |  |          |       |
-| make check from dist tarball  |      |  |          |       |
+| make check from dist tarball  | #493 |  |          |       |
 | make rpm from dist tarball    | PASS |  |          |       |
 | service kimchid start         |      |  |          |       |
 | **Authentication** |
