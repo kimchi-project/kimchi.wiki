@@ -21,7 +21,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make                          | PASS | PASS |    PASS      |  PASS     |
 | make check                    | #493 |  |          |       |
 | make rpm / make deb           | PASS | PASS |          |  PASS     |
-| rpm / deb install             | PASS |  |          |       |
+| rpm / deb install             | PASS | PASS |          |       |
 | rpm / deb uninstall           | #496 |  |          |       |
 | autogen from dist tarball     | PASS |  |          |       |
 | make from dist tarball        | PASS |  |          |       |
