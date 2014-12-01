@@ -29,11 +29,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make rpm from dist tarball    |      |  |          |       |
 | service kimchid start         |      |  |          |       |
 | **Authentication** |
-| Authenticate as admin (PAM and LDAP) |  |  |          |       |
+| Authenticate as admin (PAM and LDAP) | PASS |  |          |       |
 | Authenticate as user (PAM and LDAP)  | #495 |  |          |       |
-| Authenticate with invalid user/pwd   |  |  |          |       |
+| Authenticate with invalid user/pwd   | PASS |  |          |       |
 | Change language at login             | PASS |  |          |       |
-| Logout (in all tabs)                 |  |  |          |       |
+| Logout (in all tabs)                 | PASS |  |          |       |
 | **Peers** |
 | Discover Kimchi peers                |  |  |          |       |
 | **Host Tab** |
