@@ -17,8 +17,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Item                          | RHEL 7 | Fedora 20 | Ubuntu 14.10 | openSUSE 13.2 | 
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 | **Build/Install** |
-| autogen                       |      |  |     PASS     |  PASS     |
-| make                          |      |  |    PASS      |  PASS     |
+| autogen                       | PASS |  |     PASS     |  PASS     |
+| make                          | PASS |  |    PASS      |  PASS     |
 | make check                    |      |  |          |       |
 | make rpm / make deb           |      |  |          |  PASS     |
 | rpm / deb install             |      |  |          |       |
