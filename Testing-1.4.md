@@ -30,9 +30,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | service kimchid start         |      |  |          |       |
 | **Authentication** |
 | Authenticate as admin (PAM and LDAP) |  |  |          |       |
-| Authenticate as user (PAM and LDAP)  |  |  |          |       |
+| Authenticate as user (PAM and LDAP)  | #495 |  |          |       |
 | Authenticate with invalid user/pwd   |  |  |          |       |
-| Change language at login             |  |  |          |       |
+| Change language at login             | PASS |  |          |       |
 | Logout (in all tabs)                 |  |  |          |       |
 | **Peers** |
 | Discover Kimchi peers                |  |  |          |       |
