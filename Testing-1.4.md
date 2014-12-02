@@ -45,7 +45,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Reboot / Shutdown             |   | [#510](https://github.com/kimchi-project/kimchi/issues/510) |          |       |
 | Debug Reports                 | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) |          |(disabled) |
 | Software Update               |   | [#512](https://github.com/kimchi-project/kimchi/issues/512) |          |       |
-| Repository Management         |   |  |          |(disabled) |
+| Repository Management         |   | [#513](https://github.com/kimchi-project/kimchi/issues/513), [#514](https://github.com/kimchi-project/kimchi/issues/514) |          |(disabled) |
 | **Guests Tab** |
 | Create VM                     |   |  |          |       |
 | Start VM                      |   |  |          |       |
