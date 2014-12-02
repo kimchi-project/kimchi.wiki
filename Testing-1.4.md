@@ -19,15 +19,15 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Build/Install** |
 | autogen                       | PASS | PASS |     PASS     |  PASS     |
 | make                          | PASS | PASS |    PASS      |  PASS     |
-| make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450) |          |      [#506](https://github.com/kimchi-project/kimchi/issues/506)       |#502 #504
+| make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#507](https://github.com/kimchi-project/kimchi/issues/507) |          |      [#506](https://github.com/kimchi-project/kimchi/issues/506)       |#502 #504
 | make rpm / make deb           | PASS | PASS |          |  PASS     |
 | rpm / deb install             | PASS | [#456](https://github.com/kimchi-project/kimchi/issues/456) |          |  PASS     |
 | rpm / deb uninstall           | #496 |  [#496](https://github.com/kimchi-project/kimchi/issues/496) | |  PASS     |
-| autogen from dist tarball     | PASS |  |          |  PASS     |
-| make from dist tarball        | PASS |  |          |  PASS     |
-| make check from dist tarball  | #493 |  |          |       |
+| autogen from dist tarball     | PASS | PASS |          |  PASS     |
+| make from dist tarball        | PASS | PASS |          |  PASS     |
+| make check from dist tarball  | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#507](https://github.com/kimchi-project/kimchi/issues/507) |          |       |
 | make rpm from dist tarball    | PASS |  |          |  PASS     |
-| service kimchid start         | PASS |  |          |       |
+| service kimchid start         | PASS | PASS |          |       |
 | **Authentication** |
 | Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474) |          |       |
 | Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495) |          |       |
