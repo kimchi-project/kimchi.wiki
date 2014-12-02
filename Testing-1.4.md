@@ -19,13 +19,13 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Build/Install** |
 | autogen                       | PASS | PASS |     PASS     |  PASS     |
 | make                          | PASS | PASS |    PASS      |  PASS     |
-| make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#507](https://github.com/kimchi-project/kimchi/issues/507) |          |      [#506](https://github.com/kimchi-project/kimchi/issues/506)       |#502 #504
+| make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493) (`vm_template_update`), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |          |      [#506](https://github.com/kimchi-project/kimchi/issues/506)       |#502 #504
 | make rpm / make deb           | PASS | PASS |          |  PASS     |
 | rpm / deb install             | PASS | [#456](https://github.com/kimchi-project/kimchi/issues/456) |          |  PASS     |
 | rpm / deb uninstall           | #496 |  [#496](https://github.com/kimchi-project/kimchi/issues/496) | |  PASS     |
 | autogen from dist tarball     | PASS | PASS |          |  PASS     |
 | make from dist tarball        | PASS | PASS |          |  PASS     |
-| make check from dist tarball  | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#507](https://github.com/kimchi-project/kimchi/issues/507) |          |       |
+| make check from dist tarball  | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493) (`vm_template_update`), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |          |       |
 | make rpm from dist tarball    | PASS | [#508](https://github.com/kimchi-project/kimchi/issues/508) |          |  PASS     |
 | service kimchid start         | PASS | PASS |          |       |
 | **Authentication** |
