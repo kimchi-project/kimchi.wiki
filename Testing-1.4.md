@@ -19,7 +19,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Build/Install** |
 | autogen                       | PASS | PASS |     PASS     |  PASS     |
 | make                          | PASS | PASS |    PASS      |  PASS     |
-| make check                    | #493 |  |          |       |
+| make check                    | #493 |  |          |       |#502 #504
 | make rpm / make deb           | PASS | PASS |          |  PASS     |
 | rpm / deb install             | PASS | PASS |          |  PASS     |
 | rpm / deb uninstall           | #496 |  |          |  PASS     |
