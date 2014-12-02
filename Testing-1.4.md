@@ -21,12 +21,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make                          | PASS | PASS |    PASS      |  PASS     |
 | make check                    | #493 |  |          |       |
 | make rpm / make deb           | PASS | PASS |          |  PASS     |
-| rpm / deb install             | PASS | PASS |          |       |
-| rpm / deb uninstall           | #496 |  |          |       |
-| autogen from dist tarball     | PASS |  |          |       |
-| make from dist tarball        | PASS |  |          |       |
+| rpm / deb install             | PASS | PASS |          |  PASS     |
+| rpm / deb uninstall           | #496 |  |          |  PASS     |
+| autogen from dist tarball     | PASS |  |          |  PASS     |
+| make from dist tarball        | PASS |  |          |  PASS     |
 | make check from dist tarball  | #493 |  |          |       |
-| make rpm from dist tarball    | PASS |  |          |       |
+| make rpm from dist tarball    | PASS |  |          |  PASS     |
 | service kimchid start         | PASS |  |          |       |
 | **Authentication** |
 | Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474) |          |       |
