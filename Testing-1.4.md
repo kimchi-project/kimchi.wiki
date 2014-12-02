@@ -37,11 +37,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Peers** |
 | Discover Kimchi peers                |  |  |          |       |
 | **Host Tab** |
-| Host information              | PASS |  |          |       |
-| CPU Usage display             | PASS |  |          |       |
-| Memory Usage display          | PASS |  |          |       |
-| Network bandwidth display     | PASS |  |          |       |
-| Disk bandwidth display        | PASS |  |          |       |
+| Host information              | PASS | PASS |          |       |
+| CPU Usage display             | PASS | PASS |          |       |
+| Memory Usage display          | PASS | PASS |          |       |
+| Network bandwidth display     | PASS | PASS |          |       |
+| Disk bandwidth display        | PASS | PASS |          |       |
 | Reboot / Shutdown             |   | [#510](https://github.com/kimchi-project/kimchi/issues/510) |          |       |
 | Debug Reports                 | PASS |  |          |(disabled) |
 | Software Update               |   |  |          |       |
