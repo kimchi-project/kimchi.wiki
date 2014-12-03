@@ -83,7 +83,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new NFS pool         | PASS |  |          |       |
 | Create a new logical pool     | PASS |  |          |       |
 | Extend a logical pool         | #521 |  |          |       |
-| Create a new iSCSI pool       |  |  |          |       |
+| Create a new iSCSI pool       | PASS |  |          |       |
 | Create a new SCSI FC pool     |  --  |  |          |       |
 | Download file to a pool       | #518 |  |          |       |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
