@@ -81,8 +81,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | View volumes for a pool       | PASS |  |          |       |
 | Create a new dir pool         | PASS |  |          |       |
 | Create a new NFS pool         | PASS |  |          |       |
-| Create a new logical pool     |  |  |          |       |
-| Extend a logical pool         |  |  |          |       |
+| Create a new logical pool     | PASS |  |          |       |
+| Extend a logical pool         | #521 |  |          |       |
 | Create a new iSCSI pool       |  |  |          |       |
 | Create a new SCSI FC pool     |  --  |  |          |       |
 | Download file to a pool       | #518 |  |          |       |
