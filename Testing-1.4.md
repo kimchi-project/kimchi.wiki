@@ -89,9 +89,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 |  |  |          |       |
 | **Network Tab** |
-| Create new bridged network      |  |       |          |       |
+| Create new bridged network      | PASS |       |          |       |
 | Create new bridged VLAN network |  |       |          |       |
-| Create new isolated network     |  |       |          |       |
-| Create new NAT network          |  |       |          |       |
-| Deactivate/Activate network     |  |       |          |       |
-| Delete network                  |  |       |          |       |
+| Create new isolated network     | PASS |       |          |       |
+| Create new NAT network          | PASS |       |          |       |
+| Deactivate/Activate network     | PASS |       |          |       |
+| Delete network                  | PASS |       |          |       |
