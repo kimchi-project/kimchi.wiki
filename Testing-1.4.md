@@ -68,7 +68,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Disk bandwidth display        |   |  |          |       |
 | **Templates Tab**|
 | New template from local ISO   | PASS | PASS |          |       |
-| New template from local image |   |  |          |       |
+| New template from local image | PASS |  |          |       |
 | New template from remote URL  | (disabled) | PASS |          |       |
 | Shallow scan choose file      | PASS | PASS |          |       |
 | Shallow scan choose link      |   | PASS |          |       |
