@@ -71,11 +71,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | New template from local image | PASS |  |          |       |
 | New template from remote URL  | (disabled) | PASS |          |       |
 | Shallow scan choose file      | PASS | PASS |          |       |
-| Shallow scan choose link      |   | PASS |          |       |
-| Deep scan                     | PASS  | PASS |          |       |
-| Update template (all fields)  |   |  |          |       |
-| Delete template               |   | PASS |          |       |
-| Clone template                |   | PASS |          |       |
+| Shallow scan choose link      | PASS | PASS |          |       |
+| Deep scan                     | PASS | PASS |          |       |
+| Update template (all fields)  | PASS |  |          |       |
+| Delete template               | PASS | PASS |          |       |
+| Clone template                | PASS | PASS |          |       |
 | **Storage Tab** |
 | Deactivate/Activate pool      |  |  |          |       |
 | View volumes for a pool       |  |  |          |       |
