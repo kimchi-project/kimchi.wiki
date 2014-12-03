@@ -53,7 +53,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete VM                     | PASS |  |          |       |
 | Restart VM                    | PASS |  |          |       |
 | Clone VM                      | PASS |  |          |       |
-| Edit VM                       | PASS | [#525](https://github.com/kimchi-project/kimchi/issues/525) |          |       |
+| Edit VM                       | PASS | [#525](https://github.com/kimchi-project/kimchi/issues/525), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |       |
 | Manage VM storages            | #523 #524 |  |          |       |
 | Hot plug VM storages          | #523 #524 |  |          |       |
 | Manage VM PCI passthrough storages | #479 |  |          |       |
