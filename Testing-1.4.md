@@ -47,11 +47,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |          |       |
 | Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     | PASS |  |          |       |
-| Start VM                      | PASS |  |          |       |
-| Stop VM                       | PASS |  |          |       |
-| Delete VM                     | PASS |  |          |       |
-| Restart VM                    | PASS |  |          |       |
+| Create VM                     | PASS | PASS |          |       |
+| Start VM                      | PASS | [#492](https://github.com/kimchi-project/kimchi/issues/492) |          |       |
+| Stop VM                       | PASS | PASS |          |       |
+| Delete VM                     | PASS | PASS |          |       |
+| Restart VM                    | PASS | PASS |          |       |
 | Clone VM                      | PASS |  |          |       |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |       |
 | Manage VM storages            | #523 #524 |  |          |       |
