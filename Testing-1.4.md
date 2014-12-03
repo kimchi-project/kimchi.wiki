@@ -35,7 +35,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Change language at login             | PASS | PASS |          |       |
 | Logout (in all tabs)                 | PASS | PASS |          |       |
 | **Peers** |
-| Discover Kimchi peers                |  |  |          |       |
+| Discover Kimchi peers                | PASS |  |          |       |
 | **Host Tab** |
 | Host information              | PASS | PASS |          |       |
 | CPU Usage display             | PASS | PASS |          |       |
