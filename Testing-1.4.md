@@ -80,7 +80,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Deactivate/Activate pool      | PASS |  |          |       |
 | View volumes for a pool       | PASS |  |          |       |
 | Create a new dir pool         | PASS |  |          |       |
-| Create a new nfs pool         |  |  |          |       |
+| Create a new NFS pool         | PASS |  |          |       |
 | Create a new logical pool     |  |  |          |       |
 | Extend a logical pool         |  |  |          |       |
 | Create a new iSCSI pool       |  |  |          |       |
