@@ -67,12 +67,12 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Network bandwidth display     |   |  |          |       |
 | Disk bandwidth display        |   |  |          |       |
 | **Templates Tab**|
-| New template from local ISO   |   |  |          |       |
+| New template from local ISO   | PASS |  |          |       |
 | New template from local image |   |  |          |       |
 | New template from remote URL  | (disabled) |  |          |       |
-| Shallow scan choose file      |   |  |          |       |
+| Shallow scan choose file      | PASS |  |          |       |
 | Shallow scan choose link      |   |  |          |       |
-| Deep scan                     |   |  |          |       |
+| Deep scan                     | PASS  |  |          |       |
 | Update template (all fields)  |   |  |          |       |
 | Delete template               |   |  |          |       |
 | Clone template                |   |  |          |       |
