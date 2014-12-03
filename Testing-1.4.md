@@ -47,20 +47,20 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |          |       |
 | Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     |   |  |          |       |
-| Start VM                      |   |  |          |       |
-| Stop VM                       |   |  |          |       |
-| Delete VM                     |   |  |          |       |
-| Restart VM                    |   |  |          |       |
-| Clone VM                      |   |  |          |       |
-| Edit VM                       |   |  |          |       |
+| Create VM                     | PASS |  |          |       |
+| Start VM                      | PASS |  |          |       |
+| Stop VM                       | PASS |  |          |       |
+| Delete VM                     | PASS |  |          |       |
+| Restart VM                    | PASS |  |          |       |
+| Clone VM                      | PASS |  |          |       |
+| Edit VM                       | PASS |  |          |       |
 | Manage VM storages            |   |  |          |       |
 | Hot plug VM storages          |   |  |          |       |
-| Manage VM PCI passthrough storages |   |  |          |       |
+| Manage VM PCI passthrough storages | #479 |  |          |       |
 | Manage VM networks            |   |  |          |       |
-| Manage VM permissions (PAM)   |   |  |          |       |
+| Manage VM permissions (PAM)   | PASS |  |          |       |
 | Manage VM permissions (LDAP)  |   |  |          |       |
-| Manage VM snapshots           |   |  |          |       |
+| Manage VM snapshots           | PASS |  |          |       |
 | Screenshot                    | PASS |  |          |       |
 | VNC / Spice                   | #492 |  |          |       |
 | CPU Usage display             | PASS |  |          |       |
