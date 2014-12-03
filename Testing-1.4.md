@@ -61,11 +61,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM permissions (PAM)   |   |  |          |       |
 | Manage VM permissions (LDAP)  |   |  |          |       |
 | Manage VM snapshots           |   |  |          |       |
-| Screenshot                    |   |  |          |       |
-| VNC / Spice                   |   |  |          |       |
-| CPU Usage display             |   |  |          |       |
-| Network bandwidth display     |   |  |          |       |
-| Disk bandwidth display        |   |  |          |       |
+| Screenshot                    | PASS |  |          |       |
+| VNC / Spice                   | #492 |  |          |       |
+| CPU Usage display             | PASS |  |          |       |
+| Network bandwidth display     | PASS |  |          |       |
+| Disk bandwidth display        | PASS |  |          |       |
 | **Templates Tab**|
 | New template from local ISO   | PASS | PASS |          |       |
 | New template from local image | PASS |  |          |       |
