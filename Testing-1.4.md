@@ -57,7 +57,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM storages            |   |  |          |       |
 | Hot plug VM storages          |   |  |          |       |
 | Manage VM PCI passthrough storages | #479 |  |          |       |
-| Manage VM networks            |   |  |          |       |
+| Manage VM networks            | #491 |  |          |       |
 | Manage VM permissions (PAM)   | PASS |  |          |       |
 | Manage VM permissions (LDAP)  |   |  |          |       |
 | Manage VM snapshots           | PASS |  |          |       |
