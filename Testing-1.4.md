@@ -54,8 +54,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Restart VM                    | PASS |  |          |       |
 | Clone VM                      | PASS |  |          |       |
 | Edit VM                       | PASS |  |          |       |
-| Manage VM storages            |   |  |          |       |
-| Hot plug VM storages          |   |  |          |       |
+| Manage VM storages            | #523 #524 |  |          |       |
+| Hot plug VM storages          | #523 #524 |  |          |       |
 | Manage VM PCI passthrough storages | #479 |  |          |       |
 | Manage VM networks            | #491 |  |          |       |
 | Manage VM permissions (PAM)   | PASS |  |          |       |
