@@ -67,15 +67,15 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Network bandwidth display     |   |  |          |       |
 | Disk bandwidth display        |   |  |          |       |
 | **Templates Tab**|
-| New template from local ISO   | PASS |  |          |       |
+| New template from local ISO   | PASS | PASS |          |       |
 | New template from local image |   |  |          |       |
-| New template from remote URL  | (disabled) |  |          |       |
-| Shallow scan choose file      | PASS |  |          |       |
-| Shallow scan choose link      |   |  |          |       |
-| Deep scan                     | PASS  |  |          |       |
+| New template from remote URL  | (disabled) | PASS |          |       |
+| Shallow scan choose file      | PASS | PASS |          |       |
+| Shallow scan choose link      |   | PASS |          |       |
+| Deep scan                     | PASS  | PASS |          |       |
 | Update template (all fields)  |   |  |          |       |
-| Delete template               |   |  |          |       |
-| Clone template                |   |  |          |       |
+| Delete template               |   | PASS |          |       |
+| Clone template                |   | PASS |          |       |
 | **Storage Tab** |
 | Deactivate/Activate pool      |  |  |          |       |
 | View volumes for a pool       |  |  |          |       |
