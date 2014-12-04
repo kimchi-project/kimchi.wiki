@@ -52,17 +52,17 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Stop VM                       | PASS | PASS |          | PASS      |
 | Delete VM                     | PASS | PASS |          |  PASS     |
 | Restart VM                    | PASS | PASS |          |  PASS     |
-| Clone VM                      | PASS |  |          |       |
+| Clone VM                      | PASS | #505(mobile) |          |       |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 |  |          |       |
 | Hot plug VM storages          | #523 #524 |  |          |       |
 | Manage VM PCI passthrough storages | #479 |  |          |       |
-| Manage VM networks            | #491 |  |          |       |
+| Manage VM networks            | #491 | #503(mobile) |          |       |
 | Manage VM permissions (PAM)   | PASS |  |          |       |
 | Manage VM permissions (LDAP)  | PASS |  |          |       |
 | Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|          |       |
 | Screenshot                    | PASS |  |          |       |
-| VNC / Spice                   | #492 | #517(iPad) |          |       |
+| VNC / Spice                   | #492 | #517(mobile) |          |       |
 | CPU Usage display             | PASS |  |          |       |
 | Network bandwidth display     | PASS |  |          |       |
 | Disk bandwidth display        | PASS |  |          |       |
