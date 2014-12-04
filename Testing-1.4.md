@@ -37,23 +37,23 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Peers** |
 | Discover Kimchi peers                | PASS |  |          |       |
 | **Host Tab** |
-| Host information              | PASS | PASS |  PASS        |       |
-| CPU Usage display             | PASS | PASS |  PASS        |       |
+| Host information              | PASS | PASS |  PASS        | PASS      |
+| CPU Usage display             | PASS | PASS |  PASS        | PASS      |
 | Memory Usage display          | PASS | PASS | [#533](https://github.com/kimchi-project/kimchi/issues/533)       |       |
-| Network bandwidth display     | PASS | PASS |  PASS        |       |
-| Disk bandwidth display        | PASS | PASS |   PASS       |       |
-| Reboot / Shutdown             |   | [#510](https://github.com/kimchi-project/kimchi/issues/510) |          |       |
+| Network bandwidth display     | PASS | PASS |  PASS        |  PASS       |
+| Disk bandwidth display        | PASS | PASS |   PASS       |  PASS     |
+| Reboot / Shutdown             |   | [#510](https://github.com/kimchi-project/kimchi/issues/510) |          |  PASS     |
 | Debug Reports                 | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) |   PASS       |(disabled) |
-| Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |          |       |
+| Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |          |  PASS     |
 | Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519) |          |(disabled) |
 | **Guests Tab** |
-| Create VM                     | PASS | PASS |          |       |
+| Create VM                     | PASS | PASS |          | PASS      |
 | Start VM                      | PASS | [#492](https://github.com/kimchi-project/kimchi/issues/492) |          |       |
-| Stop VM                       | PASS | PASS |          |       |
-| Delete VM                     | PASS | PASS |          |       |
-| Restart VM                    | PASS | PASS |          |       |
+| Stop VM                       | PASS | PASS |          | PASS      |
+| Delete VM                     | PASS | PASS |          |  PASS     |
+| Restart VM                    | PASS | PASS |          |  PASS     |
 | Clone VM                      | PASS |  |          |       |
-| Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |       |
+| Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |  PASS     |
 | Manage VM storages            | #523 #524 |  |          |       |
 | Hot plug VM storages          | #523 #524 |  |          |       |
 | Manage VM PCI passthrough storages | #479 |  |          |       |
@@ -67,31 +67,31 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Network bandwidth display     | PASS |  |          |       |
 | Disk bandwidth display        | PASS |  |          |       |
 | **Templates Tab**|
-| New template from local ISO   | PASS | PASS |          |       |
-| New template from local image | PASS |  |          |       |
-| New template from remote URL  | (disabled) | PASS |          |       |
-| Shallow scan choose file      | PASS | PASS |          |       |
-| Shallow scan choose link      | PASS | PASS |          |       |
-| Deep scan                     | PASS | PASS |          |       |
+| New template from local ISO   | PASS | PASS |          |   PASS    |
+| New template from local image | PASS |  |          |   PASS    |  
+| New template from remote URL  | (disabled) | PASS |          |  PASS     |
+| Shallow scan choose file      | PASS | PASS |          |  PASS     |
+| Shallow scan choose link      | PASS | PASS |          |  PASS     |
+| Deep scan                     | PASS | PASS |          |  PASS     |
 | Update template (all fields)  | PASS | [#520](https://github.com/kimchi-project/kimchi/issues/520), [#522](https://github.com/kimchi-project/kimchi/issues/522) |          |       |
-| Delete template               | PASS | PASS |          |       |
-| Clone template                | PASS | PASS |          |       |
+| Delete template               | PASS | PASS |          |  PASS     |
+| Clone template                | PASS | PASS |          |  PASS     |
 | **Storage Tab** |
-| Deactivate/Activate pool      | PASS |  |          |       |
-| View volumes for a pool       | PASS |  |          |       |
-| Create a new dir pool         | PASS |  |          |       |
-| Create a new NFS pool         | PASS |  |          |       |
-| Create a new logical pool     | PASS |  |          |       |
+| Deactivate/Activate pool      | PASS |  |          |  PASS     |
+| View volumes for a pool       | PASS |  |          |  PASS     |
+| Create a new dir pool         | PASS |  |          |  PASS     |
+| Create a new NFS pool         | PASS |  |          |  PASS     |
+| Create a new logical pool     | PASS |  |          |  PASS     |
 | Extend a logical pool         | #521 |  |          |       |
 | Create a new iSCSI pool       | PASS |  |          |       |
 | Create a new SCSI FC pool     |  --  |  |          |       |
 | Download file to a pool       | #518 |  |          |       |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
-| Delete a pool                 | PASS |  |          |       |
+| Delete a pool                 | PASS |  |          |   PASS    |
 | **Network Tab** |
-| Create new bridged network      | PASS |       |          |       |
-| Create new bridged VLAN network |  |       |          |       |
-| Create new isolated network     | PASS |       |          |       |
-| Create new NAT network          | PASS |       |          |       |
-| Deactivate/Activate network     | PASS |       |          |       |
-| Delete network                  | PASS |       |          |       |
+| Create new bridged network      | PASS |       |          |  PASS     |
+| Create new bridged VLAN network |  |       |          |    PASS   |
+| Create new isolated network     | PASS |       |          |  PASS     |
+| Create new NAT network          | PASS |       |          |  PASS     |
+| Deactivate/Activate network     | PASS |       |          |  PASS     |
+| Delete network                  | PASS |       |          |  PASS     |
