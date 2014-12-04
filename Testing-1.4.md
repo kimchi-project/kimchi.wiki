@@ -27,7 +27,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make from dist tarball        | PASS | PASS |   PASS       |  PASS     |
 | make check from dist tarball  | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |   [#515](https://github.com/kimchi-project/kimchi/issues/515)       |       |
 | make rpm from dist tarball    | PASS | [#508](https://github.com/kimchi-project/kimchi/issues/508) |      PASS    |  PASS     |
-| service kimchid start         | PASS | PASS |          |       |
+| service kimchid start         | PASS | PASS |   [#529](https://github.com/kimchi-project/kimchi/issues/529)       |       |
 | **Authentication** |
 | Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474) |          |       |
 | Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495) |          |       |
