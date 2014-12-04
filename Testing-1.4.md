@@ -43,9 +43,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Network bandwidth display     | PASS | PASS |  PASS        |  PASS       |
 | Disk bandwidth display        | PASS | PASS |   PASS       |  PASS     |
 | Reboot / Shutdown             |   | [#510](https://github.com/kimchi-project/kimchi/issues/510) |          |  PASS     |
-| Debug Reports                 | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) |   PASS       |(disabled) |
+| Debug Reports                 | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511), #499(mobile) |   PASS       |(disabled) |
 | Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |     PASS     |  PASS     |
-| Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519), #503(mobile) |   [#535](https://github.com/kimchi-project/kimchi/issues/535)       |(disabled) |
+| Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519), #500(mobile) |   [#535](https://github.com/kimchi-project/kimchi/issues/535)       |(disabled) |
 | **Guests Tab** |
 | Create VM                     | PASS | PASS |          | PASS      |
 | Start VM                      | PASS | [#492](https://github.com/kimchi-project/kimchi/issues/492) |          |       |
