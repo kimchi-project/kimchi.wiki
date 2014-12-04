@@ -32,16 +32,16 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474) |  [#531](https://github.com/kimchi-project/kimchi/issues/531) [#532](https://github.com/kimchi-project/kimchi/issues/532)       |       |
 | Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495) |    [#531](https://github.com/kimchi-project/kimchi/issues/531)        |       |
 | Authenticate with invalid user/pwd   | PASS | PASS |  PASS        |       |
-| Change language at login             | PASS | PASS |          |       |
-| Logout (in all tabs)                 | PASS | PASS |          |       |
+| Change language at login             | PASS | PASS |  PASS        |       |
+| Logout (in all tabs)                 | PASS | PASS |  PASS        |       |
 | **Peers** |
 | Discover Kimchi peers                | PASS |  |          |       |
 | **Host Tab** |
-| Host information              | PASS | PASS |          |       |
-| CPU Usage display             | PASS | PASS |          |       |
-| Memory Usage display          | PASS | PASS |          |       |
-| Network bandwidth display     | PASS | PASS |          |       |
-| Disk bandwidth display        | PASS | PASS |          |       |
+| Host information              | PASS | PASS |  PASS        |       |
+| CPU Usage display             | PASS | PASS |  PASS        |       |
+| Memory Usage display          | PASS | PASS | [#533](https://github.com/kimchi-project/kimchi/issues/533)       |       |
+| Network bandwidth display     | PASS | PASS |  PASS        |       |
+| Disk bandwidth display        | PASS | PASS |   PASS       |       |
 | Reboot / Shutdown             |   | [#510](https://github.com/kimchi-project/kimchi/issues/510) |          |       |
 | Debug Reports                 | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) |          |(disabled) |
 | Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |          |       |
