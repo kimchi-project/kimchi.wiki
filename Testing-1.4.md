@@ -29,9 +29,9 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | make rpm from dist tarball    | PASS | [#508](https://github.com/kimchi-project/kimchi/issues/508) |      PASS    |  PASS     |
 | service kimchid start         | PASS | PASS |   [#529](https://github.com/kimchi-project/kimchi/issues/529)       |       |
 | **Authentication** |
-| Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474) |  [#531](https://github.com/kimchi-project/kimchi/issues/531)        |       |
-| Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495) |          |       |
-| Authenticate with invalid user/pwd   | PASS | PASS |          |       |
+| Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474) |  [#531](https://github.com/kimchi-project/kimchi/issues/531) [#532](https://github.com/kimchi-project/kimchi/issues/532)       |       |
+| Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495) |    [#531](https://github.com/kimchi-project/kimchi/issues/531)        |       |
+| Authenticate with invalid user/pwd   | PASS | PASS |  PASS        |       |
 | Change language at login             | PASS | PASS |          |       |
 | Logout (in all tabs)                 | PASS | PASS |          |       |
 | **Peers** |
