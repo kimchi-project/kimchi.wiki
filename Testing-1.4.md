@@ -85,7 +85,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Extend a logical pool         | #521 |  |          |       |
 | Create a new iSCSI pool       | PASS |  |          |       |
 | Create a new SCSI FC pool     |  --  |  |   --       |       |
-| Download file to a pool       | #518 |  |          |       |
+| Download file to a pool       | #518 |  |   [#543](https://github.com/kimchi-project/kimchi/issues/543)       |       |
 | Upload file to a pool         | (disabled) | (disabled), #498(mobile) | (disabled) | (disabled) |
 | Delete a pool                 | PASS |  |  PASS        |   PASS    |
 | **Network Tab** |
