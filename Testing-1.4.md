@@ -19,7 +19,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | **Build/Install** |
 | autogen                       | PASS | PASS |     PASS     |  PASS     |
 | make                          | PASS | PASS |    PASS      |  PASS     |
-| make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |  [#506](https://github.com/kimchi-project/kimchi/issues/506)       |#502 #504
+| make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |  [#506](https://github.com/kimchi-project/kimchi/issues/506)       |[#504](https://github.com/kimchi-project/kimchi/issues/504), [#502](https://github.com/kimchi-project/kimchi/issues/502)
 | make rpm / make deb           | PASS | PASS |     PASS     |  PASS     |
 | rpm / deb install             | PASS | [#456](https://github.com/kimchi-project/kimchi/issues/456) |  PASS        |  PASS     |
 | rpm / deb uninstall           | #496 |  [#496](https://github.com/kimchi-project/kimchi/issues/496) | #496|  PASS     |
@@ -53,7 +53,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete VM                     | PASS | PASS |          |  PASS     |
 | Restart VM                    | PASS | PASS |          |  PASS     |
 | Clone VM                      | PASS |  |          |       |
-| Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |  PASS     |
+| Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 |  |          |       |
 | Hot plug VM storages          | #523 #524 |  |          |       |
 | Manage VM PCI passthrough storages | #479 |  |          |       |
