@@ -68,7 +68,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Disk bandwidth display        | PASS | PASS |    PASS      |       |
 | **Templates Tab**|
 | New template from local ISO   | PASS | PASS |    PASS      |   PASS    |
-| New template from local image | PASS |  |    [#536](https://github.com/kimchi-project/kimchi/issues/536)      |   PASS    |  
+| New template from local image | PASS | [#536](https://github.com/kimchi-project/kimchi/issues/536) |    [#536](https://github.com/kimchi-project/kimchi/issues/536)      |   PASS    |  
 | New template from remote URL  | (disabled) | PASS |  PASS        |  PASS     |
 | Shallow scan choose file      | PASS | PASS |   PASS       |  PASS     |
 | Shallow scan choose link      | PASS | PASS |    PASS      |  PASS     |
