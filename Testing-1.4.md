@@ -47,11 +47,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Software Update               | #512 | [#512](https://github.com/kimchi-project/kimchi/issues/512) |     PASS     |  PASS     |
 | Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519), #500(mobile) |   [#535](https://github.com/kimchi-project/kimchi/issues/535)       |(disabled) |
 | **Guests Tab** |
-| Create VM                     | PASS | PASS |          | PASS      |
-| Start VM                      | PASS | [#492](https://github.com/kimchi-project/kimchi/issues/492) |          |       |
-| Stop VM                       | PASS | PASS |          | PASS      |
-| Delete VM                     | PASS | PASS |          |  PASS     |
-| Restart VM                    | PASS | PASS |          |  PASS     |
+| Create VM                     | PASS | PASS |       PASS   | PASS      |
+| Start VM                      | PASS | [#492](https://github.com/kimchi-project/kimchi/issues/492) |   PASS       |       |
+| Stop VM                       | PASS | PASS | PASS         | PASS      |
+| Delete VM                     | PASS | PASS |    PASS      |  PASS     |
+| Restart VM                    | PASS | PASS |     PASS     |  PASS     |
 | Clone VM                      | PASS | #505(mobile) |          |       |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526), #485(mobile) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 |  |          |       |
