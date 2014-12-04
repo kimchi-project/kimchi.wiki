@@ -62,7 +62,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM permissions (LDAP)  | PASS |  |          |       |
 | Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|          |       |
 | Screenshot                    | PASS |  |     [#537](https://github.com/kimchi-project/kimchi/issues/537)     |       |
-| VNC / Spice                   | #492 | #517(mobile) |          |       |
+| VNC / Spice                   | #492 | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |       |
 | CPU Usage display             | PASS |  |          |       |
 | Network bandwidth display     | PASS |  |          |       |
 | Disk bandwidth display        | PASS |  |          |       |
