@@ -14,10 +14,10 @@
 =======================
 Please, make sure to test on different browsers (Firefox, IE, Chrome) and also on mobile ones.
 
-| Item                          | RHEL 7 | Fedora 20 | Ubuntu 14.10 | openSUSE 13.2 | 
-| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
+| Item                          | RHEL 7 | Fedora 20 | Ubuntu 14.10 | openSUSE 13.2 | Browser |Mobile|
+| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:--------:|:------:|
 | **Build/Install** |
-| autogen                       | PASS | PASS |     PASS     |  PASS     |
+| autogen                       | PASS | PASS |     PASS     |  PASS     |||
 | make                          | PASS | PASS |    PASS      |  PASS     |
 | make check                    | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |  [#506](https://github.com/kimchi-project/kimchi/issues/506)       |[#504](https://github.com/kimchi-project/kimchi/issues/504), [#502](https://github.com/kimchi-project/kimchi/issues/502)
 | make rpm / make deb           | PASS | PASS |     PASS     |  PASS     |
