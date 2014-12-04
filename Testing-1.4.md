@@ -56,7 +56,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 |  |          |       |
 | Hot plug VM storages          | #523 #524 |  |          |       |
-| Manage VM PCI passthrough storages | #479 |#490  |          |       |
+| Manage VM PCI passthrough storages | #479 |  |          |       |
 | Manage VM networks            | #491 |  |          |       |
 | Manage VM permissions (PAM)   | PASS |  |          |       |
 | Manage VM permissions (LDAP)  | PASS |  |          |       |
