@@ -58,8 +58,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Hot plug VM storages          | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |       |
 | Manage VM PCI passthrough storages | #479, #487(mobile) |#497  |          |       |
 | Manage VM networks            | #491 | [#491](https://github.com/kimchi-project/kimchi/issues/491), #503(mobile) |   [#541](https://github.com/kimchi-project/kimchi/issues/541)      |       |
-| Manage VM permissions (PAM)   | PASS | PASS |   PASS       |       |
-| Manage VM permissions (LDAP)  | PASS |  |   PASS       |       |
+| Manage VM permissions (PAM)   | PASS | [#545](https://github.com/kimchi-project/kimchi/issues/545) |   PASS       |       |
+| Manage VM permissions (LDAP)  | PASS | [#545](https://github.com/kimchi-project/kimchi/issues/545) |   PASS       |       |
 | Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|   PASS       |       |
 | Screenshot                    | PASS |  |     [#537](https://github.com/kimchi-project/kimchi/issues/537)     |       |
 | VNC / Spice                   | #492 | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |       |
