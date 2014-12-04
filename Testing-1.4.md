@@ -52,7 +52,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Stop VM                       | PASS | PASS | PASS         | PASS      |
 | Delete VM                     | PASS | PASS |    PASS      |  PASS     |
 | Restart VM                    | PASS | PASS |     PASS     |  PASS     |
-| Clone VM                      | PASS | [#539](https://github.com/kimchi-project/kimchi/issues/539), #505(mobile) |    [#539](https://github.com/kimchi-project/kimchi/issues/539)      |       |
+| Clone VM                      | PASS | [#539](https://github.com/kimchi-project/kimchi/issues/539) |    [#539](https://github.com/kimchi-project/kimchi/issues/539)      |       |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526), #485(mobile) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |       |
 | Hot plug VM storages          | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |       |
