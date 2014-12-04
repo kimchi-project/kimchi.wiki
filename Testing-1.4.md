@@ -80,7 +80,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Deactivate/Activate pool      | PASS |  |    PASS      |  PASS     |
 | View volumes for a pool       | PASS |  |     PASS     |  PASS     |
 | Create a new dir pool         | PASS |  |    PASS      |  PASS     |
-| Create a new NFS pool         | PASS |  |          |  PASS     |
+| Create a new NFS pool         | PASS |  |   [#542](https://github.com/kimchi-project/kimchi/issues/542)       |  PASS     |
 | Create a new logical pool     | PASS |  |          |  PASS     |
 | Extend a logical pool         | #521 |  |          |       |
 | Create a new iSCSI pool       | PASS |  |          |       |
