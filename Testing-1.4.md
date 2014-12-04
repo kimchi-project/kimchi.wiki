@@ -48,7 +48,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519), #500(mobile) |   [#535](https://github.com/kimchi-project/kimchi/issues/535)       |(disabled) |
 | **Guests Tab** |
 | Create VM                     | PASS | PASS |       PASS   | PASS      |
-| Start VM                      | PASS | [#492](https://github.com/kimchi-project/kimchi/issues/492) |   PASS       |       |
+| Start VM                      | PASS |  |   PASS       |       |
 | Stop VM                       | PASS | PASS | PASS         | PASS      |
 | Delete VM                     | PASS | PASS |    PASS      |  PASS     |
 | Restart VM                    | PASS | PASS |     PASS     |  PASS     |
@@ -62,7 +62,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM permissions (LDAP)  | PASS | [#545](https://github.com/kimchi-project/kimchi/issues/545) |   PASS       |       |
 | Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|   PASS       |       |
 | Screenshot                    | PASS |  |     [#537](https://github.com/kimchi-project/kimchi/issues/537)     |       |
-| VNC / Spice                   | #492 | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |       |
+| VNC / Spice                   | PASS | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |       |
 | CPU Usage display             | PASS |  |     PASS     |       |
 | Network bandwidth display     | PASS |  |    PASS      |       |
 | Disk bandwidth display        | PASS |  |    PASS      |       |
