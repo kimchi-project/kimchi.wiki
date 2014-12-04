@@ -54,40 +54,40 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Restart VM                    | PASS | PASS |     PASS     |  PASS     |
 | Clone VM                      | PASS | #505(mobile) |    [#539](https://github.com/kimchi-project/kimchi/issues/539)      |       |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526), #485(mobile) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
-| Manage VM storages            | #523 #524 |  |          |       |
-| Hot plug VM storages          | #523 #524 |  |          |       |
+| Manage VM storages            | #523 #524 |  |  PASS        |       |
+| Hot plug VM storages          | #523 #524 |  |  PASS        |       |
 | Manage VM PCI passthrough storages | #479, #487(mobile) |#497  |          |       |
 | Manage VM networks            | #491 | #503(mobile) |   [#541](https://github.com/kimchi-project/kimchi/issues/541)      |       |
-| Manage VM permissions (PAM)   | PASS |  |          |       |
-| Manage VM permissions (LDAP)  | PASS |  |          |       |
-| Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|          |       |
+| Manage VM permissions (PAM)   | PASS |  |   PASS       |       |
+| Manage VM permissions (LDAP)  | PASS |  |   PASS       |       |
+| Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|   PASS       |       |
 | Screenshot                    | PASS |  |     [#537](https://github.com/kimchi-project/kimchi/issues/537)     |       |
 | VNC / Spice                   | #492 | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |       |
-| CPU Usage display             | PASS |  |          |       |
-| Network bandwidth display     | PASS |  |          |       |
-| Disk bandwidth display        | PASS |  |          |       |
+| CPU Usage display             | PASS |  |     PASS     |       |
+| Network bandwidth display     | PASS |  |    PASS      |       |
+| Disk bandwidth display        | PASS |  |    PASS      |       |
 | **Templates Tab**|
-| New template from local ISO   | PASS | PASS |          |   PASS    |
+| New template from local ISO   | PASS | PASS |    PASS      |   PASS    |
 | New template from local image | PASS |  |    [#536](https://github.com/kimchi-project/kimchi/issues/536)      |   PASS    |  
-| New template from remote URL  | (disabled) | PASS |          |  PASS     |
-| Shallow scan choose file      | PASS | PASS |          |  PASS     |
-| Shallow scan choose link      | PASS | PASS |          |  PASS     |
-| Deep scan                     | PASS | PASS |          |  PASS     |
+| New template from remote URL  | (disabled) | PASS |  PASS        |  PASS     |
+| Shallow scan choose file      | PASS | PASS |   PASS       |  PASS     |
+| Shallow scan choose link      | PASS | PASS |    PASS      |  PASS     |
+| Deep scan                     | PASS | PASS |    PASS      |  PASS     |
 | Update template (all fields)  | PASS | [#520](https://github.com/kimchi-project/kimchi/issues/520), [#522](https://github.com/kimchi-project/kimchi/issues/522), #482(mobile), #481(mobile), #483(mobile)|          |       |
-| Delete template               | PASS | PASS |          |  PASS     |
-| Clone template                | PASS | PASS |          |  PASS     |
+| Delete template               | PASS | PASS |   PASS       |  PASS     |
+| Clone template                | PASS | PASS |    PASS      |  PASS     |
 | **Storage Tab** |
-| Deactivate/Activate pool      | PASS |  |          |  PASS     |
-| View volumes for a pool       | PASS |  |          |  PASS     |
-| Create a new dir pool         | PASS |  |          |  PASS     |
+| Deactivate/Activate pool      | PASS |  |    PASS      |  PASS     |
+| View volumes for a pool       | PASS |  |     PASS     |  PASS     |
+| Create a new dir pool         | PASS |  |    PASS      |  PASS     |
 | Create a new NFS pool         | PASS |  |          |  PASS     |
 | Create a new logical pool     | PASS |  |          |  PASS     |
 | Extend a logical pool         | #521 |  |          |       |
 | Create a new iSCSI pool       | PASS |  |          |       |
-| Create a new SCSI FC pool     |  --  |  |          |       |
+| Create a new SCSI FC pool     |  --  |  |   --       |       |
 | Download file to a pool       | #518 |  |          |       |
 | Upload file to a pool         | (disabled) | (disabled), #498(mobile) | (disabled) | (disabled) |
-| Delete a pool                 | PASS |  |          |   PASS    |
+| Delete a pool                 | PASS |  |  PASS        |   PASS    |
 | **Network Tab** |
 | Create new bridged network      | PASS |       |          |  PASS     |
 | Create new bridged VLAN network |  |       |          |    PASS   |
