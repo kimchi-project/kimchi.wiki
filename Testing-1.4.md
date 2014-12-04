@@ -53,10 +53,10 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Delete VM                     | PASS | PASS |          |  PASS     |
 | Restart VM                    | PASS | PASS |          |  PASS     |
 | Clone VM                      | PASS | #505(mobile) |          |       |
-| Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
+| Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526), #485(mobile) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 |  |          |       |
 | Hot plug VM storages          | #523 #524 |  |          |       |
-| Manage VM PCI passthrough storages | #479 |#497  |          |       |
+| Manage VM PCI passthrough storages | #479, #487(mobile) |#497  |          |       |
 | Manage VM networks            | #491 | #503(mobile) |          |       |
 | Manage VM permissions (PAM)   | PASS |  |          |       |
 | Manage VM permissions (LDAP)  | PASS |  |          |       |
@@ -86,7 +86,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new iSCSI pool       | PASS |  |          |       |
 | Create a new SCSI FC pool     |  --  |  |          |       |
 | Download file to a pool       | #518 |  |          |       |
-| Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
+| Upload file to a pool         | (disabled) | (disabled), #498(mobile) | (disabled) | (disabled) |
 | Delete a pool                 | PASS |  |          |   PASS    |
 | **Network Tab** |
 | Create new bridged network      | PASS |       |          |  PASS     |
