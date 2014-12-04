@@ -60,7 +60,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM networks            | #491 |  |          |       |
 | Manage VM permissions (PAM)   | PASS |  |          |       |
 | Manage VM permissions (LDAP)  | PASS |  |          |       |
-| Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) #477|          |       |
+| Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|          |       |
 | Screenshot                    | PASS |  |          |       |
 | VNC / Spice                   | #492 |  |          |       |
 | CPU Usage display             | PASS |  |          |       |
