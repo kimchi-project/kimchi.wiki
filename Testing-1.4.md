@@ -82,16 +82,16 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Create a new dir pool         | PASS |  |    PASS      |  PASS     |
 | Create a new NFS pool         | PASS |  |   [#542](https://github.com/kimchi-project/kimchi/issues/542)       |  PASS     |
 | Create a new logical pool     | PASS |  |    PASS      |  PASS     |
-| Extend a logical pool         | #521 |  |          |       |
-| Create a new iSCSI pool       | PASS |  |          |       |
+| Extend a logical pool         | #521 |  |    PASS      |       |
+| Create a new iSCSI pool       | PASS |  |    PASS      |       |
 | Create a new SCSI FC pool     |  --  |  |   --       |       |
 | Download file to a pool       | #518 |  | [#544](https://github.com/kimchi-project/kimchi/issues/544)  [#543](https://github.com/kimchi-project/kimchi/issues/543)       |       |
 | Upload file to a pool         | (disabled) | (disabled), #498(mobile) | (disabled) | (disabled) |
 | Delete a pool                 | PASS |  |  PASS        |   PASS    |
 | **Network Tab** |
-| Create new bridged network      | PASS |       |          |  PASS     |
-| Create new bridged VLAN network |  |       |          |    PASS   |
-| Create new isolated network     | PASS |       |          |  PASS     |
-| Create new NAT network          | PASS |       |          |  PASS     |
-| Deactivate/Activate network     | PASS |       |          |  PASS     |
-| Delete network                  | PASS |       |          |  PASS     |
+| Create new bridged network      | PASS |       |    PASS      |  PASS     |
+| Create new bridged VLAN network |  |       |    PASS      |    PASS   |
+| Create new isolated network     | PASS |       |  PASS        |  PASS     |
+| Create new NAT network          | PASS |       |  PASS        |  PASS     |
+| Deactivate/Activate network     | PASS |       |  PASS        |  PASS     |
+| Delete network                  | PASS |       |   PASS       |  PASS     |
