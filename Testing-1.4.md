@@ -73,7 +73,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Shallow scan choose file      | PASS | PASS |          |  PASS     |
 | Shallow scan choose link      | PASS | PASS |          |  PASS     |
 | Deep scan                     | PASS | PASS |          |  PASS     |
-| Update template (all fields)  | PASS | [#520](https://github.com/kimchi-project/kimchi/issues/520), [#522](https://github.com/kimchi-project/kimchi/issues/522) |          |       |
+| Update template (all fields)  | PASS | [#520](https://github.com/kimchi-project/kimchi/issues/520), [#522](https://github.com/kimchi-project/kimchi/issues/522), #482(mobile), #481(mobile), #483(mobile)|          |       |
 | Delete template               | PASS | PASS |          |  PASS     |
 | Clone template                | PASS | PASS |          |  PASS     |
 | **Storage Tab** |
