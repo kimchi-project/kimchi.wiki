@@ -30,8 +30,8 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | service kimchid start         | PASS | PASS |   [#529](https://github.com/kimchi-project/kimchi/issues/529)       |   PASS    |
 | **Authentication** |
 | Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#538](https://github.com/kimchi-project/kimchi/issues/538) |  [#531](https://github.com/kimchi-project/kimchi/issues/531) [#532](https://github.com/kimchi-project/kimchi/issues/532)       | [#495](https://github.com/kimchi-project/kimchi/issues/495)      |
-| Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495), [#538](https://github.com/kimchi-project/kimchi/issues/538) |    [#531](https://github.com/kimchi-project/kimchi/issues/531)        | [#495](https://github.com/kimchi-project/kimchi/issues/495)      |
-| Authenticate with invalid user/pwd   | PASS | [#538](https://github.com/kimchi-project/kimchi/issues/538) |  PASS        |       |
+| Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495), [#538](https://github.com/kimchi-project/kimchi/issues/538) |    [#531](https://github.com/kimchi-project/kimchi/issues/531)        | [#538](https://github.com/kimchi-project/kimchi/issues/538)      |
+| Authenticate with invalid user/pwd   | PASS | [#538](https://github.com/kimchi-project/kimchi/issues/538) |  PASS        |  PASS     |
 | Change language at login             | PASS | PASS |  PASS        |  PASS     |
 | Logout (in all tabs)                 | PASS | PASS |  PASS        |  PASS     |
 | **Peers** |
