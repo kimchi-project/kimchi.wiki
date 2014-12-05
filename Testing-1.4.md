@@ -55,7 +55,7 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Clone VM                      | PASS | [#539](https://github.com/kimchi-project/kimchi/issues/539) |    [#539](https://github.com/kimchi-project/kimchi/issues/539)      |  PASS     |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526), #485(mobile) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |  PASS     |
-| Hot plug VM storages          | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |   #547](https://github.com/kimchi-project/kimchi/issues/547)    |
+| Hot plug VM storages          | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |   [#547](https://github.com/kimchi-project/kimchi/issues/547)    |
 | Manage VM PCI passthrough storages | #479, #487(mobile) |#497  |          |       |
 | Manage VM networks            | #491 | [#463](https://github.com/kimchi-project/kimchi/issues/463), [#491](https://github.com/kimchi-project/kimchi/issues/491), #503(mobile) |   [#541](https://github.com/kimchi-project/kimchi/issues/541)      |       |
 | Manage VM permissions (PAM)   | PASS | [#545](https://github.com/kimchi-project/kimchi/issues/545) |   PASS       |   PASS    |
