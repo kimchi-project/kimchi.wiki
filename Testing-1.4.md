@@ -25,17 +25,17 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | rpm / deb uninstall           | #496 |  [#496](https://github.com/kimchi-project/kimchi/issues/496) | #496|  PASS     |
 | autogen from dist tarball     | PASS | PASS |  PASS        |  PASS     |
 | make from dist tarball        | PASS | PASS |   PASS       |  PASS     |
-| make check from dist tarball  | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493), [#504](https://github.com/kimchi-project/kimchi/issues/504), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |   [#515](https://github.com/kimchi-project/kimchi/issues/515)       |       |
+| make check from dist tarball  | #493 | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#493](https://github.com/kimchi-project/kimchi/issues/493), [#504](https://github.com/kimchi-project/kimchi/issues/504), [#507](https://github.com/kimchi-project/kimchi/issues/507), [#509](https://github.com/kimchi-project/kimchi/issues/509) |   [#515](https://github.com/kimchi-project/kimchi/issues/515)       |  [#504](https://github.com/kimchi-project/kimchi/issues/504), [#502](https://github.com/kimchi-project/kimchi/issues/502)     |
 | make rpm from dist tarball    | PASS | PASS |      PASS    |  PASS     |
-| service kimchid start         | PASS | PASS |   [#529](https://github.com/kimchi-project/kimchi/issues/529)       |       |
+| service kimchid start         | PASS | PASS |   [#529](https://github.com/kimchi-project/kimchi/issues/529)       |   PASS    |
 | **Authentication** |
 | Authenticate as admin (PAM and LDAP) | PASS | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#538](https://github.com/kimchi-project/kimchi/issues/538) |  [#531](https://github.com/kimchi-project/kimchi/issues/531) [#532](https://github.com/kimchi-project/kimchi/issues/532)       |       |
 | Authenticate as user (PAM and LDAP)  | #495 | [#474](https://github.com/kimchi-project/kimchi/issues/474), [#495](https://github.com/kimchi-project/kimchi/issues/495), [#538](https://github.com/kimchi-project/kimchi/issues/538) |    [#531](https://github.com/kimchi-project/kimchi/issues/531)        |       |
 | Authenticate with invalid user/pwd   | PASS | [#538](https://github.com/kimchi-project/kimchi/issues/538) |  PASS        |       |
-| Change language at login             | PASS | PASS |  PASS        |       |
-| Logout (in all tabs)                 | PASS | PASS |  PASS        |       |
+| Change language at login             | PASS | PASS |  PASS        |  PASS     |
+| Logout (in all tabs)                 | PASS | PASS |  PASS        |  PASS     |
 | **Peers** |
-| Discover Kimchi peers                | PASS |  |          |       |
+| Discover Kimchi peers                | PASS |  |          |  PASS     |
 | **Host Tab** |
 | Host information              | PASS | PASS |  PASS        | PASS      |
 | CPU Usage display             | PASS | PASS |  PASS        | PASS      |
@@ -48,11 +48,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Repository Management         | #519 | [#461](https://github.com/kimchi-project/kimchi/issues/461), [#514](https://github.com/kimchi-project/kimchi/issues/514), [#519](https://github.com/kimchi-project/kimchi/issues/519), #500(mobile) |   [#535](https://github.com/kimchi-project/kimchi/issues/535)       |(disabled) |
 | **Guests Tab** |
 | Create VM                     | PASS | PASS |       PASS   | PASS      |
-| Start VM                      | PASS | PASS |   PASS       |       |
+| Start VM                      | PASS | PASS |   PASS       |  [#504](https://github.com/kimchi-project/kimchi/issues/504)     |
 | Stop VM                       | PASS | PASS | PASS         | PASS      |
 | Delete VM                     | PASS | PASS |    PASS      |  PASS     |
 | Restart VM                    | PASS | PASS |     PASS     |  PASS     |
-| Clone VM                      | PASS | [#539](https://github.com/kimchi-project/kimchi/issues/539) |    [#539](https://github.com/kimchi-project/kimchi/issues/539)      |       |
+| Clone VM                      | PASS | [#539](https://github.com/kimchi-project/kimchi/issues/539) |    [#539](https://github.com/kimchi-project/kimchi/issues/539)      |  PASS     |
 | Edit VM                       | PASS | [#490](https://github.com/kimchi-project/kimchi/issues/490), [#526](https://github.com/kimchi-project/kimchi/issues/526), #485(mobile) |          |  [#526](https://github.com/kimchi-project/kimchi/issues/526)     |
 | Manage VM storages            | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |       |
 | Hot plug VM storages          | #523 #524 | [#523](https://github.com/kimchi-project/kimchi/issues/523) |  PASS        |       |
