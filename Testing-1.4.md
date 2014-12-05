@@ -61,11 +61,11 @@ Please, make sure to test on different browsers (Firefox, IE, Chrome) and also o
 | Manage VM permissions (PAM)   | PASS | [#545](https://github.com/kimchi-project/kimchi/issues/545) |   PASS       |       |
 | Manage VM permissions (LDAP)  | PASS | [#545](https://github.com/kimchi-project/kimchi/issues/545) |   PASS       |       |
 | Manage VM snapshots           | PASS | [#527](https://github.com/kimchi-project/kimchi/issues/527) IE:#477|   PASS       |       |
-| Screenshot                    | PASS | PASS |     [#537](https://github.com/kimchi-project/kimchi/issues/537)     |       |
-| VNC / Spice                   | PASS | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |       |
-| CPU Usage display             | PASS | PASS |     PASS     |       |
-| Network bandwidth display     | PASS | PASS |    PASS      |       |
-| Disk bandwidth display        | PASS | PASS |    PASS      |       |
+| Screenshot                    | PASS | PASS |     [#537](https://github.com/kimchi-project/kimchi/issues/537)     |  PASS     |
+| VNC / Spice                   | PASS | #517(mobile) |     [#540](https://github.com/kimchi-project/kimchi/issues/540)     |  PASS     |
+| CPU Usage display             | PASS | PASS |     PASS     |  PASS     |
+| Network bandwidth display     | PASS | PASS |    PASS      |  PASS     |
+| Disk bandwidth display        | PASS | PASS |    PASS      |  PASS     |
 | **Templates Tab**|
 | New template from local ISO   | PASS | PASS |    PASS      |   PASS    |
 | New template from local image | PASS | [#536](https://github.com/kimchi-project/kimchi/issues/536) |    [#536](https://github.com/kimchi-project/kimchi/issues/536)      |   PASS    |  
