@@ -11,13 +11,10 @@
 | Framework | Allow user import authorization schema from other Kimchi server |
 | Framework | Responsive web design - Always use relative size to UI elements to enable resizing on browser; Use @media to specify UI for different screen sizes |
 | Framework | Distrubution packaging - Fedora, openSUSE, Ubuntu |
-| Guests    | Clone guest |
 | Guests    | [Attach and create storage volume to guest](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)|
-| Guests    | Host device passthrough (PCI passthrough) |
 | Guests    | Change boot order |
 | Guests    | Display guests in a hierarchical fashion (ie, folders) |
 | Guests    | [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) |
-| Guests    | [Snapshot support](https://github.com/kimchi-project/kimchi/wiki/snapshot) |
 | Guests    | Migration |
 | Guests    | [Live migration](https://github.com/kimchi-project/kimchi/wiki/Live-migration) |
 | Guests    | Stats: Display memory utilization (use virt-df or virt-top or ...) |
@@ -43,5 +40,3 @@
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 | Host      | UI: Allow delete multiple debug reports at once |
 | Host      | UI: Restructure host tab |
-
-
