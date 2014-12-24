@@ -1,20 +1,28 @@
+### UI Design Proposals (December 23, 2014)
+
+Updated spec based on feedback from initial proposal which includes all tab designs with blueprint (font, color, layout) and interactions. Task level blueprints are included as applications of overall style.
+
+* [Kimchi UI Spec](https://github.com/donspang/UIDesigns/blob/master/Kimchi_DesignSpec_12-23-2014.pdf)
+
+***
+
 ### UI Design Proposals (September 26, 2014)
 
-### Below is a set of UI design proposals covering all the major tab areas of Kimchi. The goals of the design effort include the following:
+Below is a set of UI design proposals covering all the major tab areas of Kimchi. The goals of the design effort include the following:
 
 * Provide a complete user interface and visual style for all major tabs and tasks 
 * Maintain clean design and interactions in keeping with Kimchi directions
 * Design flexible framework to allow for consistency when adding new capabilities
 * Enable design to support responsiveness and touch / mobile (tablet / phone) interactions
 
-### Common design features and patterns across all of the areas, including:
+Common design features and patterns across all of the areas, including:
 
 * New header design intended to span full width of display (impacted by responsiveness)
 * Consolidation of page actions from seperate task buttons to an actions drop down (dependent on selection)
 * Gallery and table view visual and interaction enhancements 
 * Flexible filtering and sorting capabilities
 
-### Next steps
+Next steps
 * Gather feedback on design
 * Provide blueprint diagrams for interactions, style (layout, color, fonts), and responsiveness
 * Complete task level designs
