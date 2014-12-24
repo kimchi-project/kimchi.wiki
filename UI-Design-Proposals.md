@@ -2,7 +2,7 @@
 
 Updated spec based on feedback from initial proposal which includes all tab designs with blueprint (font, color, layout) and interactions. Task level blueprints are included as applications of overall style.
 
-* [Kimchi UI Spec](https://github.com/donspang/UIDesigns/blob/master/Kimchi_DesignSpec_12-23-2014.pdf)
+* [Kimchi UI Spec](https://raw.githubusercontent.com/donspang/UIDesigns/blob/master/Kimchi_DesignSpec_12-23-2014.pdf)
 
 ***
 
