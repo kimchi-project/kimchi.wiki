@@ -29,6 +29,7 @@
 | Templates | Add multiple disks |
 | Templates | Template hooks |
 | Templates | Create templates from imported JSON file |
+| Templates | Support template creation from distros located in physical DVD/CD or PenDrive |
 | Storage   | Basic Storage Volume Management (create, delete, list, resize) |
 | Storage   | [Create a logical pool from an existent VG](http://ailoo.net/2011/02/use-a-lvm-volume-group-with-libvirt/) |
 | Host      | AJAX shell |
