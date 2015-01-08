@@ -41,3 +41,4 @@
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 | Host      | UI: Allow delete multiple debug reports at once |
 | Host      | UI: Restructure host tab |
+| Host      | UI/Backend: Allow select and update selected packages only - (For instance, update only Kimchi package) |
