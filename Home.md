@@ -9,3 +9,6 @@ The outstanding backlog of requirements are maintained under the [todo](https://
 
 ### Issues
 Outstanding issues are managed via Github [issues](https://github.com/kimchi-project/kimchi/issues?state=open).
+
+### Contribute
+Check [How to Contribute](https://github.com/kimchi-project/kimchi/wiki/How-to-Contribute) for details on how contribute to Kimchi project.
