@@ -17,23 +17,23 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.1 | Fedora 21 | Ubuntu 14.10 | openSUSE 13.2 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       |      |      |              |           |
-| make                          |      |      |              |           |
+| autogen                       |      | PASS |              |           |
+| make                          |      | PASS |              |           |
 | make check                    |      |      |              |           |     
-| make rpm / make deb           |      |      |              |           |
-| rpm / deb install             |      |      |              |           |
-| rpm / deb uninstall           |      |      |              |           |
+| make rpm / make deb           |      | PASS |              |           |
+| rpm / deb install             |      | PASS |              |           |
+| rpm / deb uninstall           |      | PASS |              |           |
 | autogen from dist tarball     |      |      |              |           |
 | make from dist tarball        |      |      |              |           |
 | make check from dist tarball  |      |      |              |           |
 | make rpm from dist tarball    |      |      |              |           |
-| service kimchid start         |      |      |              |           |
+| service kimchid start         |      | PASS |              |           |
 |       **PAM Authentication**      |
-| Authenticate as admin                |      |      |              |           |
-| Authenticate as user                 |      |      |              |           |
-| Authenticate with invalid user/pwd   |      |      |              |           |
-| Change language at login             |      |      |              |           |
-| Logout                               |      |      |              |           |
+| Authenticate as admin                | PASS |      |              |           |
+| Authenticate as user                 | PASS |      |              |           |
+| Authenticate with invalid user/pwd   | PASS |      |              |           |
+| Change language at login             | PASS |      |              |           |
+| Logout                               | PASS |      |              |           |
 |      **LDAP Authentication**      |
 | Authenticate as admin                |      |      |              |           |
 | Authenticate as user                 |      |      |              |           |
