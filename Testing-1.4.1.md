@@ -29,11 +29,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    |      |      |              |           |
 | service kimchid start         |      | PASS |              |           |
 |       **PAM Authentication**      |
-| Authenticate as admin                | PASS |      |              |           |
-| Authenticate as user                 | PASS |      |              |           |
-| Authenticate with invalid user/pwd   | PASS |      |              |           |
-| Change language at login             | PASS |      |              |           |
-| Logout                               | PASS |      |              |           |
+| Authenticate as admin                |      | PASS |              |           |
+| Authenticate as user                 |      | PASS |              |           |
+| Authenticate with invalid user/pwd   |      | PASS |              |           |
+| Change language at login             |      | PASS |              |           |
+| Logout                               |      | PASS |              |           |
 |      **LDAP Authentication**      |
 | Authenticate as admin                |      |      |              |           |
 | Authenticate as user                 |      |      |              |           |
