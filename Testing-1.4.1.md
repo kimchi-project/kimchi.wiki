@@ -43,23 +43,23 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |              |           |
 |      **Host Tab**       |
-| Host information              |      |      |              |           |
-| CPU Usage display             |      |      |              |           |
-| Memory Usage display          |      |      |              |           |
-| Network bandwidth display     |      |      |              |           |
-| Disk bandwidth display        |      |      |              |           |
-| Reboot / Shutdown             |      |      |              |           |
+| Host information              |      | PASS |              |           |
+| CPU Usage display             |      | PASS |              |           |
+| Memory Usage display          |      | PASS |              |           |
+| Network bandwidth display     |      | PASS |              |           |
+| Disk bandwidth display        |      | PASS |              |           |
+| Reboot / Shutdown             |      | PASS |              |           |
 | Software Update               |      |      |              |           |
 |     **Debug Reports**    |
-| Create debug report           |      |      |              | (disabled) |
-| Rename debug report           |      |      |              | (disabled) |
-| Delete debug report           |      |      |              | (disabled) |
-| Download debug report         |      |      |              | (disabled) |
+| Create debug report           |      | PASS |              | (disabled) |
+| Rename debug report           |      | PASS |              | (disabled) |
+| Delete debug report           |      | PASS |              | (disabled) |
+| Download debug report         |      | PASS |              | (disabled) |
 |     **Repository Management**     |
-| Add new repository            |      |      |              | (disabled) |             
-| Edit repository               |      |      |              | (disabled) |
-| Enable/Disable repository     |      |      |              | (disabled) |
-| Delete repository             |      |      |              | (disabled) |
+| Add new repository            |      | PASS |              | (disabled) |             
+| Edit repository               |      | PASS |              | (disabled) |
+| Enable/Disable repository     |      | PASS |              | (disabled) |
+| Delete repository             |      | PASS |              | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      |      |      |              |           |
 | Create new bridged VLAN network |      |      |              |           |
