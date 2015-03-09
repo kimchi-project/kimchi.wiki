@@ -1,7 +1,6 @@
 | Component | Feature                                                                      |
 | ----------|:-----------------------------------------------------------------------------|
 | Framework | Asynchronous event notification |
-| Framework | LDAP authentication and authorization settings |
 | Framework | Improve mobile devices support |
 | Framework | ovirt-node integration |
 | Framework | Command line tool to access REST API |
@@ -11,7 +10,6 @@
 | Framework | Allow user import authorization schema from other Kimchi server |
 | Framework | Responsive web design - Always use relative size to UI elements to enable resizing on browser; Use @media to specify UI for different screen sizes |
 | Framework | Distrubution packaging - Fedora, openSUSE, Ubuntu |
-| Guests    | [Attach and create storage volume to guest](https://github.com/kimchi-project/kimchi/wiki/Storage-volume-attachment-and-detachment)|
 | Guests    | Change boot order |
 | Guests    | Display guests in a hierarchical fashion (ie, folders) |
 | Guests    | [Customize/Edit](https://github.com/kimchi-project/kimchi/wiki/customize-VM) |
@@ -40,5 +38,4 @@
 | Host      | Energy management policy |
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 | Host      | UI: Allow delete multiple debug reports at once |
-| Host      | UI: Restructure host tab |
 | Host      | UI/Backend: Allow select and update selected packages only - (For instance, update only Kimchi package) |
