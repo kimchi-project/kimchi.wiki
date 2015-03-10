@@ -19,7 +19,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | PASS | PASS |              |           |
 | make                          | PASS | PASS |              |           |
-| make check                    |      |      |              |           |     
+| make check                    | #597 |      |              |           |     
 | make rpm / make deb           | PASS | PASS |              |           |
 | rpm / deb install             |      | PASS |              |           |
 | rpm / deb uninstall           |      | PASS |              |           |
