@@ -17,23 +17,23 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.1 | Fedora 21 | Ubuntu 14.10 | openSUSE 13.2 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       | PASS | PASS |              |           |
-| make                          | PASS | PASS |              |           |
+| autogen                       | PASS | PASS |     PASS         |           |
+| make                          | PASS | PASS |    PASS          |           |
 | make check                    | #597 |      |              |           |     
-| make rpm / make deb           | PASS | PASS |              |           |
-| rpm / deb install             |      | PASS |              |           |
-| rpm / deb uninstall           |      | PASS |              |           |
+| make rpm / make deb           | PASS | PASS |  PASS            |           |
+| rpm / deb install             |      | PASS |    PASS          |           |
+| rpm / deb uninstall           |      | PASS |        PASS      |           |
 | autogen from dist tarball     | PASS | PASS |              |           |
 | make from dist tarball        | PASS | PASS |              |           |
 | make check from dist tarball  | #597 |      |              |           |
 | make rpm from dist tarball    | PASS | PASS |              |           |
-| service kimchid start         |      | PASS |              |           |
+| service kimchid start         |      | PASS |     PASS         |           |
 |       **PAM Authentication**      |
-| Authenticate as admin                |      | PASS |              |           |
-| Authenticate as user                 |      | PASS |              |           |
-| Authenticate with invalid user/pwd   |      | PASS |              |           |
-| Change language at login             |      | PASS |              |           |
-| Logout                               |      | PASS |              |           |
+| Authenticate as admin                |      | PASS |PASS              |           |
+| Authenticate as user                 |      | PASS |    PASS          |           |
+| Authenticate with invalid user/pwd   |      | PASS |   PASS           |           |
+| Change language at login             |      | PASS |  PASS            |           |
+| Logout                               |      | PASS |  PASS            |           |
 |      **LDAP Authentication**      |
 | Authenticate as admin                |      |      |              |           |
 | Authenticate as user                 |      |      |              |           |
@@ -43,23 +43,23 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |              |           |
 |      **Host Tab**       |
-| Host information              |      | PASS |              |           |
-| CPU Usage display             |      | PASS |              |           |
-| Memory Usage display          |      | PASS |              |           |
-| Network bandwidth display     |      | PASS |              |           |
-| Disk bandwidth display        |      | PASS |              |           |
-| Reboot / Shutdown             |      | PASS |              |           |
-| Software Update               |      |      |              |           |
+| Host information              |      | PASS |     #607         |           |
+| CPU Usage display             |      | PASS |     PASS         |           |
+| Memory Usage display          |      | PASS |     PASS         |           |
+| Network bandwidth display     |      | PASS |     PASS         |           |
+| Disk bandwidth display        |      | PASS |        PASS      |           |
+| Reboot / Shutdown             |      | PASS |       PASS       |           |
+| Software Update               |      |      |   PASS           |           |
 |     **Debug Reports**    |
-| Create debug report           |      | PASS |              | (disabled) |
+| Create debug report           |      | PASS |  #609            | (disabled) |
 | Rename debug report           |      | PASS |              | (disabled) |
 | Delete debug report           |      | PASS |              | (disabled) |
 | Download debug report         |      | PASS |              | (disabled) |
 |     **Repository Management**     |
-| Add new repository            |      | PASS |              | (disabled) |             
-| Edit repository               |      | PASS |              | (disabled) |
-| Enable/Disable repository     |      | PASS |              | (disabled) |
-| Delete repository             |      | PASS |              | (disabled) |
+| Add new repository            |      | PASS |     PASS         | (disabled) |             
+| Edit repository               |      | PASS |     PASS         | (disabled) |
+| Enable/Disable repository     |      | PASS |     PASS         | (disabled) |
+| Delete repository             |      | PASS |      PASS        | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      |      | PASS |              |           |
 | Create new bridged VLAN network |      |      |              |           |
@@ -80,12 +80,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 |            |            |            |            |
 |       **Templates Tab**        |
-| New template from local ISO   |            |      |              |           |
-| New template from local img   |            |      |              |           |
-| New template from remote URL  | (disabled) |      |              |           |
-| Shallow scan choose file      |            |      |              |           |
-| Shallow scan choose link      |            |      |              |           |
-| Deep scan                     |            |      |              |           |
+| New template from local ISO   |            |      |     PASS         |           |
+| New template from local img   |            |      |     PASS         |           |
+| New template from remote URL  | (disabled) |      |     PASS         |           |
+| Shallow scan choose file      |            |      |    PASS          |           |
+| Shallow scan choose link      |            |      |     PASS         |           |
+| Deep scan                     |            |      |      PASS        |           |
 | Update template (all fields)  |            |      |              |           |
 | Delete template               |            |      |              |           |
 | Clone template                |            |      |              |           |
