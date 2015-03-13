@@ -80,15 +80,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 |            | PASS |            |            |
 |       **Templates Tab**        |
-| New template from local ISO   |            |      |     PASS         |           |
-| New template from local img   |            |      |     PASS         |           |
-| New template from remote URL  | (disabled) |      |     PASS         |           |
-| Shallow scan choose file      |            |      |    PASS          |           |
-| Shallow scan choose link      |            |      |     PASS         |           |
-| Deep scan                     |            |      |      PASS        |           |
-| Update template (all fields)  |            |      |              |           |
-| Delete template               |            |      |              |           |
-| Clone template                |            |      |              |           |
+| New template from local ISO   |            | PASS |     PASS         |           |
+| New template from local img   |            | PASS |     PASS         |           |
+| New template from remote URL  | (disabled) | PASS |     PASS         |           |
+| Shallow scan choose file      |            | PASS |    PASS          |           |
+| Shallow scan choose link      |            | PASS |     PASS         |           |
+| Deep scan                     |            | PASS |      PASS        |           |
+| Update template (all fields)  |            | PASS |              |           |
+| Delete template               |            | PASS |              |           |
+| Clone template                |            | PASS |              |           |
 |       **Guests Tab**       |
 | Create VM based on local ISO       |      |      |    PASS          |           |
 | Create VM based on local img       |      |      |     PASS         |           |
