@@ -90,19 +90,19 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete template               |            |      |              |           |
 | Clone template                |            |      |              |           |
 |       **Guests Tab**       |
-| Create VM based on local ISO       |      |      |              |           |
-| Create VM based on local img       |      |      |              |           |
-| Create VM based on remote ISO      | ---- |      |              |           |
-| Start VM                           |      |      |              |           |
-| Stop VM                            |      |      |              |           |
-| Delete VM                          |      |      |              |           |
+| Create VM based on local ISO       |      |      |    PASS          |           |
+| Create VM based on local img       |      |      |     PASS         |           |
+| Create VM based on remote ISO      | ---- |      |     PASS         |           |
+| Start VM                           |      |      |      PASS        |           |
+| Stop VM                            |      |      |       PASS       |           |
+| Delete VM                          |      |      |       PASS       |           |
 | Restart VM                         |      |      |              |           |
 | Clone VM                           |      |      |              |           |
-| Screenshot                         |      |      |              |           |
-| VNC / Spice                        |      |      |              |           |
-| CPU Usage display                  |      |      |              |           |
-| Network bandwidth display          |      |      |              |           |
-| Disk bandwidth display             |      |      |              |           |
+| Screenshot                         |      |      |    PASS          |           |
+| VNC / Spice                        |      |      |   PASS           |           |
+| CPU Usage display                  |      |      |     PASS         |           |
+| Network bandwidth display          |      |      |     PASS         |           |
+| Disk bandwidth display             |      |      |     PASS         |           |
 | Edit running VM (all fields)       |      |      |              |           |
 | Edit powered off VM (all fields)   |      |      |              |           |
 | Manage VM storages                 |      |      |              |           |
