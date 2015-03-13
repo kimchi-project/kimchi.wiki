@@ -68,17 +68,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | Deactivate/Activate network     |      | PASS |              |           |
 | Delete network                  |      | PASS |              |           |
 |       **Storage Tab**      |
-| Deactivate/Activate pool      |            |            |            |            |
-| View volumes for a pool       |            |            |            |            |
-| Create a new dir pool         |            |            |            |            |
+| Deactivate/Activate pool      |            | PASS |            |            |
+| View volumes for a pool       |            | PASS |            |            |
+| Create a new dir pool         |            | PASS |            |            |
 | Create a new NFS pool         |            |            |            |            |
-| Create a new logical pool     |            |            |            |            |
-| Extend a logical pool         |            |            |            |            |
+| Create a new logical pool     |            | PASS |            |            |
+| Extend a logical pool         |            | [#612](https://github.com/kimchi-project/kimchi/issues/612) |            |            |
 | Create a new iSCSI pool       |            |            |            |            |
 | Create a new SCSI FC pool     |            |            |            |            |
-| Download file to a pool       |            |            |            |            |
+| Download file to a pool       |            | PASS |            |            |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
-| Delete a pool                 |            |            |            |            |
+| Delete a pool                 |            | PASS |            |            |
 |       **Templates Tab**        |
 | New template from local ISO   |            |      |     PASS         |           |
 | New template from local img   |            |      |     PASS         |           |
