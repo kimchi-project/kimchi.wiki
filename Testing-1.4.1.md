@@ -23,8 +23,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / make deb           | PASS | PASS |  PASS            |           |
 | rpm / deb install             |      | PASS |    PASS          |           |
 | rpm / deb uninstall           |      | PASS |        PASS      |           |
-| autogen from dist tarball     | PASS | PASS |              |           |
-| make from dist tarball        | PASS | PASS |              |           |
+| autogen from dist tarball     | PASS | PASS |   PASS           |           |
+| make from dist tarball        | PASS | PASS |   PASS           |           |
 | make check from dist tarball  | #597 |      |              |           |
 | make rpm from dist tarball    | PASS | PASS |              |           |
 | service kimchid start         |      | PASS |     PASS         |           |
