@@ -62,7 +62,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete repository             | PASS | PASS |     PASS         | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      | PASS | PASS |              |           |
-| Create new bridged VLAN network | #619 |      |              |           |
+| Create new bridged VLAN network | #619 #621 |      |              |           |
 | Create new isolated network     | PASS | PASS |              |           |
 | Create new NAT network          | PASS | PASS |              |           |
 | Deactivate/Activate network     | PASS | PASS |              |           |
