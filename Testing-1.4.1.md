@@ -80,13 +80,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | PASS       | PASS |            |            |
 |       **Templates Tab**        |
-| New template from local ISO   |            | PASS |     PASS         |           |
+| New template from local ISO   | PASS       | PASS |     PASS         |           |
 | New template from local img   |            | PASS |     PASS         |           |
 | New template from remote URL  | (disabled) | PASS |     PASS         |           |
-| Shallow scan choose file      |            | PASS |    PASS          |           |
-| Shallow scan choose link      |            | PASS |     PASS         |           |
+| Shallow scan choose file      | PASS       | PASS |    PASS          |           |
+| Shallow scan choose link      | PASS       | PASS |     PASS         |           |
 | Deep scan                     |            | PASS |      PASS        |           |
-| Update template (all fields)  |            | PASS |              |           |
+| Update template (all fields)  | #620       | PASS |              |           |
 | Delete template               |            | PASS |              |           |
 | Clone template                |            | PASS |              |           |
 |       **Guests Tab**       |
