@@ -22,7 +22,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check                    | #597 |      |                  |           |     
 | make rpm / make deb           | PASS | PASS |  PASS            |           |
 | rpm / deb install             | PASS | PASS |    PASS          |           |
-| rpm / deb uninstall           |      | PASS |        PASS      |           |
+| rpm / deb uninstall           | #615 | PASS |        PASS      |           |
 | autogen from dist tarball     | PASS | PASS |   PASS           |           |
 | make from dist tarball        | PASS | PASS |   PASS           |           |
 | make check from dist tarball  | #597 |      |                  |           |
