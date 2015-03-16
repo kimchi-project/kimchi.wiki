@@ -68,17 +68,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | Deactivate/Activate network     | PASS | PASS |              |           |
 | Delete network                  | PASS | PASS |              |           |
 |       **Storage Tab**      |
-| Deactivate/Activate pool      |            | PASS |            |            |
-| View volumes for a pool       |            | PASS |            |            |
-| Create a new dir pool         |            | PASS |            |            |
+| Deactivate/Activate pool      | PASS       | PASS |            |            |
+| View volumes for a pool       | PASS       | PASS |            |            |
+| Create a new dir pool         | PASS       | PASS |            |            |
 | Create a new NFS pool         |            |            |            |            |
 | Create a new logical pool     |            | PASS |            |            |
 | Extend a logical pool         |            | [#612](https://github.com/kimchi-project/kimchi/issues/612) |            |            |
-| Create a new iSCSI pool       |            |            |            |            |
-| Create a new SCSI FC pool     |            |            |            |            |
-| Download file to a pool       |            | PASS |            |            |
+| Create a new iSCSI pool       | PASS       |            |            |            |
+| Create a new SCSI FC pool     | --         |            |            |            |
+| Download file to a pool       | PASS       | PASS |            |            |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
-| Delete a pool                 |            | PASS |            |            |
+| Delete a pool                 | PASS       | PASS |            |            |
 |       **Templates Tab**        |
 | New template from local ISO   |            | PASS |     PASS         |           |
 | New template from local img   |            | PASS |     PASS         |           |
