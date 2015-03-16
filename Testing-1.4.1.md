@@ -41,7 +41,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Change language at login             |      |      |              |           |
 | Logout                               |      |      |              |           |
 |       **Peers**         |
-| Discover Kimchi peers         |      |      |              |           |
+| Discover Kimchi peers         |      |      |    #614          |           |
 |      **Host Tab**       |
 | Host information              |      | PASS |     #607         |           |
 | CPU Usage display             |      | PASS |     PASS         |           |
