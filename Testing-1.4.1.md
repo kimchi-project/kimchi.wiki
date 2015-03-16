@@ -19,15 +19,15 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | PASS | PASS |     PASS         |           |
 | make                          | PASS | PASS |    PASS          |           |
-| make check                    | #597 |      |              |           |     
+| make check                    | #597 |      |                  |           |     
 | make rpm / make deb           | PASS | PASS |  PASS            |           |
-| rpm / deb install             |      | PASS |    PASS          |           |
+| rpm / deb install             | PASS | PASS |    PASS          |           |
 | rpm / deb uninstall           |      | PASS |        PASS      |           |
 | autogen from dist tarball     | PASS | PASS |   PASS           |           |
 | make from dist tarball        | PASS | PASS |   PASS           |           |
-| make check from dist tarball  | #597 |      |              |           |
+| make check from dist tarball  | #597 |      |                  |           |
 | make rpm from dist tarball    | PASS | PASS |    PASS          |           |
-| service kimchid start         |      | PASS |     PASS         |           |
+| service kimchid start         | PASS | PASS |     PASS         |           |
 |       **PAM Authentication**      |
 | Authenticate as admin                |      | PASS |PASS              |           |
 | Authenticate as user                 |      | PASS |    PASS          |           |
