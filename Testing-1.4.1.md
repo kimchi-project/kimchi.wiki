@@ -26,7 +26,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen from dist tarball     | PASS | PASS |   PASS           |           |
 | make from dist tarball        | PASS | PASS |   PASS           |           |
 | make check from dist tarball  | #597 |      |              |           |
-| make rpm from dist tarball    | PASS | PASS |              |           |
+| make rpm from dist tarball    | PASS | PASS |    PASS          |           |
 | service kimchid start         |      | PASS |     PASS         |           |
 |       **PAM Authentication**      |
 | Authenticate as admin                |      | PASS |PASS              |           |
