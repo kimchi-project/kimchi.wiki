@@ -56,10 +56,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete debug report           | PASS | PASS |              | (disabled) |
 | Download debug report         | PASS | PASS |              | (disabled) |
 |     **Repository Management**     |
-| Add new repository            |      | PASS |     PASS         | (disabled) |             
-| Edit repository               |      | PASS |     PASS         | (disabled) |
-| Enable/Disable repository     |      | PASS |     PASS         | (disabled) |
-| Delete repository             |      | PASS |      PASS        | (disabled) |
+| Add new repository            | PASS | PASS |     PASS         | (disabled) |             
+| Edit repository               | #617 | PASS |     PASS         | (disabled) |
+| Enable/Disable repository     | PASS | PASS |     PASS         | (disabled) |
+| Delete repository             | PASS | PASS |     PASS         | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      |      | PASS |              |           |
 | Create new bridged VLAN network |      |      |              |           |
