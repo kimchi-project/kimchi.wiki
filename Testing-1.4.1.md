@@ -43,18 +43,18 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |    #614          |           |
 |      **Host Tab**       |
-| Host information              |      | PASS |     #607         |           |
-| CPU Usage display             |      | PASS |     PASS         |           |
-| Memory Usage display          |      | PASS |     PASS         |           |
-| Network bandwidth display     |      | PASS |     PASS         |           |
-| Disk bandwidth display        |      | PASS |        PASS      |           |
-| Reboot / Shutdown             |      | PASS |       PASS       |           |
+| Host information              | PASS | PASS |     #607         |           |
+| CPU Usage display             | PASS | PASS |     PASS         |           |
+| Memory Usage display          | PASS | PASS |     PASS         |           |
+| Network bandwidth display     | PASS | PASS |     PASS         |           |
+| Disk bandwidth display        | PASS | PASS |        PASS      |           |
+| Reboot / Shutdown             | #510 | PASS |       PASS       |           |
 | Software Update               |      |      |   PASS           |           |
 |     **Debug Reports**    |
-| Create debug report           |      | PASS |  #609            | (disabled) |
-| Rename debug report           |      | PASS |              | (disabled) |
-| Delete debug report           |      | PASS |              | (disabled) |
-| Download debug report         |      | PASS |              | (disabled) |
+| Create debug report           | PASS | PASS |  #609            | (disabled) |
+| Rename debug report           | PASS | PASS |              | (disabled) |
+| Delete debug report           | PASS | PASS |              | (disabled) |
+| Download debug report         | PASS | PASS |              | (disabled) |
 |     **Repository Management**     |
 | Add new repository            |      | PASS |     PASS         | (disabled) |             
 | Edit repository               |      | PASS |     PASS         | (disabled) |
