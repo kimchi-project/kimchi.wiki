@@ -110,5 +110,5 @@ Please, make sure to test on different browsers and also on mobile ones
 | Manage VM PCI passthrough storages |      |      |              |           |
 | Manage VM networks                 | PASS |      |              |           |
 | Manage VM permissions on PAM       | PASS |      |              |           |
-| Manage VM permissions on LDAP      |      |      |              |           |
+| Manage VM permissions on LDAP      | PASS |      |              |           |
 | Manage VM snapshots                | #626 |      |              |           |
