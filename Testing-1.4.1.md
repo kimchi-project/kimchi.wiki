@@ -81,21 +81,21 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete a pool                 | PASS       | PASS |    PASS        |            |
 |       **Templates Tab**        |
 | New template from local ISO   | PASS       | PASS |     PASS         |           |
-| New template from local img   |            | PASS |     PASS         |           |
+| New template from local img   | PASS       | PASS |     PASS         |           |
 | New template from remote URL  | (disabled) | PASS |     PASS         |           |
 | Shallow scan choose file      | PASS       | PASS |    PASS          |           |
 | Shallow scan choose link      | PASS       | PASS |     PASS         |           |
-| Deep scan                     |            | PASS |      PASS        |           |
+| Deep scan                     | PASS       | PASS |      PASS        |           |
 | Update template (all fields)  | #620       | PASS |              |           |
-| Delete template               |            | PASS |    PASS          |           |
-| Clone template                |            | PASS |   PASS           |           |
+| Delete template               | PASS       | PASS |    PASS          |           |
+| Clone template                | PASS       | PASS |   PASS           |           |
 |       **Guests Tab**       |
-| Create VM based on local ISO       |      |      |    PASS          |           |
+| Create VM based on local ISO       | PASS |      |    PASS          |           |
 | Create VM based on local img       |      |      |     PASS         |           |
 | Create VM based on remote ISO      | ---- |      |     PASS         |           |
-| Start VM                           |      |      |      PASS        |           |
-| Stop VM                            |      |      |       PASS       |           |
-| Delete VM                          |      |      |       PASS       |           |
+| Start VM                           | PASS |      |      PASS        |           |
+| Stop VM                            | PASS |      |       PASS       |           |
+| Delete VM                          | PASS |      |       PASS       |           |
 | Restart VM                         |      |      |              |           |
 | Clone VM                           |      |      |              |           |
 | Screenshot                         |      |      |    PASS          |           |
