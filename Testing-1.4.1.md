@@ -104,11 +104,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network bandwidth display          | PASS |      |     PASS         |           |
 | Disk bandwidth display             | PASS |      |     PASS         |           |
 | Edit running VM (all fields)       |      |      |              |           |
-| Edit powered off VM (all fields)   |      |      |              |           |
-| Manage VM storages                 |      |      |              |           |
-| Hot plug VM storages               |      |      |              |           |
+| Edit powered off VM (all fields)   | PASS |      |              |           |
+| Manage VM storages                 | PASS |      |              |           |
+| Hot plug VM storages               | PASS |      |              |           |
 | Manage VM PCI passthrough storages |      |      |              |           |
-| Manage VM networks                 |      |      |              |           |
-| Manage VM permissions on PAM       |      |      |              |           |
+| Manage VM networks                 | PASS |      |              |           |
+| Manage VM permissions on PAM       | PASS |      |              |           |
 | Manage VM permissions on LDAP      |      |      |              |           |
-| Manage VM snapshots                |      |      |              |           |
+| Manage VM snapshots                | #626 |      |              |           |
