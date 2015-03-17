@@ -91,18 +91,18 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template                | PASS       | PASS |   PASS           |           |
 |       **Guests Tab**       |
 | Create VM based on local ISO       | PASS |      |    PASS          |           |
-| Create VM based on local img       |      |      |     PASS         |           |
+| Create VM based on local img       | PASS |      |     PASS         |           |
 | Create VM based on remote ISO      | ---- |      |     PASS         |           |
 | Start VM                           | PASS |      |      PASS        |           |
 | Stop VM                            | PASS |      |       PASS       |           |
 | Delete VM                          | PASS |      |       PASS       |           |
-| Restart VM                         |      |      |              |           |
+| Restart VM                         | PASS |      |              |           |
 | Clone VM                           |      |      |              |           |
-| Screenshot                         |      |      |    PASS          |           |
-| VNC / Spice                        |      |      |   PASS           |           |
-| CPU Usage display                  |      |      |     PASS         |           |
-| Network bandwidth display          |      |      |     PASS         |           |
-| Disk bandwidth display             |      |      |     PASS         |           |
+| Screenshot                         | PASS |      |    PASS          |           |
+| VNC / Spice                        | PASS |      |   PASS           |           |
+| CPU Usage display                  | PASS |      |     PASS         |           |
+| Network bandwidth display          | PASS |      |     PASS         |           |
+| Disk bandwidth display             | PASS |      |     PASS         |           |
 | Edit running VM (all fields)       |      |      |              |           |
 | Edit powered off VM (all fields)   |      |      |              |           |
 | Manage VM storages                 |      |      |              |           |
