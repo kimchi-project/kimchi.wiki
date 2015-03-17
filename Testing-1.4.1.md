@@ -61,12 +61,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Enable/Disable repository     | PASS | PASS |     PASS         | (disabled) |
 | Delete repository             | PASS | PASS |     PASS         | (disabled) |
 |       **Network Tab**       |
-| Create new bridged network      | PASS | PASS |              |           |
+| Create new bridged network      | PASS | PASS |    PASS          |           |
 | Create new bridged VLAN network | #619 #621 |      |              |           |
-| Create new isolated network     | PASS | PASS |              |           |
-| Create new NAT network          | PASS | PASS |              |           |
-| Deactivate/Activate network     | PASS | PASS |              |           |
-| Delete network                  | PASS | PASS |              |           |
+| Create new isolated network     | PASS | PASS |  PASS            |           |
+| Create new NAT network          | PASS | PASS |   PASS           |           |
+| Deactivate/Activate network     | PASS | PASS |    PASS          |           |
+| Delete network                  | PASS | PASS |     PASS         |           |
 |       **Storage Tab**      |
 | Deactivate/Activate pool      | PASS       | PASS |   PASS         |            |
 | View volumes for a pool       | PASS       | PASS |   PASS         |            |
@@ -76,7 +76,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Extend a logical pool         | #612       | [#612](https://github.com/kimchi-project/kimchi/issues/612) |            |            |
 | Create a new iSCSI pool       | PASS       |            |            |            |
 | Create a new SCSI FC pool     | --         |            |            |            |
-| Download file to a pool       | PASS       | PASS |            |            |
+| Download file to a pool       | PASS       | PASS |    #624        |            |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
 | Delete a pool                 | PASS       | PASS |    PASS        |            |
 |       **Templates Tab**        |
