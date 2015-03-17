@@ -68,17 +68,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | Deactivate/Activate network     | PASS | PASS |              |           |
 | Delete network                  | PASS | PASS |              |           |
 |       **Storage Tab**      |
-| Deactivate/Activate pool      | PASS       | PASS |            |            |
-| View volumes for a pool       | PASS       | PASS |            |            |
-| Create a new dir pool         | PASS       | PASS |            |            |
+| Deactivate/Activate pool      | PASS       | PASS |   PASS         |            |
+| View volumes for a pool       | PASS       | PASS |   PASS         |            |
+| Create a new dir pool         | PASS       | PASS |  PASS          |            |
 | Create a new NFS pool         |            |            |            |            |
-| Create a new logical pool     | PASS       | PASS |            |            |
+| Create a new logical pool     | PASS       | PASS |   #623         |            |
 | Extend a logical pool         | #612       | [#612](https://github.com/kimchi-project/kimchi/issues/612) |            |            |
 | Create a new iSCSI pool       | PASS       |            |            |            |
 | Create a new SCSI FC pool     | --         |            |            |            |
 | Download file to a pool       | PASS       | PASS |            |            |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
-| Delete a pool                 | PASS       | PASS |            |            |
+| Delete a pool                 | PASS       | PASS |    PASS        |            |
 |       **Templates Tab**        |
 | New template from local ISO   | PASS       | PASS |     PASS         |           |
 | New template from local img   |            | PASS |     PASS         |           |
@@ -87,8 +87,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Shallow scan choose link      | PASS       | PASS |     PASS         |           |
 | Deep scan                     |            | PASS |      PASS        |           |
 | Update template (all fields)  | #620       | PASS |              |           |
-| Delete template               |            | PASS |              |           |
-| Clone template                |            | PASS |              |           |
+| Delete template               |            | PASS |    PASS          |           |
+| Clone template                |            | PASS |   PASS           |           |
 |       **Guests Tab**       |
 | Create VM based on local ISO       |      |      |    PASS          |           |
 | Create VM based on local img       |      |      |     PASS         |           |
