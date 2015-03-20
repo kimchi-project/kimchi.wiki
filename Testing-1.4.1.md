@@ -74,7 +74,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create a new NFS pool         |            |            |            |            |
 | Create a new logical pool     | PASS       | PASS |   #623         |            |
 | Extend a logical pool         | #612       | [#612](https://github.com/kimchi-project/kimchi/issues/612) |            |            |
-| Create a new iSCSI pool       | PASS       |            |            |            |
+| Create a new iSCSI pool       | PASS       |            |      #627      |            |
 | Create a new SCSI FC pool     | --         |            |            |            |
 | Download file to a pool       | PASS       | PASS |    #624        |            |
 | Upload file to a pool         | (disabled) | (disabled) | (disabled) | (disabled) |
