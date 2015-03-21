@@ -97,18 +97,18 @@ Please, make sure to test on different browsers and also on mobile ones
 | Stop VM                            | PASS |      |       PASS       |           |
 | Delete VM                          | PASS |      |       PASS       |           |
 | Restart VM                         | PASS |      |      PASS        |           |
-| Clone VM                           |      |      |              |           |
+| Clone VM                           |      |      |    #628         |           |
 | Screenshot                         | PASS |      |    PASS          |           |
 | VNC / Spice                        | PASS |      |   PASS           |           |
 | CPU Usage display                  | PASS |      |     PASS         |           |
 | Network bandwidth display          | PASS |      |     PASS         |           |
 | Disk bandwidth display             | PASS |      |     PASS         |           |
-| Edit running VM (all fields)       |      |      |              |           |
-| Edit powered off VM (all fields)   | PASS |      |              |           |
-| Manage VM storages                 | PASS |      |              |           |
-| Hot plug VM storages               | PASS |      |              |           |
+| Edit running VM (all fields)       |      |      |   PASS           |           |
+| Edit powered off VM (all fields)   | PASS |      |    PASS          |           |
+| Manage VM storages                 | PASS |      |    PASS          |           |
+| Hot plug VM storages               | PASS |      |     PASS         |           |
 | Manage VM PCI passthrough storages |      |      |              |           |
-| Manage VM networks                 | PASS |      |              |           |
-| Manage VM permissions on PAM       | PASS |      |              |           |
+| Manage VM networks                 | PASS |      |  PASS            |           |
+| Manage VM permissions on PAM       | PASS |      |  PASS            |           |
 | Manage VM permissions on LDAP      | PASS |      |              |           |
 | Manage VM snapshots                | #626 |      |              |           |
