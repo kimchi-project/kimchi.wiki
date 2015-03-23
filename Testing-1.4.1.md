@@ -57,12 +57,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Download debug report         | PASS | PASS |              | (disabled) |
 |     **Repository Management**     |
 | Add new repository            | PASS | PASS |     PASS         | (disabled) |             
-| Edit repository               | #617 | PASS |     PASS         | (disabled) |
+| Edit repository               | PASS | PASS |     PASS         | (disabled) |
 | Enable/Disable repository     | PASS | PASS |     PASS         | (disabled) |
 | Delete repository             | PASS | PASS |     PASS         | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      | PASS | PASS |    PASS          |           |
-| Create new bridged VLAN network | #619 #621 |      |              |           |
+| Create new bridged VLAN network | #619 |      |              |           |
 | Create new isolated network     | PASS | PASS |  PASS            |           |
 | Create new NAT network          | PASS | PASS |   PASS           |           |
 | Deactivate/Activate network     | PASS | PASS |    PASS          |           |
@@ -86,7 +86,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Shallow scan choose file      | PASS       | PASS |    PASS          |           |
 | Shallow scan choose link      | PASS       | PASS |     PASS         |           |
 | Deep scan                     | PASS       | PASS |      PASS        |           |
-| Update template (all fields)  | #620       | PASS |      #627        |           |
+| Update template (all fields)  | PASS       | PASS |      #627        |           |
 | Delete template               | PASS       | PASS |    PASS          |           |
 | Clone template                | PASS       | PASS |   PASS           |           |
 |       **Guests Tab**       |
