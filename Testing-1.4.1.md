@@ -43,13 +43,13 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |                  |           |
 |      **Host Tab**       |
-| Host information              | PASS | PASS |                  |           |
-| CPU Usage display             | PASS | PASS |     PASS         |           |
-| Memory Usage display          | PASS | PASS |     PASS         |           |
-| Network bandwidth display     | PASS | PASS |     PASS         |           |
-| Disk bandwidth display        | PASS | PASS |        PASS      |           |
+| Host information              | PASS | PASS |                  | PASS      |
+| CPU Usage display             | PASS | PASS |     PASS         | PASS      |
+| Memory Usage display          | PASS | PASS |     PASS         | PASS      |
+| Network bandwidth display     | PASS | PASS |     PASS         | PASS      |
+| Disk bandwidth display        | PASS | PASS |        PASS      | PASS      |
 | Reboot / Shutdown             | #510 | PASS |       PASS       |           |
-| Software Update               | #618 |      |   PASS           |           |
+| Software Update               | #618 |      |   PASS           | PASS      |
 |     **Debug Reports**    |
 | Create debug report           | PASS | PASS |  #609            | (disabled) |
 | Rename debug report           | PASS | PASS |              | (disabled) |
