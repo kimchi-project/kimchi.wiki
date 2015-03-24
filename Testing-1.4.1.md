@@ -41,9 +41,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Change language at login             | PASS |      |     PASS         |           |
 | Logout                               | PASS |      |      PASS        |           |
 |       **Peers**         |
-| Discover Kimchi peers         |      |      |    #614          |           |
+| Discover Kimchi peers         |      |      |                  |           |
 |      **Host Tab**       |
-| Host information              | PASS | PASS |     #607         |           |
+| Host information              | PASS | PASS |                  |           |
 | CPU Usage display             | PASS | PASS |     PASS         |           |
 | Memory Usage display          | PASS | PASS |     PASS         |           |
 | Network bandwidth display     | PASS | PASS |     PASS         |           |
@@ -86,7 +86,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Shallow scan choose file      | PASS       | PASS |    PASS          |           |
 | Shallow scan choose link      | PASS       | PASS |     PASS         |           |
 | Deep scan                     | PASS       | PASS |      PASS        |           |
-| Update template (all fields)  | PASS       | PASS |      #627        |           |
+| Update template (all fields)  | PASS       | PASS |                  |           |
 | Delete template               | PASS       | PASS |    PASS          |           |
 | Clone template                | PASS       | PASS |   PASS           |           |
 |       **Guests Tab**       |
