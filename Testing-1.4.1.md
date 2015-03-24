@@ -17,12 +17,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.1 | Fedora 21 | Ubuntu 14.10 | openSUSE 13.2 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       | PASS | PASS |     PASS         |           |
-| make                          | PASS | PASS |    PASS          |           |
+| autogen                       | PASS | PASS |     PASS         | PASS      |
+| make                          | PASS | PASS |    PASS          | PASS      |
 | make check                    |      |      |                  |           |     
-| make rpm / make deb           | PASS | PASS |  PASS            |           |
-| rpm / deb install             | PASS | PASS |    PASS          |           |
-| rpm / deb uninstall           | #496 | PASS |        PASS      |           |
+| make rpm / make deb           | PASS | PASS |  PASS            | PASS      |
+| rpm / deb install             | PASS | PASS |    PASS          | PASS      |
+| rpm / deb uninstall           | #496 | PASS |        PASS      | PASS      |
 | autogen from dist tarball     | PASS | PASS |   PASS           |           |
 | make from dist tarball        | PASS | PASS |   PASS           |           |
 | make check from dist tarball  |      |      |                  |           |
