@@ -23,11 +23,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / make deb           | PASS | PASS |  PASS            | PASS      |
 | rpm / deb install             | PASS | PASS |    PASS          | PASS      |
 | rpm / deb uninstall           | #496 | PASS |        PASS      | PASS      |
-| autogen from dist tarball     | PASS | PASS |   PASS           |           |
-| make from dist tarball        | PASS | PASS |   PASS           |           |
+| autogen from dist tarball     | PASS | PASS |   PASS           | PASS      |
+| make from dist tarball        | PASS | PASS |   PASS           | PASS      |
 | make check from dist tarball  |      |      |                  |           |
-| make rpm from dist tarball    | PASS | PASS |    PASS          |           |
-| service kimchid start         | PASS | PASS |     PASS         |           |
+| make rpm from dist tarball    | PASS | PASS |    PASS          | PASS      |
+| service kimchid start         | PASS | PASS |     PASS         | PASS      |
 |       **PAM Authentication**      |
 | Authenticate as admin                | PASS | PASS |PASS              |           |
 | Authenticate as user                 | PASS | PASS |    PASS          |           |
