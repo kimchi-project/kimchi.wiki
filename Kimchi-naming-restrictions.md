@@ -16,5 +16,5 @@ This is the list characteres not accepted currently:
 
 ***
 
-These restrictions happen because Libvirt create files with names provided.
+These restrictions happen because Libvirt creates files with the names provided.
 For network, the quotes restriction is related to a restriction in 'dnsmasq' program.
