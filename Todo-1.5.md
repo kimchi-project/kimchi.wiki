@@ -5,7 +5,7 @@
 - [ ] Virtual NIC hot plug (vianac)
 - [ ] Upload file to storage pool (royce)
 - [ ] Make template defaults configurable (alinefm)
-- [ ] VM Pause/Resume (vianac)
+- [x] VM Pause/Resume (vianac)
 
 **UI**
 - [ ] Hot plug a new VM disk
