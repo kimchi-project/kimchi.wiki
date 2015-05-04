@@ -35,7 +35,6 @@
 | Host      | Add overall and detailed views to indicate progress on update packages section |
 | Host      | Define peers manually |
 | Host      | Historical trend views of data |
-| Host      | Energy management policy |
 | Host      | [sosreport diagnostic](https://github.com/kimchi-project/kimchi/wiki/sosreport-diagnostic) |
 | Host      | UI: Allow delete multiple debug reports at once |
 | Host      | UI/Backend: Allow select and update selected packages only - (For instance, update only Kimchi package) |
