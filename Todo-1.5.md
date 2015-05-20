@@ -3,7 +3,7 @@
 **Backend**
 - [ ] PCI passthrough hot plug (ziviani)
 - [x] Virtual NIC hot plug (vianac)
-- [ ] Upload file to storage pool (royce)
+- [x] Upload file to storage pool (royce & alinefm)
 - [x] Make template defaults configurable (alinefm)
 - [x] VM Pause/Resume (vianac)
 
@@ -12,3 +12,4 @@
 - [ ] Enable virtual NIC hot plug
 - [ ] Enable upload file to storage pool and update the API accordingly
 - [ ] VM pause/resume
+- [x] Display guest MAC addresses (ziviani)
