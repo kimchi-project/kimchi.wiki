@@ -11,5 +11,5 @@
 - [ ] Hot plug a new VM disk
 - [ ] Enable virtual NIC hot plug
 - [ ] Enable upload file to storage pool and update the API accordingly (alinefm)
-- [ ] VM pause/resume
+- [ ] VM pause/resume (socorro)
 - [x] Display guest MAC addresses (ziviani)
