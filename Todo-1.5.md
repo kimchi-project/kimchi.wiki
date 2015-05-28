@@ -6,6 +6,7 @@
 - [x] Upload file to storage pool (royce & alinefm)
 - [x] Make template defaults configurable (alinefm)
 - [x] VM Pause/Resume (vianac)
+- [x] Edit guest MAC address (ziviani)
 
 **UI**
 - [ ] Hot plug a new VM disk
@@ -13,3 +14,4 @@
 - [ ] Enable upload file to storage pool and update the API accordingly (alinefm)
 - [ ] VM pause/resume (socorro)
 - [x] Display guest MAC addresses (ziviani)
+- [x] Edit guest MAC address (ziviani)
