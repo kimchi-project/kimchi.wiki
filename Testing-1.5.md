@@ -97,6 +97,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Stop VM                            | | | | |
 | Delete VM                          | | | | |
 | Restart VM                         | | | | |
+| Pause VM                           | | | | |
+| Resume VM                          | | | | |
 | Clone VM                           | | | | |
 | Screenshot                         | | | | |
 | VNC / Spice                        | | | | |
@@ -107,6 +109,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Edit powered off VM (all fields)   | | | | |
 | Manage VM storages                 | | | | |
 | Hot plug VM storages               | | | | |
+| Hot plug VM network interfaces     | | | | |
+| Edit network MAC address           | | | | |
 | Manage VM PCI passthrough storages | | | | |
 | Manage VM networks                 | | | | |
 | Manage VM permissions on PAM       | | | | |
