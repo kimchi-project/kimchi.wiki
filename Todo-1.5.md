@@ -9,9 +9,10 @@
 - [x] Edit guest MAC address (ziviani)
 
 **UI**
-- [ ] Hot plug a new VM disk
+- [ ] ~~Hot plug a new VM disk~~
 - [x] Enable virtual NIC hot plug (alinefm)
 - [x] Enable upload file to storage pool and update the API accordingly (alinefm)
 - [x] VM pause/resume (socorro)
 - [x] Display guest MAC addresses (ziviani)
 - [x] Edit guest MAC address (ziviani)
+- [x] Allow user changes disk format on Template level (rotru)
