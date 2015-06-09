@@ -26,7 +26,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen from dist tarball     | | | | |
 | make from dist tarball        | | | | |
 | make check from dist tarball  | | | | |
-| make rpm from dist tarball    | | | | |
+| make rpm from dist tarball    | | [#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
 | service kimchid start         | | | | |
 |       **PAM Authentication**      |
 | Authenticate as admin                | | | | |
