@@ -17,23 +17,23 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.1 | Fedora 22 | Ubuntu 15.04 | openSUSE 13.2 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       | | | | |
-| make                          | | | | |
+| autogen                       | | PASS | | |
+| make                          | | PASS | | |
 | make check                    | | | | |
 | make rpm / make deb           | |[#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
 | rpm / deb install             | | | | |
 | rpm / deb uninstall           | | | | |
-| autogen from dist tarball     | | | | |
-| make from dist tarball        | | | | |
+| autogen from dist tarball     | | PASS | | |
+| make from dist tarball        | | PASS | | |
 | make check from dist tarball  | | | | |
 | make rpm from dist tarball    | | [#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
 | service kimchid start         | | | | |
 |       **PAM Authentication**      |
-| Authenticate as admin                | | | | |
-| Authenticate as user                 | | | | |
-| Authenticate with invalid user/pwd   | | | | |
-| Change language at login             | | | | |
-| Logout                               | | | | |
+| Authenticate as admin                | | PASS | | |
+| Authenticate as user                 | | PASS | | |
+| Authenticate with invalid user/pwd   | | PASS | | |
+| Change language at login             | | PASS | | |
+| Logout                               | | PASS | | |
 |      **LDAP Authentication**      |
 | Authenticate as admin                | | | | |
 | Authenticate as user                 | | | | |
