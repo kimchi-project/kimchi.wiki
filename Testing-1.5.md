@@ -56,8 +56,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete debug report           | | | | (disabled) |
 | Download debug report         | | | | (disabled) |
 |     **Repository Management**     |
-| Add new repository            | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | | (disabled) |
-| Edit repository               | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | | (disabled) |
+| Add new repository            | | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
+| Edit repository               | | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
 | Enable/Disable repository     | | | | (disabled) |
 | Delete repository             | | | | (disabled) |
 |       **Network Tab**       |
