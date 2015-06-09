@@ -61,12 +61,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Enable/Disable repository     | | | | (disabled) |
 | Delete repository             | | | | (disabled) |
 |       **Network Tab**       |
-| Create new bridged network      | | | | |
+| Create new bridged network      | | PASS | | |
 | Create new bridged VLAN network | | | | |
-| Create new isolated network     | | | | |
-| Create new NAT network          | | | | |
-| Deactivate/Activate network     | | | | |
-| Delete network                  | | | | |
+| Create new isolated network     | | PASS | | |
+| Create new NAT network          | | PASS | | |
+| Deactivate/Activate network     | | PASS | | |
+| Delete network                  | | PASS | | |
 |       **Storage Tab**      |
 | Deactivate/Activate pool      | | | | |
 | View volumes for a pool       | | | | |
