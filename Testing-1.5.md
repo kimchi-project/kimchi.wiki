@@ -20,7 +20,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       | | | | |
 | make                          | | | | |
 | make check                    | | | | |
-| make rpm / make deb           | | | | |
+| make rpm / make deb           | |[#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
 | rpm / deb install             | | | | |
 | rpm / deb uninstall           | | | | |
 | autogen from dist tarball     | | | | |
