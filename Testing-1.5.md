@@ -17,10 +17,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.1 | Fedora 22 | Ubuntu 15.04 | openSUSE 13.2 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       | | PASS | | |
-| make                          | | PASS | | |
+| autogen                       | | PASS | PASS | |
+| make                          | | PASS | PASS | |
 | make check                    | | | | |
-| make rpm / make deb           | |[#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
+| make rpm / make deb           | |[#653](https://github.com/kimchi-project/kimchi/issues/653) | [#653](https://github.com/kimchi-project/kimchi/issues/653) | |
 | rpm / deb install             | | | | |
 | rpm / deb uninstall           | | | | |
 | autogen from dist tarball     | | PASS | | |
