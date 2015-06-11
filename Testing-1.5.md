@@ -68,17 +68,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | Deactivate/Activate network     | PASS | PASS | | |
 | Delete network                  | PASS | PASS | | |
 |       **Storage Tab**      |
-| Deactivate/Activate pool      | | | | |
-| View volumes for a pool       | | | | |
-| Create a new dir pool         | | | | |
+| Deactivate/Activate pool      | PASS | | | |
+| View volumes for a pool       | PASS | | | |
+| Create a new dir pool         | PASS | | | |
 | Create a new NFS pool         | | | | |
 | Create a new logical pool     | | | | |
 | Extend a logical pool         | | | | |
 | Create a new iSCSI pool       | | | | |
 | Create a new SCSI FC pool     | | | | |
-| Download file to a pool       | | | | |
-| Upload file to a pool         | | | | |
-| Delete a pool                 | | | | |
+| Download file to a pool       | PASS | | | |
+| Upload file to a pool         | PASS | | | |
+| Delete a pool                 | PASS | | | |
 |       **Templates Tab**        |
 | New template from local ISO   || | | | |
 | New template from local img   | | | | |
