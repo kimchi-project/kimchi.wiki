@@ -27,13 +27,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | make from dist tarball        | | PASS | | |
 | make check from dist tarball  | | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | | |
 | make rpm from dist tarball    | | [#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
-| service kimchid start         | | | | |
+| service kimchid start         | PASS | | | |
 |       **PAM Authentication**      |
-| Authenticate as admin                | | PASS | | |
+| Authenticate as admin                | PASS | PASS | | |
 | Authenticate as user                 | | PASS | | |
-| Authenticate with invalid user/pwd   | | PASS | | |
-| Change language at login             | | PASS | | |
-| Logout                               | | PASS | | |
+| Authenticate with invalid user/pwd   | PASS | PASS | | |
+| Change language at login             | FAIL | PASS | | |
+| Logout                               | PASS | PASS | | |
 |      **LDAP Authentication**      |
 | Authenticate as admin                | | | | |
 | Authenticate as user                 | | | | |
@@ -43,11 +43,11 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         | | | | |
 |      **Host Tab**       |
-| Host information              | | | | |
-| CPU Usage display             | | | | |
-| Memory Usage display          | | | | |
-| Network bandwidth display     | | | | |
-| Disk bandwidth display        | | | | |
+| Host information              | PASS | | | |
+| CPU Usage display             | PASS | | | |
+| Memory Usage display          | PASS | | | |
+| Network bandwidth display     | PASS | | | |
+| Disk bandwidth display        | PASS | | | |
 | Reboot / Shutdown             | | | | |
 | Software Update               | | [#618](https://github.com/kimchi-project/kimchi/issues/618) | | |
 |     **Debug Reports**    |
