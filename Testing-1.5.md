@@ -19,7 +19,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | PASS | PASS | PASS | |
 | make                          | PASS | PASS | PASS | |
-| make check                    | | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | | |
+| make check                    | [#450](https://github.com/kimchi-project/kimchi/issues/450) | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | | |
 | make rpm / make deb           | [#653](https://github.com/kimchi-project/kimchi/issues/653) |[#653](https://github.com/kimchi-project/kimchi/issues/653) | [#653](https://github.com/kimchi-project/kimchi/issues/653) | |
 | rpm / deb install             | PASS | | | |
 | rpm / deb uninstall           | PASS | | | |
