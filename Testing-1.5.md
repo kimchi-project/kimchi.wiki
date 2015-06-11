@@ -17,12 +17,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.1 | Fedora 22 | Ubuntu 15.04 | openSUSE 13.2 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       | | PASS | PASS | |
-| make                          | | PASS | PASS | |
+| autogen                       | PASS | PASS | PASS | |
+| make                          | PASS | PASS | PASS | |
 | make check                    | | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | | |
-| make rpm / make deb           | |[#653](https://github.com/kimchi-project/kimchi/issues/653) | [#653](https://github.com/kimchi-project/kimchi/issues/653) | |
-| rpm / deb install             | | | | |
-| rpm / deb uninstall           | | | | |
+| make rpm / make deb           | [#653](https://github.com/kimchi-project/kimchi/issues/653) |[#653](https://github.com/kimchi-project/kimchi/issues/653) | [#653](https://github.com/kimchi-project/kimchi/issues/653) | |
+| rpm / deb install             | PASS | | | |
+| rpm / deb uninstall           | PASS | | | |
 | autogen from dist tarball     | | PASS | | |
 | make from dist tarball        | | PASS | | |
 | make check from dist tarball  | | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | | |
