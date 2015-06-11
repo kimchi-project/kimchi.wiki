@@ -61,12 +61,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Enable/Disable repository     | [#657](https://github.com/kimchi-project/kimchi/issues/657) | | | (disabled) |
 | Delete repository             | [#657](https://github.com/kimchi-project/kimchi/issues/657) | | | (disabled) |
 |       **Network Tab**       |
-| Create new bridged network      | | PASS | | |
-| Create new bridged VLAN network | | | | |
-| Create new isolated network     | | PASS | | |
-| Create new NAT network          | | PASS | | |
-| Deactivate/Activate network     | | PASS | | |
-| Delete network                  | | PASS | | |
+| Create new bridged network      | PASS | PASS | | |
+| Create new bridged VLAN network | PASS | | | |
+| Create new isolated network     | PASS | PASS | | |
+| Create new NAT network          | PASS | PASS | | |
+| Deactivate/Activate network     | PASS | PASS | | |
+| Delete network                  | PASS | PASS | | |
 |       **Storage Tab**      |
 | Deactivate/Activate pool      | | | | |
 | View volumes for a pool       | | | | |
