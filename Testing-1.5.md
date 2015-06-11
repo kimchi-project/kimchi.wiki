@@ -105,14 +105,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | CPU Usage display                  | PASS | | | |
 | Network bandwidth display          | PASS | | | |
 | Disk bandwidth display             | PASS | | | |
-| Edit running VM (all fields)       | | | | |
-| Edit powered off VM (all fields)   | | | | |
-| Manage VM storages                 | | | | |
+| Edit running VM (all fields)       | PASS | | | |
+| Edit powered off VM (all fields)   | PASS | | | |
+| Manage VM storages                 | PASS | | | |
 | Hot plug VM storages               | | | | |
 | Hot plug VM network interfaces     | | | | |
-| Edit network MAC address           | | | | |
+| Edit network MAC address           | PASS | | | |
 | Manage VM PCI passthrough storages | | | | |
-| Manage VM networks                 | | | | |
-| Manage VM permissions on PAM       | | | | |
+| Manage VM networks                 | PASS | | | |
+| Manage VM permissions on PAM       | PASS | | | |
 | Manage VM permissions on LDAP      | | | | |
-| Manage VM snapshots                | | | | |
+| Manage VM snapshots                | PASS | | | |
