@@ -48,18 +48,18 @@ Please, make sure to test on different browsers and also on mobile ones
 | Memory Usage display          | PASS | | | |
 | Network bandwidth display     | PASS | | | |
 | Disk bandwidth display        | PASS | | | |
-| Reboot / Shutdown             | | | | |
-| Software Update               | | [#618](https://github.com/kimchi-project/kimchi/issues/618) | | |
+| Reboot / Shutdown             | PASS | | | |
+| Software Update               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#618](https://github.com/kimchi-project/kimchi/issues/618) | | |
 |     **Debug Reports**    |
 | Create debug report           | | | | (disabled) |
 | Rename debug report           | | | | (disabled) |
 | Delete debug report           | | | | (disabled) |
 | Download debug report         | | | | (disabled) |
 |     **Repository Management**     |
-| Add new repository            | | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
-| Edit repository               | | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
-| Enable/Disable repository     | | | | (disabled) |
-| Delete repository             | | | | (disabled) |
+| Add new repository            | [#657](https://github.com/kimchi-project/kimchi/issues/657) | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
+| Edit repository               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
+| Enable/Disable repository     | [#657](https://github.com/kimchi-project/kimchi/issues/657) | | | (disabled) |
+| Delete repository             | [#657](https://github.com/kimchi-project/kimchi/issues/657) | | | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      | | PASS | | |
 | Create new bridged VLAN network | | | | |
