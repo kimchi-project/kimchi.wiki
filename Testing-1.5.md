@@ -80,31 +80,31 @@ Please, make sure to test on different browsers and also on mobile ones
 | Upload file to a pool         | PASS | | | |
 | Delete a pool                 | PASS | | | |
 |       **Templates Tab**        |
-| New template from local ISO   || | | | |
-| New template from local img   | | | | |
+| New template from local ISO   | PASS | | | | |
+| New template from local img   | PASS | | | |
 | New template from remote URL  | (disabled) | | | |
 | Shallow scan choose file      | | | | |
 | Shallow scan choose link      | | | | |
-| Deep scan                     | | | | |
-| Update template (all fields)  | | | | |
-| Delete template               | | | | |
-| Clone template                | | | | |
+| Deep scan                     | PASS | | | |
+| Update template (all fields)  | PASS | | | |
+| Delete template               | PASS | | | |
+| Clone template                | PASS | | | |
 |       **Guests Tab**       |
-| Create VM based on local ISO       | | | | |
-| Create VM based on local img       | | | | |
-| Create VM based on remote ISO      | | | | |
-| Start VM                           | | | | |
-| Stop VM                            | | | | |
-| Delete VM                          | | | | |
-| Restart VM                         | | | | |
-| Pause VM                           | | | | |
-| Resume VM                          | | | | |
-| Clone VM                           | | | | |
-| Screenshot                         | | | | |
-| VNC / Spice                        | | | | |
-| CPU Usage display                  | | | | |
-| Network bandwidth display          | | | | |
-| Disk bandwidth display             | | | | |
+| Create VM based on local ISO       | PASS | | | |
+| Create VM based on local img       | PASS | | | |
+| Create VM based on remote ISO      |(disabled) | | | |
+| Start VM                           | PASS | | | |
+| Stop VM                            | PASS | | | |
+| Delete VM                          | PASS | | | |
+| Restart VM                         | PASS | | | |
+| Pause VM                           | PASS | | | |
+| Resume VM                          | PASS | | | |
+| Clone VM                           | [#658](https://github.com/kimchi-project/kimchi/issues/658) | | | |
+| Screenshot                         | PASS | | | |
+| VNC / Spice                        | PASS | | | |
+| CPU Usage display                  | PASS | | | |
+| Network bandwidth display          | PASS | | | |
+| Disk bandwidth display             | PASS | | | |
 | Edit running VM (all fields)       | | | | |
 | Edit powered off VM (all fields)   | | | | |
 | Manage VM storages                 | | | | |
