@@ -25,7 +25,7 @@ Patches should be sent using **git-send-email** (use your Linux distro package m
 ```
 [alias]
     makepatch = format-patch --subject-prefix=\"PATCH\" --cover-letter
-    askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread –annotate
+    askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread --annotate
 [sendemail]
     to = Kimchi Devel <kimchi-devel@ovirt.org>
     cc = Aline Manera <alinefm@linux.vnet.ibm.com>
