@@ -43,12 +43,12 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         | | | | |
 |      **Host Tab**       |
-| Host information              | PASS | | | |
-| CPU Usage display             | PASS | | | |
-| Memory Usage display          | PASS | | | |
-| Network bandwidth display     | PASS | | | |
-| Disk bandwidth display        | PASS | | | |
-| Reboot / Shutdown             | PASS | | | |
+| Host information              | PASS | PASS | | |
+| CPU Usage display             | PASS | PASS | | |
+| Memory Usage display          | PASS | PASS | | |
+| Network bandwidth display     | PASS | PASS | | |
+| Disk bandwidth display        | PASS | PASS | | |
+| Reboot / Shutdown             | PASS | PASS | | |
 | Software Update               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#618](https://github.com/kimchi-project/kimchi/issues/618) | | |
 |     **Debug Reports**    |
 | Create debug report           | PASS | | | (disabled) |
