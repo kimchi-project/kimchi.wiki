@@ -35,11 +35,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Change language at login             | FAIL | PASS | | |
 | Logout                               | PASS | PASS | | |
 |      **LDAP Authentication**      |
-| Authenticate as admin                | | | | |
-| Authenticate as user                 | | | | |
-| Authenticate with invalid user/pwd   | | | | |
-| Change language at login             | | | | |
-| Logout                               | | | | |
+| Authenticate as admin                | | PASS | | |
+| Authenticate as user                 | | PASS | | |
+| Authenticate with invalid user/pwd   | | PASS | | |
+| Change language at login             | | PASS | | |
+| Logout                               | | PASS | | |
 |       **Peers**         |
 | Discover Kimchi peers         | | | | |
 |      **Host Tab**       |
