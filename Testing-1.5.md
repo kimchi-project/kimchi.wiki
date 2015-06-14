@@ -51,15 +51,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | Reboot / Shutdown             | PASS | PASS | | |
 | Software Update               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#618](https://github.com/kimchi-project/kimchi/issues/618), [#662](https://github.com/kimchi-project/kimchi/issues/662), [#663](https://github.com/kimchi-project/kimchi/issues/663) | | |
 |     **Debug Reports**    |
-| Create debug report           | PASS | | | (disabled) |
+| Create debug report           | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) | | (disabled) |
 | Rename debug report           | PASS | | | (disabled) |
 | Delete debug report           | PASS | | | (disabled) |
 | Download debug report         | PASS | | | (disabled) |
 |     **Repository Management**     |
 | Add new repository            | [#657](https://github.com/kimchi-project/kimchi/issues/657) | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
 | Edit repository               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
-| Enable/Disable repository     | [#657](https://github.com/kimchi-project/kimchi/issues/657) | | | (disabled) |
-| Delete repository             | [#657](https://github.com/kimchi-project/kimchi/issues/657) | | | (disabled) |
+| Enable/Disable repository     | [#657](https://github.com/kimchi-project/kimchi/issues/657) | PASS | | (disabled) |
+| Delete repository             | [#657](https://github.com/kimchi-project/kimchi/issues/657) | PASS | | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      | PASS | PASS | | |
 | Create new bridged VLAN network | PASS | | | |
