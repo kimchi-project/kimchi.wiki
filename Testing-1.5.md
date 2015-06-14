@@ -62,7 +62,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete repository             | [#657](https://github.com/kimchi-project/kimchi/issues/657) | PASS | | (disabled) |
 |       **Network Tab**       |
 | Create new bridged network      | PASS | PASS | | |
-| Create new bridged VLAN network | PASS | | | |
+| Create new bridged VLAN network | PASS | [#650](https://github.com/kimchi-project/kimchi/issues/650) | | |
 | Create new isolated network     | PASS | PASS | | |
 | Create new NAT network          | PASS | PASS | | |
 | Deactivate/Activate network     | PASS | PASS | | |
