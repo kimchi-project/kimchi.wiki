@@ -49,7 +49,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network bandwidth display     | PASS | PASS | | |
 | Disk bandwidth display        | PASS | PASS | | |
 | Reboot / Shutdown             | PASS | PASS | | |
-| Software Update               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#618](https://github.com/kimchi-project/kimchi/issues/618) | | |
+| Software Update               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#618](https://github.com/kimchi-project/kimchi/issues/618), [#662](https://github.com/kimchi-project/kimchi/issues/662), [#663](https://github.com/kimchi-project/kimchi/issues/663) | | |
 |     **Debug Reports**    |
 | Create debug report           | PASS | | | (disabled) |
 | Rename debug report           | PASS | | | (disabled) |
