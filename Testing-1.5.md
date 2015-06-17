@@ -92,7 +92,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Guests Tab**       |
 | Create VM based on local ISO       | PASS | | PASS | |
 | Create VM based on local img       | PASS | | | |
-| Create VM based on remote ISO      |(disabled) | | | |
+| Create VM based on remote ISO      |(disabled) | | PASS | |
 | Start VM                           | PASS | | PASS | |
 | Stop VM                            | PASS | | PASS | |
 | Delete VM                          | PASS | | PASS | |
