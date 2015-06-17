@@ -21,15 +21,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                          | PASS | PASS | PASS | |
 | make check                    | [#450](https://github.com/kimchi-project/kimchi/issues/450) | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | [#656](https://github.com/kimchi-project/kimchi/issues/656) | |
 | make rpm / make deb           | [#653](https://github.com/kimchi-project/kimchi/issues/653) |[#653](https://github.com/kimchi-project/kimchi/issues/653) | [#653](https://github.com/kimchi-project/kimchi/issues/653) | |
-| rpm / deb install             | PASS | | | |
-| rpm / deb uninstall           | PASS | | | |
+| rpm / deb install             | PASS | | PASS | |
+| rpm / deb uninstall           | PASS | | PASS | |
 | autogen from dist tarball     | | PASS | | |
 | make from dist tarball        | | PASS | | |
 | make check from dist tarball  | | [#450](https://github.com/kimchi-project/kimchi/issues/450), [#655](https://github.com/kimchi-project/kimchi/issues/655), [#656](https://github.com/kimchi-project/kimchi/issues/656) | | |
 | make rpm from dist tarball    | | [#653](https://github.com/kimchi-project/kimchi/issues/653) | | |
-| service kimchid start         | PASS | | | |
+| service kimchid start         | PASS | | PASS | |
 |       **PAM Authentication**      |
-| Authenticate as admin                | PASS | PASS | | |
+| Authenticate as admin                | PASS | PASS | PASS | |
 | Authenticate as user                 | | PASS | | |
 | Authenticate with invalid user/pwd   | PASS | PASS | | |
 | Change language at login             | FAIL | PASS | | |
