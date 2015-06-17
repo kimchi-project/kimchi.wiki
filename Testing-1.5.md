@@ -30,10 +30,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | service kimchid start         | PASS | | PASS | |
 |       **PAM Authentication**      |
 | Authenticate as admin                | PASS | PASS | PASS | |
-| Authenticate as user                 | | PASS | | |
-| Authenticate with invalid user/pwd   | PASS | PASS | | |
-| Change language at login             | FAIL | PASS | | |
-| Logout                               | PASS | PASS | | |
+| Authenticate as user                 | | PASS | PASS | |
+| Authenticate with invalid user/pwd   | PASS | PASS | PASS | |
+| Change language at login             | FAIL | PASS | PASS | |
+| Logout                               | PASS | PASS | PASS | |
 |      **LDAP Authentication**      |
 | Authenticate as admin                | | PASS | | |
 | Authenticate as user                 | | PASS | | |
@@ -43,18 +43,18 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         | | | | |
 |      **Host Tab**       |
-| Host information              | PASS | PASS | | |
-| CPU Usage display             | PASS | PASS | | |
-| Memory Usage display          | PASS | PASS | | |
-| Network bandwidth display     | PASS | PASS | | |
-| Disk bandwidth display        | PASS | PASS | | |
-| Reboot / Shutdown             | PASS | PASS | | |
+| Host information              | PASS | PASS | PASS | |
+| CPU Usage display             | PASS | PASS | PASS | |
+| Memory Usage display          | PASS | PASS | PASS | |
+| Network bandwidth display     | PASS | PASS | PASS | |
+| Disk bandwidth display        | PASS | PASS | PASS | |
+| Reboot / Shutdown             | PASS | PASS |  | |
 | Software Update               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#618](https://github.com/kimchi-project/kimchi/issues/618), [#662](https://github.com/kimchi-project/kimchi/issues/662), [#663](https://github.com/kimchi-project/kimchi/issues/663) | | |
 |     **Debug Reports**    |
-| Create debug report           | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) | | (disabled) |
-| Rename debug report           | PASS | | | (disabled) |
-| Delete debug report           | PASS | | | (disabled) |
-| Download debug report         | PASS | | | (disabled) |
+| Create debug report           | PASS | [#511](https://github.com/kimchi-project/kimchi/issues/511) | PASS | (disabled) |
+| Rename debug report           | PASS | | PASS | (disabled) |
+| Delete debug report           | PASS | | PASS | (disabled) |
+| Download debug report         | PASS | | PASS | (disabled) |
 |     **Repository Management**     |
 | Add new repository            | [#657](https://github.com/kimchi-project/kimchi/issues/657) | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
 | Edit repository               |[#657](https://github.com/kimchi-project/kimchi/issues/657) | [#461](https://github.com/kimchi-project/kimchi/issues/461) | | (disabled) |
