@@ -80,31 +80,31 @@ Please, make sure to test on different browsers and also on mobile ones
 | Upload file to a pool         | PASS | | PASS | |
 | Delete a pool                 | PASS | | PASS | |
 |       **Templates Tab**        |
-| New template from local ISO   | PASS | | | | |
+| New template from local ISO   | PASS | | | PASS | |
 | New template from local img   | PASS | | | |
 | New template from remote URL  | (disabled) | | | |
 | Shallow scan choose file      | | | | |
 | Shallow scan choose link      | | | | |
 | Deep scan                     | PASS | | | |
 | Update template (all fields)  | PASS | | | |
-| Delete template               | PASS | | | |
-| Clone template                | PASS | | | |
+| Delete template               | PASS | | PASS | |
+| Clone template                | PASS | | PASS | |
 |       **Guests Tab**       |
-| Create VM based on local ISO       | PASS | | | |
+| Create VM based on local ISO       | PASS | | PASS | |
 | Create VM based on local img       | PASS | | | |
 | Create VM based on remote ISO      |(disabled) | | | |
-| Start VM                           | PASS | | | |
-| Stop VM                            | PASS | | | |
-| Delete VM                          | PASS | | | |
-| Restart VM                         | PASS | | | |
-| Pause VM                           | PASS | | | |
-| Resume VM                          | PASS | | | |
-| Clone VM                           | [#658](https://github.com/kimchi-project/kimchi/issues/658) | | | |
-| Screenshot                         | PASS | | | |
-| VNC / Spice                        | PASS | | | |
-| CPU Usage display                  | PASS | | | |
-| Network bandwidth display          | PASS | | | |
-| Disk bandwidth display             | PASS | | | |
+| Start VM                           | PASS | | PASS | |
+| Stop VM                            | PASS | | PASS | |
+| Delete VM                          | PASS | | PASS | |
+| Restart VM                         | PASS | | PASS | |
+| Pause VM                           | PASS | | PASS | |
+| Resume VM                          | PASS | | PASS | |
+| Clone VM                           | [#658](https://github.com/kimchi-project/kimchi/issues/658) | | PASS | |
+| Screenshot                         | PASS | | PASS | |
+| VNC / Spice                        | PASS | | PASS | |
+| CPU Usage display                  | PASS | | PASS | |
+| Network bandwidth display          | PASS | | PASS | |
+| Disk bandwidth display             | PASS | | PASS | |
 | Edit running VM (all fields)       | PASS | | | |
 | Edit powered off VM (all fields)   | PASS | | | |
 | Manage VM storages                 | PASS | | | |
