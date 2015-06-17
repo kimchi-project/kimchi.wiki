@@ -80,9 +80,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Upload file to a pool         | PASS | | PASS | |
 | Delete a pool                 | PASS | | PASS | |
 |       **Templates Tab**        |
-| New template from local ISO   | PASS | | | PASS | |
+| New template from local ISO   | PASS | | PASS | |
 | New template from local img   | PASS | | | |
-| New template from remote URL  | (disabled) | | | |
+| New template from remote URL  | (disabled) | | PASS | |
 | Shallow scan choose file      | | | | |
 | Shallow scan choose link      | | | | |
 | Deep scan                     | PASS | | | |
