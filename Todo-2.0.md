@@ -1,0 +1,23 @@
+1.5 Development Phase (ends 11/25/15)
+------------
+**Backend**
+- [ ] Wok framework
+- [ ] Kimchi as a plugin
+- [ ] Migrate Host tab to Ginger community and create gingerbase plugin
+  * Ginger will extend the Host Tab (created by gingerbase) with its features
+- [ ] Live migration
+- [ ] Memory hotplug: Allow user to setup maxmemory value
+- [ ] Guest memory utilization
+- [ ] Create storage volume when attaching disk to a guest
+- [ ] Attach multiples disks to a Template
+- [ ] Create logical pool from existing VG
+
+**UI**
+- [ ] New UI Design
+- [ ] Live migration
+- [ ] Memory hotplug
+- [ ] Disply guest memory utilization
+- [ ] Create storage volume when attaching disk to a guest
+- [ ] Attach multiples disks to a Template
+- [ ] Create logical pool from existing VG
+- [ ] Display guest IP address for each network interface configured
