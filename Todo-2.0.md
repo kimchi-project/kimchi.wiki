@@ -12,6 +12,7 @@
 - [ ] Attach multiples disks to a Template
 - [ ] Create logical pool from existing VG
 - [ ] Add support to OVS brigde
+- [ ] Add guest serial console support
 
 **UI**
 - [ ] New UI Design (List view)
