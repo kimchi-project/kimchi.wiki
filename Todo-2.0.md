@@ -12,7 +12,7 @@
 - [ ] Attach multiples disks to a Template (rotru)
 - [ ] Create logical pool from existing VG
 - [ ] Add support to OVS brigde
-- [ ] Add support macvtap brigde
+- [ ] Add support to macvtap brigde
 - [ ] Add guest serial console support
 
 **UI**
