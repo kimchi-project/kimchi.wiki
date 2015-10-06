@@ -11,9 +11,10 @@
 - [ ] Create storage volume when attaching disk to a guest
 - [ ] Attach multiples disks to a Template
 - [ ] Create logical pool from existing VG
+- [ ] Add support to OVS brigde
 
 **UI**
-- [ ] New UI Design
+- [ ] New UI Design (List view)
 - [ ] Live migration
 - [ ] Memory hotplug
 - [ ] Display guest memory utilization
@@ -21,3 +22,5 @@
 - [ ] Attach multiples disks to a Template
 - [ ] Create logical pool from existing VG
 - [ ] Display guest IP address for each network interface configured
+- [ ] Display "Busy" indicator for storage pools
+- [ ] Add support to OVS brigde
