@@ -9,7 +9,7 @@
 - [ ] Memory hotplug: Allow user to setup max memory value
 - [ ] Guest memory utilization
 - [ ] Create storage volume when attaching disk to a guest
-- [ ] Attach multiples disks to a Template
+- [ ] Attach multiples disks to a Template (rotru)
 - [ ] Create logical pool from existing VG
 - [ ] Add support to OVS brigde
 - [ ] Add guest serial console support
