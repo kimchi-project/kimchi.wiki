@@ -12,6 +12,7 @@
 - [ ] Attach multiples disks to a Template (rotru)
 - [ ] Create logical pool from existing VG
 - [ ] Add support to OVS brigde
+- [ ] Add support macvtap brigde
 - [ ] Add guest serial console support
 
 **UI**
@@ -25,3 +26,4 @@
 - [ ] Display guest IP address for each network interface configured
 - [ ] Display "Busy" indicator for storage pools
 - [ ] Add support to OVS brigde
+- [ ] Add support to macvtap brigde
