@@ -1,4 +1,4 @@
-1.5 Development Phase (ends 11/25/15)
+2.0 Development Phase (ends 11/25/15)
 ------------
 **Backend**
 - [ ] Wok framework
