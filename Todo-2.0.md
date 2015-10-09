@@ -5,9 +5,9 @@
 - [ ] Kimchi as a plugin
 - [ ] Migrate Host tab to Ginger community and create gingerbase plugin
   * Ginger will extend the Host Tab (created by gingerbase) with its features
-- [ ] Live migration
+- [ ] Live migration (danielhb)
 - [ ] Memory hotplug: Allow user to setup max memory value
-- [ ] Guest memory utilization
+- [ ] Guest memory utilization (pvital)
 - [ ] Create storage volume when attaching disk to a guest (pvital)
 - [ ] Attach multiples disks to a Template (rotru)
 - [ ] Create logical pool from existing VG (ziviani)
