@@ -3,7 +3,7 @@
 **Backend**
 - [ ] Wok framework
 - [ ] Kimchi as a plugin
-- [ ] Migrate Host tab to Ginger community and create gingerbase plugin
+- [ ] Migrate Host tab to Ginger community and create gingerbase plugin (chandra)
   * Ginger will extend the Host Tab (created by gingerbase) with its features
 - [ ] Live migration (danielhb)
 - [ ] Memory hotplug: Allow user to setup max memory value
