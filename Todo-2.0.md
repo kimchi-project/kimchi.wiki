@@ -6,7 +6,7 @@
 - [ ] Migrate Host tab to Ginger community and create gingerbase plugin (chandra)
   * Ginger will extend the Host Tab (created by gingerbase) with its features
 - [ ] Live migration (danielhb)
-- [ ] Memory hotplug: Allow user to setup max memory value
+- [ ] Memory hotplug: Allow user to setup max memory value (rotru)
 - [ ] Guest memory utilization (pvital)
 - [ ] Create storage volume when attaching disk to a guest (pvital)
 - [ ] Attach multiples disks to a Template (rotru)
