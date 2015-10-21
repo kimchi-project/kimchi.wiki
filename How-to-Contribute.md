@@ -25,11 +25,12 @@ Patches should be sent using **git-send-email** (use your Linux distro package m
 ```
 [alias]
     makepatch = format-patch --subject-prefix=\"PATCH\" --cover-letter
-    askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread --annotate
+    askreview = send-email --no-signed-off-cc --smtp-server <your SMTP server> --from \"<your email address>\" --thread --annotate 
 [sendemail]
     to = Kimchi Devel <kimchi-devel@ovirt.org>
     cc = Aline Manera <alinefm@linux.vnet.ibm.com>
     suppresscc = all
+    assume8bitEncoding = UTF-8
 ```
 
 This content is setting up two new Git aliases into your local repository configuration: makepatch and askreview. The first alias should be used to create patch files to be sent to community review (details how to use in subsection 3). The second alias should be used to send the patch to development mailing list (details how to use in subsection 4). In addition, the section [sendemail] sets up the addresses and arguments to be used by the askreview alias.
