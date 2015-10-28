@@ -17,13 +17,13 @@
 
 
 **UI**
-- [ ] New UI Design (List view)
+- [ ] New UI Design (List view) (samhenri, andre)
 - [ ] Live migration
 - [ ] Memory hotplug
-- [ ] Display guest memory utilization
+- [ ] Display guest memory utilization (socorro)
 - [ ] Create storage volume when attaching disk to a guest
 - [ ] Attach multiples disks to a Template
-- [ ] Create logical pool from existing VG
+- [ ] Create logical pool from existing VG (socorro)
 - [ ] Display guest IP address for each network interface configured
 - [ ] Display "Busy" indicator for storage pools
 - [ ] Add support to OVS brigde
