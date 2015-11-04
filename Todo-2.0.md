@@ -20,7 +20,7 @@
 - [ ] New UI Design (List view) (samhenri, andre)
 - [ ] Live migration (socorro)
 - [ ] Memory hotplug
-- [ ] Display guest memory utilization (socorro)
+- [x] Display guest memory utilization (socorro)
 - [ ] Create storage volume when attaching disk to a guest
 - [ ] Attach multiples disks to a Template
 - [ ] Create logical pool from existing VG
