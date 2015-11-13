@@ -22,7 +22,7 @@
 - [ ] Memory hotplug
 - [x] Display guest memory utilization (socorro)
 - [ ] Create storage volume when attaching disk to a guest
-- [ ] Attach multiples disks to a Template
+- [ ] Attach multiples disks to a Template (rotru)
 - [ ] Create logical pool from existing VG
 - [ ] Display guest IP address for each network interface configured (socorro)
 - [ ] Display "Busy" indicator for storage pools
