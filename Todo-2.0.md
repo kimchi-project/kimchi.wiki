@@ -13,7 +13,7 @@
 - [ ] Create logical pool from existing VG (ziviani)
 - [ ] Add support to OVS brigde (lucio)
 - [ ] Add support to Linux brigde (ramonn)
-- [ ] Add guest serial console support
+- [ ] Add guest serial console support (ramonn)
 
 
 **UI**
