@@ -8,7 +8,7 @@
 - [ ] Live migration (danielhb)
 - [ ] Memory hotplug: Allow user to setup max memory value (rotru)
 - [x] Guest memory utilization (pvital)
-- [ ] Create storage volume when attaching disk to a guest (pvital)
+- [x] Create storage volume when attaching disk to a guest (pvital)
 - [ ] Attach multiples disks to a Template (rotru)
 - [ ] Create logical pool from existing VG (ziviani)
 - [ ] Add support to OVS brigde (lucio)
