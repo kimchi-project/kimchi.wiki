@@ -12,7 +12,7 @@
 - [ ] Attach multiples disks to a Template (rotru)
 - [x] Create logical pool from existing VG (ziviani/alinefm)
 - [ ] Add support to OVS brigde (lucio)
-- [ ] Add support to Linux brigde (ramonn)
+- [x] Add support to Linux brigde (ramonn/lucio)
 - [x] Add guest serial console support (ramonn)
 
 
