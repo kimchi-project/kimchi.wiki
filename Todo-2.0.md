@@ -11,7 +11,7 @@
 - [x] Create storage volume when attaching disk to a guest (pvital)
 - [ ] Attach multiples disks to a Template (rotru)
 - [x] Create logical pool from existing VG (ziviani/alinefm)
-- [ ] Add support to OVS brigde (lucio)
+- [x] Add support to OVS brigde (lucio)
 - [x] Add support to Linux brigde (ramonn/lucio)
 - [x] Add guest serial console support (ramonn)
 
