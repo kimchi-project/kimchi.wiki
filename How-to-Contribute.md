@@ -10,6 +10,9 @@ To get the latest updates you only need to execute:
 
 Need documentation about how to use Git? See this [documentation](http://git-scm.com/documentation).
 
+Kimchi is also a git-submodule of Wok repository (https://github.com/kimchi-project/wok).
+To work with Kimchi and git-submodule, please, get instructions at: https://github.com/kimchi-project/wok/wiki/How-to-Work-with-Wok-Submodules
+
 # Submitting changes
 
 All patches are sent through our development mailing list hosted at [oVirt Project](http://www.ovirt.org/). More information can be found at:
@@ -20,7 +23,11 @@ All patches are sent through our development mailing list hosted at [oVirt Proje
 
 Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
 
-1. Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
+#### git-sendemail configuration
+
+Add into .git/config file the following content (modify the content between \<greater-than and less-than signs\> with your personal information):
+
+**IMPORTANT**: If you are working with Wok and submodules, the right file to be updated is .git/modules/src/wok/plugins/kimchi/config
 
 ```
 [alias]
@@ -35,7 +42,7 @@ Patches should be sent using **git-send-email** (use your Linux distro package m
 
 This content is setting up two new Git aliases into your local repository configuration: makepatch and askreview. The first alias should be used to create patch files to be sent to community review (details how to use in subsection 3). The second alias should be used to send the patch to development mailing list (details how to use in subsection 4). In addition, the section [sendemail] sets up the addresses and arguments to be used by the askreview alias.
 
-2. Commit changes to your local repository/branch:
+#### Commit changes locally
 
 `    $ git commit -s <files_modified>`
 
@@ -47,13 +54,13 @@ Issue #<number>: <issue_label>
 <message describing the bug fix>
 ```
 
-3. Create the patch files:
+#### Create the patch files
 
 `    $ git makepatch origin/master`
 
 The origin/master branch can be changed to any other branch you want to use as base to create your patch.
 
-4. Send patch to list
+#### Send patch to list
 
 `    $ git askreview *.patch`
 
