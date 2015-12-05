@@ -18,7 +18,7 @@
 
 **UI**
 - [x] New UI Design (List view) (samhenri, andre)
-- [ ] Live migration (socorro)
+- [ ] Live migration (socorro/samuel)
 - [ ] Memory hotplug
 - [x] Display guest memory utilization (socorro)
 - [ ] Create storage volume when attaching disk to a guest
