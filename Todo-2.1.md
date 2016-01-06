@@ -5,7 +5,7 @@
 - [ ] Create template without specifying media type (ramonn) 
 
 **UI**
-- [ ] Live migration
+- [x] Live migration (samhenri)
 - [ ] Memory hot plug
 - [ ] Create storage volume when attaching disk to a guest
 - [ ] Create logical pool from existing VG
