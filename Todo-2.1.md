@@ -1,7 +1,16 @@
 2.1 Development Phase (ends 03/02/2016)
 ------------
 **Backend**
-- [] 
+- [ ] Memory hot plug: Allow user to setup max memory value (rotru) 
 
 **UI**
-- [] 
+- [ ] Live migration
+- [ ] Memory hot plug
+- [ ] Create storage volume when attaching disk to a guest
+- [ ] Create logical pool from existing VG
+- [ ] Add support to OVS brigde
+- [ ] Add support to Linux brigde
+- [x] Gallery view for Templates Tab (alteodoro)
+- [ ] Gallery view for Guests Tab
+- [ ] List view for storage volumes
+- [ ] Storage volume management (create, delete, resize, wipe, clone)
