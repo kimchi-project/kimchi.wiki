@@ -7,7 +7,7 @@
 **UI**
 - [x] Live migration (samhenri)
 - [ ] Memory hot plug
-- [ ] Create storage volume when attaching disk to a guest
+- [ ] Create storage volume when attaching disk to a guest (socorro)
 - [ ] Create logical pool from existing VG
 - [ ] Add support to OVS brigde
 - [ ] Add support to Linux brigde
