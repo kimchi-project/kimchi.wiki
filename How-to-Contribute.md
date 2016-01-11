@@ -1,10 +1,10 @@
 * [Getting the source code](#getting-the-source-code)
 * [Submitting changes](#submitting-changes)
  * [git-sendemail configuration](#git-sendemail-configuration)
- * [Commit changes locally](#commit-changes-locally)
- * [Create the patch files](#create-the-patch-files)
- * [Send patch to the mailing list](#send-patch-to-the-mailing-list)
-* [Getting your contribution accepted](#getting-your-contribution-accepted)
+ * [Commit changes locally](https://github.com/kimchi-project/wok/wiki/How-to-Contribute#commit-changes-locally)
+ * [Create the patch files](https://github.com/kimchi-project/wok/wiki/How-to-Contribute#create-the-patch-files)
+ * [Send patch to the mailing list](https://github.com/kimchi-project/wok/wiki/How-to-Contribute#send-patch-to-the-mailing-list)
+* [Getting your contribution accepted](https://github.com/kimchi-project/wok/wiki/How-to-Contribute#getting-your-contribution-accepted)
 
 # Getting the source code
 
@@ -49,31 +49,3 @@ Add into .git/config file the following content (modify the content between \<gr
 ```
 
 This content is setting up two new Git aliases into your local repository configuration: makepatch and askreview. The first alias should be used to create patch files to be sent to community review (details how to use in subsection 3). The second alias should be used to send the patch to development mailing list (details how to use in subsection 4). In addition, the section [sendemail] sets up the addresses and arguments to be used by the askreview alias.
-
-#### Commit changes locally
-
-`    $ git commit -s <files_modified>`
-
-While writing the commit message, add the issue number in the first line if you are fixing some [issue](https://github.com/kimchi-project/kimchi/issues) as described below: 
-
-```
-Issue #<number>: <issue_label>
-
-<message describing the bug fix>
-```
-
-#### Create the patch files
-
-`    $ git makepatch origin/master`
-
-The origin/master branch can be changed to any other branch you want to use as base to create your patch.
-
-#### Send patch to the mailing list
-
-`    $ git askreview *.patch`
-
-The *.patch can be changed to a specific patch file, or a list of patches, like:
-
-`    $ git askreview 0001-add-token-bucket-support.patch 0002-usage-of-token-bucket-in-network.patch`
-
-# Getting your contribution accepted
