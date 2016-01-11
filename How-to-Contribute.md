@@ -1,3 +1,11 @@
+* [Getting the source code](#getting-the-source-code)
+* [Submitting changes](#submitting-changes)
+ * [git-sendemail configuration](#git-sendemail-configuration)
+ * [Commit changes locally](#commit-changes-locally)
+ * [Create the patch files](#create-the-patch-files)
+ * [Send patch to list](#send-patch-to-list)
+* [Getting your contribution accepted](#getting-your-contribution-accepted)
+
 # Getting the source code
 
 Kimchi Project uses Git for source versioning/controlling/management, and its remote and official repository is hosted at GitHub. To clone the source code into your local repository, you only need to execute this command:
@@ -67,3 +75,5 @@ The origin/master branch can be changed to any other branch you want to use as b
 The *.patch can be changed to a specific patch file, or a list of patches, like:
 
 `    $ git askreview 0001-add-token-bucket-support.patch 0002-usage-of-token-bucket-in-network.patch`
+
+# Getting your contribution accepted
