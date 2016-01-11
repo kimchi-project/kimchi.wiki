@@ -1,1 +1,0 @@
-We should allow the VM to do live migration across the peers in the [federation](https://github.com/kimchi-project/kimchi/wiki/Federation-support). 
