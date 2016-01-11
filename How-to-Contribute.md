@@ -19,9 +19,9 @@ All patches are sent through our development mailing list hosted at [oVirt Proje
 
 [http://lists.ovirt.org/mailman/listinfo/kimchi-devel](http://lists.ovirt.org/mailman/listinfo/kimchi-devel)
 
-**Make sure to be subscribed to mailing list prior to send patches.** Otherwise, your patches will not be delivered.
+**Make sure to subscribe to mailing list prior to send patches.** Otherwise, your patches will not be delivered.
 
-Patches should be sent using **git-send-email** (use your Linux distro package manager to get it). A good point of start is described in the steps bellow:
+Patches should be sent using **git-send-email** (use your Linux distribution package manager to get it). A good point of start is described in the steps bellow:
 
 #### git-sendemail configuration
 
@@ -46,7 +46,7 @@ This content is setting up two new Git aliases into your local repository config
 
 `    $ git commit -s <files_modified>`
 
-While writing the commit message, add the issue number in the first line if you are fixing some [issue](https://github.com/kimchi-project/kimchi/issues). An example is: 
+While writing the commit message, add the issue number in the first line if you are fixing some [issue](https://github.com/kimchi-project/kimchi/issues) as described below: 
 
 ```
 Issue #<number>: <issue_label>
