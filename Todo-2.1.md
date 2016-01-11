@@ -5,12 +5,12 @@
 - [ ] Create template without specifying media type (ramonn) 
 
 **UI**
-- [ ] Live migration (samhenri)
+- [ ] Live migration (samhenri) [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012448.html)
 - [ ] Memory hot plug (samhenri)
 - [ ] Create storage volume when attaching disk to a guest (socorro)
 - [ ] Create logical pool from existing VG
-- [ ] Add support to OVS brigde
-- [ ] Add support to Linux brigde
+- [ ] Add support to OVS brigde [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html) / [Mockups](https://github.com/kimchi-project/kimchi/issues/791)
+- [ ] Add support to Linux brigde [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html)  / [Mockups](https://github.com/kimchi-project/kimchi/issues/791)
 - [x] Gallery view for Templates Tab (alteodoro)
 - [ ] Gallery view for Guests Tab
 - [ ] List view for storage volumes
