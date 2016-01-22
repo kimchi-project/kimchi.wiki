@@ -7,7 +7,7 @@
 - [ ] ENOSPC handling (lcorreia)
 
 **UI**
-- [ ] Live migration (samhenri) [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012448.html)
+- [x] Live migration (samhenri) [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012448.html)
 - [ ] Memory hot plug (samhenri)
 - [ ] Create storage volume when attaching disk to a guest (socorro)
 - [ ] Create logical pool from existing VG
