@@ -8,11 +8,11 @@
 
 **UI**
 - [x] Live migration (samhenri) [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012448.html)
-- [x] Memory hot plug (samhenri)
+- [x] Memory hot plug (peterpennings)
 - [ ] Create storage volume when attaching disk to a guest (socorro)
 - [ ] Create logical pool from existing VG
-- [ ] Add support to OVS bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html) / [Mockups](https://github.com/kimchi-project/kimchi/issues/791)
-- [ ] Add support to Linux bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html)  / [Mockups](https://github.com/kimchi-project/kimchi/issues/791)
+- [ ] Add support to OVS bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html) / [Mockups](https://github.com/kimchi-project/kimchi/issues/791) (peterpennings)
+- [ ] Add support to Linux bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html)  / [Mockups](https://github.com/kimchi-project/kimchi/issues/791) (peterpennings)
 - [x] Gallery view for Templates Tab (alteodoro)
 - [ ] Gallery view for Guests Tab
 - [ ] List view for storage volumes
