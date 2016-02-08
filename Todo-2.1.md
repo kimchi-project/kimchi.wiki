@@ -3,7 +3,7 @@
 **Backend**
 - [ ] Memory hot plug: Allow user to setup max memory value (rotru) 
 - [ ] Create template without specifying media type (ramonn) 
-- [ ] Edit maxvcpus on template/guest (lcorreia)
+- [x] Edit maxvcpus on template/guest (lcorreia)
 - [ ] ENOSPC handling (lcorreia)
 
 **UI**
