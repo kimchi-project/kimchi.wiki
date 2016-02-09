@@ -17,4 +17,4 @@
 - [ ] Gallery view for Guests Tab
 - [ ] List view for storage volumes
 - [ ] Storage volume management (create, delete, resize, wipe, clone)
-- [ ] Create UI support for creating template without specifying media type
+- [ ] Create UI support for creating template without specifying media type (socorro)
