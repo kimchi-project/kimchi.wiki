@@ -14,5 +14,5 @@ There are several ways to communicate with the Kimchi team:
   * Channel: #kimchi
 
 ### Scrum
-Weekly scrums are held by IRC at 10:00AM BRT/BRST on Wednesdays (starting on Jan 06th 2016)
+Weekly scrums are held by IRC at 10:00AM BRT/BRST on Wednesdays
   * Meeting logs are at [http://kimchi-project.github.io/kimchi/meetings/](http://kimchi-project.github.io/kimchi/meetings/)
