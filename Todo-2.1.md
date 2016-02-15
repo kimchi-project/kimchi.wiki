@@ -5,6 +5,7 @@
 - [ ] Create template without specifying media type (ramonn) 
 - [x] Edit maxvcpus on template/guest (lcorreia)
 - [ ] ENOSPC handling (lcorreia)
+- [x] Guest serial console (ziviani)
 
 **UI**
 - [x] Live migration - [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012448.html) - (samhenri)
@@ -18,3 +19,4 @@
 - [ ] List view for storage volumes
 - [ ] Storage volume management (create, delete, resize, wipe, clone)
 - [ ] Create UI support for creating template without specifying media type
+- [x] Guest serial console (ziviani)
