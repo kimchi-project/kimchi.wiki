@@ -15,7 +15,7 @@
 - [x] Add support to OVS bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html) / [Mockups](https://github.com/kimchi-project/kimchi/issues/791) (peterpennings)
 - [x] Add support to Linux bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html)  / [Mockups](https://github.com/kimchi-project/kimchi/issues/791) (peterpennings)
 - [x] Gallery view for Templates Tab (alteodoro)
-- [ ] Gallery view for Guests Tab
+- [ ] Gallery view for Guests Tab (peterpennings)
 - [ ] List view for storage volumes
 - [ ] Storage volume management (create, delete, resize, wipe, clone)
 - [ ] Create UI support for creating template without specifying media type
