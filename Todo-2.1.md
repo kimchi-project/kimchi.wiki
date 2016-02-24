@@ -1,7 +1,7 @@
 2.1 Development Phase (ends 03/02/2016)
 ------------
 **Backend**
-- [ ] Memory hot plug: Allow user to setup max memory value (rotru) 
+- [x] Memory hot plug: Allow user to setup max memory value (rotru) 
 - [ ] Create template without specifying media type (ramonn) 
 - [x] Edit maxvcpus on template/guest (lcorreia)
 - [ ] ENOSPC handling (lcorreia)
