@@ -2,9 +2,9 @@
 ------------
 **Backend**
 - [x] Memory hot plug: Allow user to setup max memory value (rotru) 
-- [ ] ~Create template without specifying media type (ramonn)~
+- [ ] ~~Create template without specifying media type (ramonn)~~
 - [x] Edit maxvcpus on template/guest (lcorreia)
-- [ ] ~ENOSPC handling (lcorreia)~
+- [ ] ~~ENOSPC handling (lcorreia)~~
 - [x] Guest serial console (ziviani)
 
 **UI**
@@ -16,7 +16,7 @@
 - [x] Add support to Linux bridge [RFC](http://lists.ovirt.org/pipermail/kimchi-devel/2015-November/012518.html)  / [Mockups](https://github.com/kimchi-project/kimchi/issues/791) (peterpennings)
 - [x] Gallery view for Templates Tab (alteodoro)
 - [x] Gallery view for Guests Tab (peterpennings)
-- [ ] ~List view for storage volumes~
-- [ ] ~Storage volume management (create, delete, resize, wipe, clone)~
-- [ ] ~Create UI support for creating template without specifying media type~
+- [ ] ~~List view for storage volumes~~
+- [ ] ~~Storage volume management (create, delete, resize, wipe, clone)~~
+- [ ] ~~Create UI support for creating template without specifying media type~~
 - [x] Guest serial console (ziviani)
