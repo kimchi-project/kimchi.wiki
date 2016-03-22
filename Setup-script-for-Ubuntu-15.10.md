@@ -25,4 +25,6 @@ systemctl restart wokd
 # Now, check Kimchi is correcly setup by opening a browser to: https://localhost:8001
 ```
 
-Now, you can point your browser to https://localhost:8001 and you should see Kimchi up and running. 
+Now, you can point your browser to https://localhost:8001 and you should see Kimchi up and running.
+
+[Here is a link to a blog post with setup guide](http://jadams.tech/2016/03/21/installing-kimchi/)
