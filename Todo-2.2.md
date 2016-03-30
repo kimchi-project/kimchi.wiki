@@ -8,7 +8,7 @@
 
 **UI**
 - [x] VEPA network: allow more than one interface to be added (samhenri)
-- [ ] Disable Template when it has invalid parameters and add a mouse hover message
+- [ ] Disable Template when it has invalid parameters and add a mouse hover message (peterpennings)
 - [ ] Storage volume management
 - [ ] List view for storage volumes
 - [ ] Create Template without specifying media type (socorro)
