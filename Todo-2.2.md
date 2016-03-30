@@ -1,6 +1,17 @@
 2.2 Development Phase (ends 06/01/2016)
 ------------
 **Backend**
-
+- [ ] Create Template without specifying media type (ramonn)
+- [ ] Netboot template (pvital)
+- [ ] Edit virtual network (alinefm)
+- [ ] Template based on image file: clone disk instead of using backingStore (ziviani)
 
 **UI**
+- [x] VEPA network: allow more than one interface to be added (samhenri)
+- [ ] Disable Template when it has invalid parameters and add a mouse hover message
+- [ ] Storage volume management
+- [ ] List view for storage volumes
+- [ ] Create Template without specifying media type (socorro)
+- [ ] List image files (.img) when creating a Template
+- [ ] Netboot template
+- [ ] Edit virtual network
