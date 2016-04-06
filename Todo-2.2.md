@@ -10,7 +10,7 @@
 - [x] VEPA network: allow more than one interface to be added (samhenri)
 - [ ] Disable Template when it has invalid parameters and add a mouse hover message (peterpennings)
 - [ ] Storage volume management
-- [ ] List view for storage volumes
+- [ ] List view for storage volumes (peterpennings)
 - [ ] Create Template without specifying media type (socorro)
 - [ ] List image files (.img) when creating a Template
 - [ ] Netboot template
