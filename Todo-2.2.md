@@ -14,4 +14,4 @@
 - [ ] Create Template without specifying media type (socorro)
 - [ ] List image files (.img) when creating a Template
 - [ ] Netboot template
-- [ ] Edit virtual network
+- [ ] Edit virtual network (socorro)
