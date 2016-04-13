@@ -1,7 +1,7 @@
 2.2 Development Phase (ends 06/01/2016)
 ------------
 **Backend**
-- [ ] Create Template without specifying media type (ramonn)
+- [x] Create Template without specifying media type (ramonn)
 - [ ] Netboot template (pvital)
 - [ ] Edit virtual network (alinefm)
 - [ ] Template based on image file: clone disk instead of using backingStore (ziviani)
