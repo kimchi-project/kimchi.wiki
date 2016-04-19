@@ -3,7 +3,7 @@
 **Backend**
 - [x] Create Template without specifying media type (ramonn)
 - [ ] Netboot template (pvital)
-- [ ] Edit virtual network (alinefm)
+- [x] Edit virtual network (lcorreria)
 - [ ] Template based on image file: clone disk instead of using backingStore (ziviani)
 
 **UI**
