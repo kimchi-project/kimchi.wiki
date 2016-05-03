@@ -2,16 +2,16 @@
 ------------
 **Backend**
 - [x] Create Template without specifying media type (ramonn)
-- [ ] Netboot template (pvital)
+- [x] Netboot template (pvital)
 - [x] Edit virtual network (lcorreria)
-- [ ] Template based on image file: clone disk instead of using backingStore (ziviani)
+- [ ] ~~Template based on image file: clone disk instead of using backingStore (ziviani)~~
 
 **UI**
 - [x] VEPA network: allow more than one interface to be added (samhenri)
-- [ ] Disable Template when it has invalid parameters and add a mouse hover message (peterpennings)
+- [x] Disable Template when it has invalid parameters and add a mouse hover message (peterpennings)
 - [ ] Storage volume management
 - [ ] List view for storage volumes (peterpennings)
-- [ ] Create Template without specifying media type (socorro)
+- [x] Create Template without specifying media type (socorro)
 - [ ] List image files (.img) when creating a Template
 - [ ] Netboot template
 - [ ] Edit virtual network (socorro)
