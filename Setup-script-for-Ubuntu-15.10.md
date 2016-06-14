@@ -1,4 +1,4 @@
-This script has been tested only on Ubuntu 15.10. It doesn't work on Ubuntu 14.04 (some dependencies are not satisfied), and as it uses systemd commands, it should work on Ubuntu 16.04 and newer.
+This script has been tested only on Ubuntu 15.10. **It doesn't work on Ubuntu 14.04** (some dependencies are not satisfied), and as it uses systemd commands, it should work on Ubuntu 16.04 and newer.
 
 ```
 #!/bin/bash
@@ -15,8 +15,9 @@ dpkg -i wok-*.deb
 dpkg -i ginger-base-*.deb
 dpkg -i kimchi-*.deb
 
-# By default, Kimchi has a wrong dependency on libvirt, let's so fix it!
-sed -i 's/libvirtd.service/libvirt-bin.service/g' /etc/systemd/system/wokd.service.d/kimchi.conf
+# By default, Kimchi <= 2.0.0 has a wrong dependency on libvirt.
+# Remove the following comment if you're installing version <= 2.0.0
+#sed -i 's/libvirtd.service/libvirt-bin.service/g' /etc/systemd/system/wokd.service.d/kimchi.conf
 
 # Reload the wok service
 systemctl daemon-reload
