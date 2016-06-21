@@ -1,5 +1,5 @@
 Syntastic is a powerful syntax checking plugin. It can check many languages including applescript, c, coffee, cpp, css, cucumber, cuda, docbk, erlang, eruby, fortran, gentoo_metadata, go, haml, haskell, html, javascript, json, less, lua, matlab, perl, php, puppet, python, rst, ruby, sass/scss, sh, tcl, tex, vala, xhtml, xml, xslt, yaml, zpt.
-For python, it invokes pyflaks, pylint and flak8. And flake8 can check PEP8.
+For python, it invokes pyflaks, pylint and flake8. And flake8 can check PEP8.
 
 ### Install
 You can go to https://github.com/scrooloose/syntastic and follow the instruction there. It needs you install another plugin "pathogen" for managing VIM plugins. If you do not want to install "pathogen". Follow the steps here.
