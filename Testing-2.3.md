@@ -31,6 +31,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |              |           |
 |       **Network Tab**       |
+| View help page     |      |      |              |           |
 | Create new isolated network     |      |      |              |           |
 | Create new NAT network          |      |      |              |           |
 | Create new macvtap network |      |      |              |           |
@@ -43,6 +44,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete network (for each network type)                 |      |      |              |           |
 | Filter network view                |      |      |              |           |
 |       **Storage Tab**      |
+| View help page     |      |      |              |           |
 | Create DIR pool         |            |            |            |            |
 | Create NFS pool         |            |            |            |            |
 | Create logical pool     |            |            |            |            |
@@ -68,6 +70,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete storage volume (for each pool type)       |            |            |            |            |
 | Perform action in multiple storage volumes       |            |            |            |            |
 |       **Templates Tab**        |
+| View help page     |      |      |              |           |
 | View templates in List view   |            |      |              |           |
 | View templates in Gallery view   |            |      |              |           |
 | Filter templates in both view mode   |            |      |              |           |
@@ -84,6 +87,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template                |            |      |              |           |
 | Delete template               |            |      |              |           |
 |       **Guests Tab**       |
+| View help page     |      |      |              |           |
 | View guests in List view   |            |      |              |           |
 | View guests in Gallery view   |            |      |              |           |
 | Filter guests in both view mode   |            |      |              |           |
