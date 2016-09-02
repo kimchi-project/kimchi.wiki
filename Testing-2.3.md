@@ -1,0 +1,109 @@
+<style>
+    blocker {
+    background-color: rgb    ;
+}
+    minor {
+    background-color: rgb    ;
+}
+    pass {
+    background-color: rgb    ;
+}
+</style>
+
+2.3 Release Text Matrix
+=======================
+Please, make sure to test on different browsers and also on mobile ones    
+
+| Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP |
+| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
+|         **Build/Install**         |
+| autogen                       |      |      |              |           |
+| make                          |      |      |              |           |
+| make check                    |      |      |              |           |     
+| make rpm / make deb           |      |      |              |           |
+| rpm / deb install             |      |      |              |           |
+| rpm / deb uninstall           |      |      |              |           |
+| autogen from dist tarball     |      |      |              |           |
+| make from dist tarball        |      |      |              |           |
+| make check from dist tarball  |      |      |              |           |
+| make rpm from dist tarball    |      |      |              |           |
+| service wokd start         |      |      |              |           |         |
+|       **Peers**         |
+| Discover Kimchi peers         |      |      |              |           |
+|       **Network Tab**       |
+| Create new isolated network     |      |      |              |           |
+| Create new NAT network          |      |      |              |           |
+| Create new macvtap network |      |      |              |           |
+| Create new passthrough network |      |      |              |           |
+| Create new VEAP network     |      |      |              |           |
+| Create new bridged network     |      |      |              |           |
+| Create new VLAN bridged network     |      |      |              |           |
+| Deactivate/Activate network (for each network type)   |      |      |              |           |
+| Edit network (for each network type)                 |      |      |              |           |
+| Delete network (for each network type)                 |      |      |              |           |
+| Filter network view                |      |      |              |           |
+|       **Storage Tab**      |
+| Create DIR pool         |            |            |            |            |
+| Create NFS pool         |            |            |            |            |
+| Create logical pool     |            |            |            |            |
+| Create iSCSI pool       |            |            |            |            |
+| Create SCSI FC pool     |            |            |            |            |
+| Extend a logical pool         |            |            |            |            |
+| Deactivate/Activate pool (for each pool type)      |            |            |            |            |
+| Filter storage pool view      |            |            |            |            |
+| List storage volumes - List view (for each pool type)       |            |            |            |            |
+| List storage volumes - Gallery view (for each pool type)       |            |            |            |            |
+| Filter storage volumes in both view mode     |            |            |            |            |
+| Delete pool (for each pool type)                 |            |            |            |            |
+| Add new volume (remote URL) to DIR pool       |            |            |            |            |
+| Add new volume (upload file) to DIR pool       |            |            |            |            |
+| Add new volume (remote URL) to NFS pool       |            |            |            |            |
+| Add new volume (upload file) to NFS pool       |            |            |            |            |
+| Add new volume (remote URL) to logical  pool       |            |            |            |            |
+| Add new volume (upload file) to logical pool       |            |            |            |            |
+| Increase storage volume size (for each pool type)       |            |            |            |            |
+| Reduce storage volume size (for each pool type)       |            |            |            |            |
+| Clone storage volume (for each pool type)       |            |            |            |            |
+| Wipe storage volume (for each pool type)       |            |            |            |            |
+| Delete storage volume (for each pool type)       |            |            |            |            |
+| Perform action in multiple storage volumes       |            |            |            |            |
+|       **Templates Tab**        |
+| View templates in List view   |            |      |              |           |
+| View templates in Gallery view   |            |      |              |           |
+| Filter templates in both view mode   |            |      |              |           |
+| Sort templates in both view mode   |            |      |              |           |
+| Create Template from local ISO   |            |      |              |           |
+| Create Template from local img   |            |      |              |           |
+| Create Template from remote URL  | (disabled) |      |              |           |
+| Create netboot Template |  |      |              |           |
+| Shallow scan choose file      |            |      |              |           |
+| Shallow scan choose link      |            |      |              |           |
+| Deep scan                     |            |      |              |           |
+| Filter ISO/IMG when creating Template|            |      |              |           |
+| Update template (all fields)  |            |      |              |           |
+| Clone template                |            |      |              |           |
+| Delete template               |            |      |              |           |
+|       **Guests Tab**       |
+| View guests in List view   |            |      |              |           |
+| View guests in Gallery view   |            |      |              |           |
+| Filter guests in both view mode   |            |      |              |           |
+| Sort guests in both view mode   |            |      |              |           |
+| Create VM based on local ISO       |      |      |              |           |
+| Create VM based on local IMG       |      |      |              |           |
+| Create VM based on remote ISO      | ---- |      |              |           |
+| Create VM based on netboot Template|      |      |              |           |
+| Start VM (for each template type)  |      |      |              |           |
+| Stop VM                            |      |      |              |           |
+| Delete VM                          |      |      |              |           |
+| Restart VM                         |      |      |              |           |
+| Clone VM (for each template type)  |      |      |              |           |
+| Pause/Resume VM                    |      |      |              |           |
+| Old/Live Migrate VM (for each template type)|      |      |              |           |
+| Screenshot (Gallery view)          |      |      |              |           |
+| VNC / Spice / Serial Console       |      |      |              |           |
+| Processors utilization stats       |      |      |              |           |
+| Memory utilization stats           |      |      |              |           |
+| Storage IO stats                   |      |      |              |           |
+| Disk IO stats                      |      |      |              |           |
+| Edit running VM (all fields)       |      |      |              |           |
+| Edit powered off VM (all fields)   |      |      |              |           |
