@@ -6,9 +6,9 @@ This script has been tested only on Ubuntu 15.10. **It doesn't work on Ubuntu 14
 # Now, we need to install Kimchi to get a good web interface needed to drive the VMs.
 # Kimchi is an open source project, backed by IBM. It is made from 3 components, Wok, Ginger and Kimchi.
 apt-get -y install python-cherrypy3 python-jsonschema python-m2crypto nginx python-ldap python-psutil fonts-font-awesome texlive-fonts-extra python-configobj python-parted sosreport python-imaging websockify novnc nfs-common python-ethtool open-iscsi python-guestfs libguestfs-tools spice-html5 python-paramiko
-wget http://kimchi-project.github.io/wok/downloads/wok-2.1.0-0.noarch.deb
-wget http://kimchi-project.github.io/gingerbase/downloads/ginger-base-2.1.0-0.noarch.deb
-wget http://kimchi-project.github.io/kimchi/downloads/kimchi-2.1.0-0.noarch.deb
+wget http://kimchi-project.github.io/wok/downloads/wok-2.2.0-0.noarch.deb
+wget http://kimchi-project.github.io/gingerbase/downloads/ginger-base-2.2.0-0.noarch.deb
+wget http://kimchi-project.github.io/kimchi/downloads/kimchi-2.2.0-0.noarch.deb
 
 # Do not try to install the stack on a single line, it doesn't work.
 dpkg -i wok-*.deb 
