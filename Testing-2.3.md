@@ -17,32 +17,32 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
 |         **Build/Install**         |
-| autogen                       |      |      |              |           |
-| make                          |      |      |              |           |
+| autogen                       |      |      | OK |           |
+| make                          |      |      | OK |           |
 | make check                    |      |      |              |           |     
-| make rpm / make deb           |      |      |              |           |
-| rpm / deb install             |      |      |              |           |
-| rpm / deb uninstall           |      |      |              |           |
+| make rpm / make deb           |      |      | OK |           |
+| rpm / deb install             |      |      | OK |           |
+| rpm / deb uninstall           |      |      | OK |           |
 | autogen from dist tarball     |      |      |              |           |
 | make from dist tarball        |      |      |              |           |
 | make check from dist tarball  |      |      |              |           |
 | make rpm from dist tarball    |      |      |              |           |
-| service wokd start         |      |      |              |           |         |
+| service wokd start            |      |      | OK |           |
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |              |           |
 |       **Network Tab**       |
-| View help page     |      |      |              |           |
-| Create new isolated network     |      |      |              |           |
-| Create new NAT network          |      |      |              |           |
-| Create new macvtap network |      |      |              |           |
-| Create new passthrough network |      |      |              |           |
-| Create new VEAP network     |      |      |              |           |
-| Create new bridged network     |      |      |              |           |
-| Create new VLAN bridged network     |      |      |              |           |
-| Deactivate/Activate network (for each network type)   |      |      |              |           |
-| Edit network (for each network type)                 |      |      |              |           |
-| Delete network (for each network type)                 |      |      |              |           |
-| Filter network view                |      |      |              |           |
+| View help page                  |      |      | OK |           |
+| Create new isolated network     |      |      | OK |           |
+| Create new NAT network          |      |      | OK |           |
+| Create new macvtap network      |      |      | OK |           |
+| Create new passthrough network  |      |      | N/A |           |
+| Create new VEPA network         |      |      | N/A |           |
+| Create new bridged network      |      |      | N/A |           |
+| Create new VLAN bridged network     |      |      | N/A |           |
+| Deactivate/Activate network (for each network type)   |      |      | OK |           |
+| Edit network (for each network type)                  |      |      | OK |           |
+| Delete network (for each network type)                |      |      | OK |           |
+| Filter network view             |      |      | OK |           |
 |       **Storage Tab**      |
 | View help page     |      |      |              |           |
 | Create DIR pool         |            |            |            |            |
