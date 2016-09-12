@@ -19,7 +19,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       |      |      | OK |           | OK |
 | make                          |      |      | OK |           | OK |
-| make check                    |      |      |              |           |         |
+| make check                    |      |      |    |           | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
 | make rpm / make deb           |      |      | OK |           |    |
 | rpm / deb install             |      |      | OK |           |    |
 | rpm / deb uninstall           |      |      | OK |           |    |
