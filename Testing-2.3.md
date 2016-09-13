@@ -28,9 +28,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  |      |      |    | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
 | make rpm from dist tarball    |      |      |    | OK | OK |
 | service wokd start            |      |      | OK | OK | OK |
-|       **Peers**         |
-| Discover Kimchi peers         |      |      |              |           |    |
-|       **Network Tab**       |
+| **Peers** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| Discover Kimchi peers         |      |      |    |    |    |
+| **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                  |      |      | OK | OK | OK |
 | Create new isolated network     |      |      | OK | OK | OK |
 | Create new NAT network          |      |      | OK | OK | OK |
@@ -43,7 +43,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Edit network (for each network type)                  |      |      | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) [#1008](https://github.com/kimchi-project/kimchi/issues/1008) |
 | Delete network (for each network type)                |      |      | OK | OK | OK |
 | Filter network view             |      |      | OK | OK | OK |
-|       **Storage Tab**      |
+| **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page          |    |    | OK |    |    |
 | Create DIR pool         |    |    | OK |    | OK |
 | Create NFS pool         |    |    | OK |    |    |
@@ -69,7 +69,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Wipe storage volume (for each pool type)          |    |    | OK |    |    |
 | Delete storage volume (for each pool type)        |    |    | OK |    |    |
 | Perform action in multiple storage volumes        |    |    | OK |    |    |
-|       **Templates Tab**        |
+| **Templates Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        |    |    | OK |    |    |
 | View templates in List view           |    |    | OK |    |    |
 | View templates in Gallery view        |    |    | OK |    |    |
@@ -86,7 +86,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Update template (all fields)          |    |    | OK |    |    |
 | Clone template                        |    |    | OK |    |    |
 | Delete template                       |    |    | OK |    |    |
-|       **Guests Tab**       |
+| **Guests Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               |    |    | OK |    |    |
 | View guests in List view                     |    |    | OK |    |    |
 | View guests in Gallery view                  |    |    | OK |    |    |
