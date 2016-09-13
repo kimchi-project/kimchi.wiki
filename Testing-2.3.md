@@ -20,14 +20,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       |      |      | OK | OK | OK |
 | make                          |      |      | OK | OK | OK |
 | make check                    |      |      |    | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
-| make rpm / make deb           |      |      | OK |           | OK |
-| rpm / deb install             |      |      | OK |           | OK |
-| rpm / deb uninstall           |      |      | OK |           | OK |
-| autogen from dist tarball     |      |      |    |           | OK |
-| make from dist tarball        |      |      |    |           | OK |
-| make check from dist tarball  |      |      |    |           | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
-| make rpm from dist tarball    |      |      |    |           | OK |
-| service wokd start            |      |      | OK |           | OK |
+| make rpm / make deb           |      |      | OK | OK | OK |
+| rpm / deb install             |      |      | OK | OK | OK |
+| rpm / deb uninstall           |      |      | OK | OK | OK |
+| autogen from dist tarball     |      |      |    | OK | OK |
+| make from dist tarball        |      |      |    | OK | OK |
+| make check from dist tarball  |      |      |    | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
+| make rpm from dist tarball    |      |      |    | OK | OK |
+| service wokd start            |      |      | OK | OK | OK |
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |              |           |    |
 |       **Network Tab**       |
