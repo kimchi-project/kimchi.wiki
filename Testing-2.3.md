@@ -44,31 +44,31 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete network (for each network type)                |      |      | OK | OK | OK |
 | Filter network view             |      |      | OK | OK | OK |
 |       **Storage Tab**      |
-| View help page     |      |      |              |           |    |
-| Create DIR pool         |            |            |            |            | OK |
-| Create NFS pool         |            |            |            |            |    |
-| Create logical pool     |            |            |            |            | OK |
-| Create iSCSI pool       |            |            |            |            |    |
-| Create SCSI FC pool     |            |            |            |            |    |
-| Extend a logical pool                         |            |            |            |            |    |
-| Deactivate/Activate pool (for each pool type) |            |            |            |            | [#1009](https://github.com/kimchi-project/kimchi/issues/1009) |
-| Filter storage pool view      |            |            |            |            |    |
-| List storage volumes - List view (for each pool type)       |            |            |      |            |    |
-| List storage volumes - Gallery view (for each pool type)       |            |       |       |            |    |
-| Filter storage volumes in both view mode     |            |            |            |            |    |
-| Delete pool (for each pool type)                 |            |            |            |            |    |
-| Add new volume (remote URL) to DIR pool       |            |            |            |            |    |
-| Add new volume (upload file) to DIR pool       |            |            |            |            |    |
-| Add new volume (remote URL) to NFS pool       |            |            |            |            |    |
-| Add new volume (upload file) to NFS pool       |            |            |            |            |    |
-| Add new volume (remote URL) to logical  pool       |            |            |            |            |    |
-| Add new volume (upload file) to logical pool       |            |            |            |            |    |
-| Increase storage volume size (for each pool type)       |            |            |            |            |    |
-| Reduce storage volume size (for each pool type)       |            |            |            |            |    |
-| Clone storage volume (for each pool type)       |            |            |            |            |    |
-| Wipe storage volume (for each pool type)       |            |            |            |            |    |
-| Delete storage volume (for each pool type)       |            |            |            |            |    |
-| Perform action in multiple storage volumes       |            |            |            |               | |
+| View help page          |    |    | OK |    |    |
+| Create DIR pool         |    |    | OK |    | OK |
+| Create NFS pool         |    |    | OK |    |    |
+| Create logical pool     |    |    | OK |    | OK |
+| Create iSCSI pool       |    |    | N/A |    |    |
+| Create SCSI FC pool     |    |    | N/A |    |    |
+| Extend a logical pool   |    |    | OK |    |    |
+| Deactivate/Activate pool (for each pool type) |    |    | OK |    | [#1009] (https://github.com/kimchi-project/kimchi/issues/1009)|
+| Filter storage pool view                      |    |    | OK |    |    |
+| List storage volumes - List view (for each pool type)    |    |    | OK |    |    |
+| List storage volumes - Gallery view (for each pool type) |    |    | OK |    |    |
+| Filter storage volumes in both view mode          |    |    | OK |    |    |
+| Delete pool (for each pool type)                  |    |    | OK |    |    |
+| Add new volume (remote URL) to DIR pool           |    |    | OK |    |    |
+| Add new volume (upload file) to DIR pool          |    |    | OK |    |    |
+| Add new volume (remote URL) to NFS pool           |    |    | OK |    |    |
+| Add new volume (upload file) to NFS pool          |    |    | OK |    |    |
+| Add new volume (remote URL) to logical  pool      |    |    | OK |    |    |
+| Add new volume (upload file) to logical pool      |    |    | OK |    |    |
+| Increase storage volume size (for each pool type) |    |    | OK |    |    |
+| Reduce storage volume size (for each pool type)   |    |    | OK |    |    |
+| Clone storage volume (for each pool type)         |    |    | OK |    |    |
+| Wipe storage volume (for each pool type)          |    |    | OK |    |    |
+| Delete storage volume (for each pool type)        |    |    | OK |    |    |
+| Perform action in multiple storage volumes        |    |    | OK |    |    |
 |       **Templates Tab**        |
 | View help page     |      |      |              |           |    |
 | View templates in List view   |            |      |              |           |    |
