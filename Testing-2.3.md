@@ -50,7 +50,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create logical pool     |    |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
 | Create iSCSI pool       |    |    | N/A | N/A | OK |
 | Create SCSI FC pool     |    |    | N/A | N/A | N/A |
-| Extend a logical pool   |    |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) |    |
+| Extend a logical pool   |    |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | [#521](https://github.com/kimchi-project/kimchi/issues/521) |
 | Deactivate/Activate pool (for each pool type) |    |    | OK | OK | OK |
 | Filter storage pool view                      |    |    | OK | OK | OK |
 | List storage volumes - List view (for each pool type)    |    |  | OK | OK |    |
