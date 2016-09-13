@@ -70,22 +70,22 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete storage volume (for each pool type)        |    |    | OK |    |    |
 | Perform action in multiple storage volumes        |    |    | OK |    |    |
 |       **Templates Tab**        |
-| View help page     |      |      |              |           |    |
-| View templates in List view   |            |      |              |           |    |
-| View templates in Gallery view   |            |      |              |           |    |
-| Filter templates in both view mode   |            |      |              |           |    |
-| Sort templates in both view mode   |            |      |              |           |    |
-| Create Template from local ISO   |            |      |              |           |    |
-| Create Template from local img   |            |      |              |           |    |
-| Create Template from remote URL  | (disabled) |      |              |           |    |
-| Create netboot Template |  |      |              |           |    |
-| Shallow scan choose file      |            |      |              |           |    |
-| Shallow scan choose link      |            |      |              |           |    |
-| Deep scan                     |            |      |              |           |    |
-| Filter ISO/IMG when creating Template|            |      |              |           |    |
-| Update template (all fields)  |            |      |              |           |    |
-| Clone template                |            |      |              |           |    |
-| Delete template               |            |      |              |           |    |
+| View help page                        |    |    | OK |    |    |
+| View templates in List view           |    |    | OK |    |    |
+| View templates in Gallery view        |    |    | OK |    |    |
+| Filter templates in both view mode    |    |    | OK |    |    |
+| Sort templates in both view mode      |    |    | OK |    |    |
+| Create Template from local ISO        |    |    | OK |    |    |
+| Create Template from local img        |    |    |    |    |    |
+| Create Template from remote URL       | (disabled) |    | OK |    |    |
+| Create netboot Template               |    |    | OK |    |    |
+| Shallow scan choose file              |    |    |    |    |    |
+| Shallow scan choose link              |    |    |    |    |    |
+| Deep scan                             |    |    | OK |    |    |
+| Filter ISO/IMG when creating Template |    |    | OK |    |    |
+| Update template (all fields)          |    |    | OK |    |    |
+| Clone template                        |    |    | OK |    |    |
+| Delete template                       |    |    | OK |    |    |
 |       **Guests Tab**       |
 | View help page     |      |      |              |           |    |
 | View guests in List view   |            |      |              |           |    |
