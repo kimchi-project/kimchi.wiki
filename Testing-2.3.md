@@ -40,7 +40,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new bridged network      |      |      | N/A | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
 | Create new VLAN bridged network     |      |      | N/A | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
 | Deactivate/Activate network (for each network type)   |      |      | OK | OK | OK |
-| Edit network (for each network type)                  |      |      | OK | OK |    |
+| Edit network (for each network type)                  |      |      | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) |
 | Delete network (for each network type)                |      |      | OK | OK | OK |
 | Filter network view             |      |      | OK | OK | OK |
 |       **Storage Tab**      |
