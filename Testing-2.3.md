@@ -53,9 +53,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Extend a logical pool   |    |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | [#521](https://github.com/kimchi-project/kimchi/issues/521) |
 | Deactivate/Activate pool (for each pool type) |    |    | OK | OK | OK |
 | Filter storage pool view                      |    |    | OK | OK | OK |
-| List storage volumes - List view (for each pool type)    |    |  | OK | OK |    |
-| List storage volumes - Gallery view (for each pool type) |    |    | OK | OK |    |
-| Filter storage volumes in both view mode          |    |    | OK | OK |    |
+| List storage volumes - List view (for each pool type)    |    |  | OK | OK | OK |
+| List storage volumes - Gallery view (for each pool type) |    |    | OK | OK | OK |
+| Filter storage volumes in both view mode          |    |    | OK | OK | OK |
 | Delete pool (for each pool type)                  |    |    | OK | OK | OK |
 | Add new volume (remote URL) to DIR pool           |    |    | OK |    |    |
 | Add new volume (upload file) to DIR pool          |    |    | OK |    |    |
