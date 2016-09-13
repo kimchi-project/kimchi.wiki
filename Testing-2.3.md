@@ -45,13 +45,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | Filter network view             |      |      | OK | OK | OK |
 |       **Storage Tab**      |
 | View help page     |      |      |              |           |    |
-| Create DIR pool         |            |            |            |            |    |
+| Create DIR pool         |            |            |            |            | OK |
 | Create NFS pool         |            |            |            |            |    |
-| Create logical pool     |            |            |            |            |    |
+| Create logical pool     |            |            |            |            | OK |
 | Create iSCSI pool       |            |            |            |            |    |
 | Create SCSI FC pool     |            |            |            |            |    |
-| Extend a logical pool         |            |            |            |            |    |
-| Deactivate/Activate pool (for each pool type)      |            |            |            |            |    |
+| Extend a logical pool                         |            |            |            |            |    |
+| Deactivate/Activate pool (for each pool type) |            |            |            |            | [#1009](https://github.com/kimchi-project/kimchi/issues/1009) |
 | Filter storage pool view      |            |            |            |            |    |
 | List storage volumes - List view (for each pool type)       |            |            |      |            |    |
 | List storage volumes - Gallery view (for each pool type)       |            |       |       |            |    |
