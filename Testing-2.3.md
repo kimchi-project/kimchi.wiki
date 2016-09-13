@@ -17,9 +17,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:-----:|
 |         **Build/Install**         |
-| autogen                       |      |      | OK |           | OK |
-| make                          |      |      | OK |           | OK |
-| make check                    |      |      |    |           | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
+| autogen                       |      |      | OK | OK | OK |
+| make                          |      |      | OK | OK | OK |
+| make check                    |      |      |    | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
 | make rpm / make deb           |      |      | OK |           | OK |
 | rpm / deb install             |      |      | OK |           | OK |
 | rpm / deb uninstall           |      |      | OK |           | OK |
