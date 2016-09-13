@@ -87,27 +87,26 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template                        |    |    | OK |    |    |
 | Delete template                       |    |    | OK |    |    |
 |       **Guests Tab**       |
-| View help page     |      |      |              |           |    |
-| View guests in List view   |            |      |              |           |    |
-| View guests in Gallery view   |            |      |              |           |    |
-| Filter guests in both view mode   |            |      |              |           |    |
-| Sort guests in both view mode   |            |      |              |           |    |
-| Create VM based on local ISO       |      |      |              |           |    |
-| Create VM based on local IMG       |      |      |              |           |    |
-| Create VM based on remote ISO      | ---- |      |              |           |    |
-| Create VM based on netboot Template|      |      |              |           |    |
-| Start VM (for each template type)  |      |      |              |           |    |
-| Stop VM                            |      |      |              |           |    |
-| Delete VM                          |      |      |              |           |    |
-| Restart VM                         |      |      |              |           |    |
-| Clone VM (for each template type)  |      |      |              |           |    |
-| Pause/Resume VM                    |      |      |              |           |    |
-| Old/Live Migrate VM (for each template type)|      |      |              |           |    |
-| Screenshot (Gallery view)          |      |      |              |           |    |
-| VNC / Spice / Serial Console       |      |      |              |           |    |
-| Processors utilization stats       |      |      |              |           |    |
-| Memory utilization stats           |      |      |              |           |    |
-| Storage IO stats                   |      |      |              |           |    |
-| Disk IO stats                      |      |      |              |           |    |
-| Edit running VM (all fields)       |      |      |              |           |    |
-| Edit powered off VM (all fields)   |      |      |              |           |    |
+| View help page                               |    |    | OK |    |    |
+| View guests in List view                     |    |    | OK |    |    |
+| View guests in Gallery view                  |    |    | OK |    |    |
+| Filter guests in both view mode              |    |    | OK |    |    |
+| Create VM based on local ISO                 |    |    | OK |    |    |
+| Create VM based on local IMG                 |    |    |    |    |    |
+| Create VM based on remote ISO                | (disabled) |    | OK |    |    |
+| Create VM based on netboot Template          |    |    | OK |    |    |
+| Start VM (for each template type)            |    |    | OK |    |    |
+| Stop VM                                      |    |    | OK |    |    |
+| Delete VM                                    |    |    | OK |    |    |
+| Restart VM                                   |    |    | OK |    |    |
+| Clone VM (for each template type)            |    |    |    |    |    |
+| Pause/Resume VM                              |    |    | OK |    |    |
+| Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |    |    |
+| Screenshot (Gallery view)                    |    |    | OK |    |    |
+| VNC / Spice / Serial Console                 |    |    | OK |    |    |
+| Processors utilization stats                 |    |    | OK |    |    |
+| Memory utilization stats                     |    |    | OK |    |    |
+| Storage IO stats                             |    |    | OK |    |    |
+| Disk IO stats                                |    |    | OK |    |    |
+| Edit running VM (all fields)                 |    |    | OK |    |    |
+| Edit powered off VM (all fields)             |    |    | OK |    |    |
