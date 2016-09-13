@@ -51,12 +51,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create iSCSI pool       |    |    | N/A | N/A | OK |
 | Create SCSI FC pool     |    |    | N/A | N/A | N/A |
 | Extend a logical pool   |    |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) |    |
-| Deactivate/Activate pool (for each pool type) |    |    | OK |    | OK |
-| Filter storage pool view                      |    |    | OK |    | OK |
-| List storage volumes - List view (for each pool type)    |    |    | OK |    |    |
-| List storage volumes - Gallery view (for each pool type) |    |    | OK |    |    |
-| Filter storage volumes in both view mode          |    |    | OK |    |    |
-| Delete pool (for each pool type)                  |    |    | OK |    | OK |
+| Deactivate/Activate pool (for each pool type) |    |    | OK | OK | OK |
+| Filter storage pool view                      |    |    | OK | OK | OK |
+| List storage volumes - List view (for each pool type)    |    |  | OK | OK |    |
+| List storage volumes - Gallery view (for each pool type) |    |    | OK | OK |    |
+| Filter storage volumes in both view mode          |    |    | OK | OK |    |
+| Delete pool (for each pool type)                  |    |    | OK | OK | OK |
 | Add new volume (remote URL) to DIR pool           |    |    | OK |    |    |
 | Add new volume (upload file) to DIR pool          |    |    | OK |    |    |
 | Add new volume (remote URL) to NFS pool           |    |    | OK |    |    |
