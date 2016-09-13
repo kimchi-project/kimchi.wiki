@@ -31,18 +31,18 @@ Please, make sure to test on different browsers and also on mobile ones
 |       **Peers**         |
 | Discover Kimchi peers         |      |      |              |           |    |
 |       **Network Tab**       |
-| View help page                  |      |      | OK |           |    |
-| Create new isolated network     |      |      | OK |           |    |
-| Create new NAT network          |      |      | OK |           |    |
-| Create new macvtap network      |      |      | OK |           |    |
-| Create new passthrough network  |      |      | N/A |           |    |
-| Create new VEPA network         |      |      | N/A |           |    |
-| Create new bridged network      |      |      | N/A |           |    |
-| Create new VLAN bridged network     |      |      | N/A |           |    |
-| Deactivate/Activate network (for each network type)   |      |      | OK |           |    |
-| Edit network (for each network type)                  |      |      | OK |           |    |
-| Delete network (for each network type)                |      |      | OK |           |    |
-| Filter network view             |      |      | OK |           |    |
+| View help page                  |      |      | OK | OK |    |
+| Create new isolated network     |      |      | OK | OK |    |
+| Create new NAT network          |      |      | OK | OK |    |
+| Create new macvtap network      |      |      | OK | OK |    |
+| Create new passthrough network  |      |      | N/A | OK |    |
+| Create new VEPA network         |      |      | N/A | OK |    |
+| Create new bridged network      |      |      | N/A | OK |    |
+| Create new VLAN bridged network     |      |      | N/A | OK |    |
+| Deactivate/Activate network (for each network type)   |      |      | OK | OK |    |
+| Edit network (for each network type)                  |      |      | OK | OK |    |
+| Delete network (for each network type)                |      |      | OK | OK |    |
+| Filter network view             |      |      | OK | OK |    |
 |       **Storage Tab**      |
 | View help page     |      |      |              |           |    |
 | Create DIR pool         |            |            |            |            |    |
