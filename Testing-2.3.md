@@ -75,17 +75,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | View templates in Gallery view        |    |    | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
 | Filter templates in both view mode    |    |    | OK | OK | OK |
 | Sort templates in both view mode      |    |    | OK | OK | OK |
-| Create Template from local ISO        |    |    | OK |    | OK |
-| Create Template from local img        |    |    |    |    | OK |
-| Create Template from remote URL       | (disabled) | OK | OK |    | OK |
-| Create netboot Template               |    |    | OK |    | OK |
-| Shallow scan choose file              |    |    |    |    | OK |
-| Shallow scan choose link              |    |    |    |    | OK |
-| Deep scan                             |    |    | OK |    | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
-| Filter ISO/IMG when creating Template |    |    | OK |    | OK |
-| Update template (all fields)          |    |    | OK |    | OK |
-| Clone template                        |    |    | OK |    | OK |
-| Delete template                       |    |    | OK |    | OK |
+| Create Template from local ISO        |    |    | OK | OK | OK |
+| Create Template from local img        |    |    |    | OK | OK |
+| Create Template from remote URL       | (disabled) | OK | OK | OK | OK |
+| Create netboot Template               |    |    | OK | OK | OK |
+| Shallow scan choose file              |    |    |    | OK | OK |
+| Shallow scan choose link              |    |    |    | OK | OK |
+| Deep scan                             |    |    | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
+| Filter ISO/IMG when creating Template |    |    | OK | OK | OK |
+| Update template (all fields)          |    |    | OK | OK | OK |
+| Clone template                        |    |    | OK | OK | OK |
+| Delete template                       |    |    | OK | OK | OK |
 | **Guests Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               |    |    | OK |    | OK |
 | View guests in List view                     |    |    | OK |    | OK |
