@@ -56,7 +56,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | List storage volumes - List view (for each pool type)    |    |  | OK | OK | OK |
 | List storage volumes - Gallery view (for each pool type) |    |    | OK | OK | OK |
 | Filter storage volumes in both view mode          |    |    | OK | OK | OK |
-| Delete pool (for each pool type)                  |    |    | OK | OK | OK |
+| Delete pool (for each pool type)                  | [#695](https://github.com/kimchi-project/kimchi/issues/695) |    | OK | OK | OK |
 | Add new volume (remote URL) to DIR pool           |    |    | OK | OK | OK |
 | Add new volume (upload file) to DIR pool          |    |    | OK | OK | OK |
 | Add new volume (remote URL) to NFS pool           |    |    | OK | OK | OK |
