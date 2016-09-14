@@ -83,7 +83,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Shallow scan choose link              |    |    |    |    | OK |
 | Deep scan                             |    |    | OK |    | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
 | Filter ISO/IMG when creating Template |    |    | OK |    | OK |
-| Update template (all fields)          |    |    | OK |    |    |
+| Update template (all fields)          |    |    | OK |    | OK |
 | Clone template                        |    |    | OK |    | OK |
 | Delete template                       |    |    | OK |    | OK |
 | **Guests Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
