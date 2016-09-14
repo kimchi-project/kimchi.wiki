@@ -108,5 +108,5 @@ Please, make sure to test on different browsers and also on mobile ones
 | Memory utilization stats                     |    |    | OK |    | OK |
 | Storage IO stats                             |    |    | OK |    | OK |
 | Disk IO stats                                |    |    | OK |    | OK |
-| Edit running VM (all fields)                 |    |    | OK |    | []() |
+| Edit running VM (all fields)                 |    |    | OK |    | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) |
 | Edit powered off VM (all fields)             |    |    | OK |    | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) |
