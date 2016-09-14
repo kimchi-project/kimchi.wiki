@@ -61,8 +61,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Add new volume (upload file) to DIR pool          |    |    | OK |    | OK |
 | Add new volume (remote URL) to NFS pool           |    |    | OK |    | OK |
 | Add new volume (upload file) to NFS pool          |    |    | OK |    | OK |
-| Add new volume (remote URL) to logical  pool      |    |    | OK |    |    |
-| Add new volume (upload file) to logical pool      |    |    | OK |    |    |
+| Add new volume (remote URL) to logical  pool      |    |    | OK |    | OK |
+| Add new volume (upload file) to logical pool      |    |    | OK |    | [#1007](https://github.com/kimchi-project/kimchi/issues/1017) |
 | Increase storage volume size (for each pool type) |    |    | OK |    | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) |
 | Reduce storage volume size (for each pool type)   |    |    | OK |    | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) |
 | Clone storage volume (for each pool type)         |    |    | OK |    |    |
