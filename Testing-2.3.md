@@ -42,10 +42,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Deactivate/Activate network (for each network type)   | OK |      | OK | OK | OK |
 | Edit network (for each network type)                  | [#1008](https://github.com/kimchi-project/kimchi/issues/1008) [#1030](https://github.com/kimchi-project/kimchi/issues/1030) [#1033](https://github.com/kimchi-project/kimchi/issues/1033) |      | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) [#1008](https://github.com/kimchi-project/kimchi/issues/1008) |
 | Delete network (for each network type)  | [#1030](https://github.com/kimchi-project/kimchi/issues/1030) |      | OK | OK | OK |
-| Filter network view             |      |      | OK | OK | OK |
+| Filter network view             | OK |      | OK | OK | OK |
 | **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page          |    |    | OK | OK | OK |
-| Create DIR pool         |    |    | OK | OK | OK |
+| View help page          | OK |    | OK | OK | OK |
+| Create DIR pool         | OK |    | OK | OK | OK |
 | Create NFS pool         |    |    | OK | OK | OK |
 | Create logical pool     |    |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
 | Create iSCSI pool       |    |    | N/A | N/A | OK |
