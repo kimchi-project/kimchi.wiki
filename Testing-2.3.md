@@ -98,9 +98,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Start VM (for each template type)            |    |    | OK |    | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
 | Stop VM                                      |    |    | OK |    | OK |
 | Delete VM                                    |    |    | OK |    | OK |
-| Restart VM                                   |    |    | OK |    |    |
+| Restart VM                                   |    |    | OK |    | OK |
 | Clone VM (for each template type)            |    |    |    |    | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
-| Pause/Resume VM                              |    |    | OK |    |    |
+| Pause/Resume VM                              |    |    | OK |    | OK |
 | Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |    |    |
 | Screenshot (Gallery view)                    |    |    | OK |    | OK |
 | VNC / Spice / Serial Console                 |    |    | OK |    | OK |
