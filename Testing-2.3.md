@@ -35,10 +35,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new isolated network     | OK | OK | OK | OK | OK |
 | Create new NAT network          | OK | OK | OK | OK | OK |
 | Create new macvtap network      | OK | OK | OK | OK | OK |
-| Create new passthrough network  | OK |      | OK | OK | OK |
-| Create new VEPA network         | OK |      | OK | OK | OK |
-| Create new bridged network      | OK |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
-| Create new VLAN bridged network | OK |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
+| Create new passthrough network  | OK | OK *1 | OK | OK | OK |
+| Create new VEPA network         | OK | OK *1 | OK | OK | OK |
+| Create new bridged network      | OK | OK *1 | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
+| Create new VLAN bridged network | OK | OK | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
 | Deactivate/Activate network (for each network type)   | OK |      | OK | OK | OK |
 | Edit network (for each network type)                  | [#1008](https://github.com/kimchi-project/kimchi/issues/1008) [#1030](https://github.com/kimchi-project/kimchi/issues/1030) [#1033](https://github.com/kimchi-project/kimchi/issues/1033) |      | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) [#1008](https://github.com/kimchi-project/kimchi/issues/1008) |
 | Delete network (for each network type)  | [#1030](https://github.com/kimchi-project/kimchi/issues/1030) |      | OK | OK | OK |
@@ -110,3 +110,5 @@ Please, make sure to test on different browsers and also on mobile ones
 | Disk IO stats                                |    |    | OK | OK | OK |
 | Edit running VM (all fields)                 |    |    | OK | OK | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) |
 | Edit powered off VM (all fields)             |    |    | OK | OK | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) |
+
+*1: [Safari issue #1037](https://github.com/kimchi-project/kimchi/issues/1037) |
