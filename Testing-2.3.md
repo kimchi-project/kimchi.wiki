@@ -36,10 +36,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new NAT network          | OK |      | OK | OK | OK |
 | Create new macvtap network      | OK |      | OK | OK | OK |
 | Create new passthrough network  | OK |      | OK | OK | OK |
-| Create new VEPA network         |    |      | OK | OK | OK |
+| Create new VEPA network         | OK |      | OK | OK | OK |
 | Create new bridged network      | OK |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
-| Create new VLAN bridged network |    |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
-| Deactivate/Activate network (for each network type)   |    |      | OK | OK | OK |
+| Create new VLAN bridged network | OK |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
+| Deactivate/Activate network (for each network type)   | OK |      | OK | OK | OK |
 | Edit network (for each network type)                  | [#1008](https://github.com/kimchi-project/kimchi/issues/1008) [#1030](https://github.com/kimchi-project/kimchi/issues/1030) [#1033](https://github.com/kimchi-project/kimchi/issues/1033) |      | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) [#1008](https://github.com/kimchi-project/kimchi/issues/1008) |
 | Delete network (for each network type)  | [#1030](https://github.com/kimchi-project/kimchi/issues/1030) |      | OK | OK | OK |
 | Filter network view             |      |      | OK | OK | OK |
