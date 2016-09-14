@@ -31,10 +31,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | **Peers** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Discover Kimchi peers         |      |      | [#1032] (https://github.com/kimchi-project/kimchi/issues/1032) |    |    |
 | **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page                  | OK |      | OK | OK | OK |
-| Create new isolated network     | OK |      | OK | OK | OK |
-| Create new NAT network          | OK |      | OK | OK | OK |
-| Create new macvtap network      | OK |      | OK | OK | OK |
+| View help page                  | OK | OK  OK | OK | OK |
+| Create new isolated network     | OK | OK | OK | OK | OK |
+| Create new NAT network          | OK | OK | OK | OK | OK |
+| Create new macvtap network      | OK | OK | OK | OK | OK |
 | Create new passthrough network  | OK |      | OK | OK | OK |
 | Create new VEPA network         | OK |      | OK | OK | OK |
 | Create new bridged network      | OK |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
