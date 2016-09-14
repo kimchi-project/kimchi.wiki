@@ -25,7 +25,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | rpm / deb uninstall           |    |      | OK | OK | OK |
 | autogen from dist tarball     | OK |      |    | OK | OK |
 | make from dist tarball        | OK |      |    | OK | OK |
-| make check from dist tarball  | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) [Wok #168](https://github.com/kimchi-project/wok/issues/168) |      |    | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
+| make check from dist tarball  | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) [Wok #168](https://github.com/kimchi-project/wok/issues/168) |      |    | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
 | make rpm from dist tarball    | OK |      |    | OK | OK |
 | service wokd start            | [#1023](https://github.com/kimchi-project/kimchi/issues/1023) |      | OK | OK | OK |
 | **Peers** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
