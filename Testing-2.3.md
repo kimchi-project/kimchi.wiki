@@ -70,9 +70,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete storage volume (for each pool type)        |    |    | OK | OK | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Perform action in multiple storage volumes        |    |    | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
 | **Templates Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page                        |    |    | OK |    | OK |
-| View templates in List view           |    |    | OK |    | OK |
-| View templates in Gallery view        |    |    | OK |    | OK |
+| View help page                        |    |    | OK | OK | OK |
+| View templates in List view           |    |    | OK | OK | OK |
+| View templates in Gallery view        |    |    | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
 | Filter templates in both view mode    |    |    | OK |    | OK |
 | Sort templates in both view mode      |    |    | OK |    | OK |
 | Create Template from local ISO        |    |    | OK |    | OK |
