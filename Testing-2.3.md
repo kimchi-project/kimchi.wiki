@@ -95,7 +95,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create VM based on local IMG                 |    |    |    |    | OK |
 | Create VM based on remote ISO                | (disabled) |    | OK |    | OK |
 | Create VM based on netboot Template          |    |    | OK |    | OK |
-| Start VM (for each template type)            |    |    | OK |    | OK |
+| Start VM (for each template type)            |    |    | OK |    | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
 | Stop VM                                      |    |    | OK |    |    |
 | Delete VM                                    |    |    | OK |    |    |
 | Restart VM                                   |    |    | OK |    |    |
