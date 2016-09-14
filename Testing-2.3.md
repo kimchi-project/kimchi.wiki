@@ -73,11 +73,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | View help page                        |    |    | OK | OK | OK |
 | View templates in List view           |    |    | OK | OK | OK |
 | View templates in Gallery view        |    |    | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
-| Filter templates in both view mode    |    |    | OK |    | OK |
-| Sort templates in both view mode      |    |    | OK |    | OK |
+| Filter templates in both view mode    |    |    | OK | OK | OK |
+| Sort templates in both view mode      |    |    | OK | OK | OK |
 | Create Template from local ISO        |    |    | OK |    | OK |
 | Create Template from local img        |    |    |    |    | OK |
-| Create Template from remote URL       | (disabled) |    | OK |    | OK |
+| Create Template from remote URL       | (disabled) | OK | OK |    | OK |
 | Create netboot Template               |    |    | OK |    | OK |
 | Shallow scan choose file              |    |    |    |    | OK |
 | Shallow scan choose link              |    |    |    |    | OK |
