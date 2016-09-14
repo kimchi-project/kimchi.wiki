@@ -101,7 +101,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Restart VM                                   |    |    | OK |    | OK |
 | Clone VM (for each template type)            |    |    |    |    | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
 | Pause/Resume VM                              |    |    | OK |    | OK |
-| Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |    |    |
+| Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |
 | Screenshot (Gallery view)                    |    |    | OK |    | OK |
 | VNC / Spice / Serial Console                 |    |    | OK |    | OK |
 | Processors utilization stats                 |    |    | OK |    | OK |
