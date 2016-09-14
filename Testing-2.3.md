@@ -63,11 +63,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Add new volume (upload file) to NFS pool          |    |    | OK |    | OK |
 | Add new volume (remote URL) to logical  pool      |    |    | OK |    | OK |
 | Add new volume (upload file) to logical pool      |    |    | OK |    | [#1007](https://github.com/kimchi-project/kimchi/issues/1017) |
-| Increase storage volume size (for each pool type) |    |    | OK |    | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) |
-| Reduce storage volume size (for each pool type)   |    |    | OK |    | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) |
-| Clone storage volume (for each pool type)         |    |    | OK |    | OK |
+| Increase storage volume size (for each pool type) |    |    | OK |    | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
+| Reduce storage volume size (for each pool type)   |    |    | OK |    | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
+| Clone storage volume (for each pool type)         |    |    | OK |    | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Wipe storage volume (for each pool type)          |    |    | OK |    | OK |
-| Delete storage volume (for each pool type)        |    |    | OK |    | OK |
+| Delete storage volume (for each pool type)        |    |    | OK |    | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Perform action in multiple storage volumes        |    |    | OK |    | OK |
 | **Templates Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        |    |    | OK |    |    |
