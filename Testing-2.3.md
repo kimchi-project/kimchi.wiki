@@ -68,7 +68,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone storage volume (for each pool type)         |    |    | OK |    | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Wipe storage volume (for each pool type)          |    |    | OK |    | OK |
 | Delete storage volume (for each pool type)        |    |    | OK |    | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
-| Perform action in multiple storage volumes        |    |    | OK |    | OK |
+| Perform action in multiple storage volumes        |    |    | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
 | **Templates Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        |    |    | OK |    | OK |
 | View templates in List view           |    |    | OK |    | OK |
