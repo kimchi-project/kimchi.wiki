@@ -59,10 +59,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete pool (for each pool type)                  | [#695](https://github.com/kimchi-project/kimchi/issues/695) |    | OK | OK | OK |
 | Add new volume (remote URL) to DIR pool           |    |    | OK | OK | OK |
 | Add new volume (upload file) to DIR pool          |    |    | OK | OK | OK |
-| Add new volume (remote URL) to NFS pool           |    |    | OK | OK | OK |
-| Add new volume (upload file) to NFS pool          |    |    | OK | OK | OK |
+| Add new volume (remote URL) to NFS pool           | [#1035](https://github.com/kimchi-project/kimchi/issues/1035) |    | OK | OK | OK |
+| Add new volume (upload file) to NFS pool          | [#1035](https://github.com/kimchi-project/kimchi/issues/1035) |    | OK | OK | OK |
 | Add new volume (remote URL) to logical  pool      |    |    | OK | OK | OK |
-| Add new volume (upload file) to logical pool      |    |    | OK | OK | [#1007](https://github.com/kimchi-project/kimchi/issues/1017) |
+| Add new volume (upload file) to logical pool      | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) |    | OK | OK | [#1017](https://github.com/kimchi-project/kimchi/issues/1017) |
 | Increase storage volume size (for each pool type) |    |    | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Reduce storage volume size (for each pool type)   |    |    | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Clone storage volume (for each pool type)         |    |    | OK | OK | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
