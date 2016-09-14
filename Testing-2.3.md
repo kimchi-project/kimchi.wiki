@@ -87,26 +87,26 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template                        |    |    | OK | OK | OK |
 | Delete template                       |    |    | OK | OK | OK |
 | **Guests Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page                               |    |    | OK |    | OK |
-| View guests in List view                     |    |    | OK |    | OK |
-| View guests in Gallery view                  |    |    | OK |    | OK |
-| Filter guests in both view mode              |    |    | OK |    | OK |
-| Create VM based on local ISO                 |    |    | OK |    | OK |
-| Create VM based on local IMG                 |    |    |    |    | OK |
-| Create VM based on remote ISO                | (disabled) |    | OK |    | OK |
-| Create VM based on netboot Template          |    |    | OK |    | OK |
-| Start VM (for each template type)            |    |    | OK |    | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
-| Stop VM                                      |    |    | OK |    | OK |
-| Delete VM                                    |    |    | OK |    | OK |
-| Restart VM                                   |    |    | OK |    | OK |
-| Clone VM (for each template type)            |    |    |    |    | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
-| Pause/Resume VM                              |    |    | OK |    | OK |
-| Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |
-| Screenshot (Gallery view)                    |    |    | OK |    | OK |
-| VNC / Spice / Serial Console                 |    |    | OK |    | OK |
-| Processors utilization stats                 |    |    | OK |    | OK |
-| Memory utilization stats                     |    |    | OK |    | OK |
-| Storage IO stats                             |    |    | OK |    | OK |
-| Disk IO stats                                |    |    | OK |    | OK |
-| Edit running VM (all fields)                 |    |    | OK |    | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) |
-| Edit powered off VM (all fields)             |    |    | OK |    | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) |
+| View help page                               |    |    | OK | OK | OK |
+| View guests in List view                     |    |    | OK | OK | OK |
+| View guests in Gallery view                  |    |    | OK | OK | OK |
+| Filter guests in both view mode              |    |    | OK | OK | OK |
+| Create VM based on local ISO                 |    |    | OK | OK | OK |
+| Create VM based on local IMG                 |    |    |    | OK | OK |
+| Create VM based on remote ISO                | (disabled) |    | OK | OK | OK |
+| Create VM based on netboot Template          |    |    | OK | OK | OK |
+| Start VM (for each template type)            |    |    | OK | OK | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
+| Stop VM                                      |    |    | OK | OK | OK |
+| Delete VM                                    |    |    | OK | OK | OK |
+| Restart VM                                   |    |    | OK | OK | OK |
+| Clone VM (for each template type)            |    |    |    | OK | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
+| Pause/Resume VM                              |    |    | OK | OK | OK |
+| Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |
+| Screenshot (Gallery view)                    |    |    | OK | OK | OK |
+| VNC / Spice / Serial Console                 |    |    | OK | OK | OK |
+| Processors utilization stats                 |    |    | OK | OK | OK |
+| Memory utilization stats                     |    |    | OK | OK | OK |
+| Storage IO stats                             |    |    | OK | OK | OK |
+| Disk IO stats                                |    |    | OK | OK | OK |
+| Edit running VM (all fields)                 |    |    | OK | OK | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) |
+| Edit powered off VM (all fields)             |    |    | OK | OK | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) |
