@@ -109,4 +109,4 @@ Please, make sure to test on different browsers and also on mobile ones
 | Storage IO stats                             |    |    | OK |    | OK |
 | Disk IO stats                                |    |    | OK |    | OK |
 | Edit running VM (all fields)                 |    |    | OK |    | []() |
-| Edit powered off VM (all fields)             |    |    | OK |    | [#1026](https://github.com/kimchi-project/kimchi/issues/1026 |
+| Edit powered off VM (all fields)             |    |    | OK |    | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) |
