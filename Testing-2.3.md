@@ -35,10 +35,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new isolated network     |      |      | OK | OK | OK |
 | Create new NAT network          |      |      | OK | OK | OK |
 | Create new macvtap network      |      |      | OK | OK | OK |
-| Create new passthrough network  |      |      | N/A | OK | OK |
-| Create new VEPA network         |      |      | N/A | OK | OK |
-| Create new bridged network      |      |      | N/A | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
-| Create new VLAN bridged network     |      |      | N/A | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
+| Create new passthrough network  |      |      | OK | OK | OK |
+| Create new VEPA network         |      |      | OK | OK | OK |
+| Create new bridged network      |      |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
+| Create new VLAN bridged network     |      |      | OK | OK | [#650](https://github.com/kimchi-project/kimchi/issues/650) [#858](https://github.com/kimchi-project/kimchi/issues/858) |
 | Deactivate/Activate network (for each network type)   |      |      | OK | OK | OK |
 | Edit network (for each network type)                  |      |      | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) [#1008](https://github.com/kimchi-project/kimchi/issues/1008) |
 | Delete network (for each network type)                |      |      | OK | OK | OK |
@@ -76,11 +76,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Filter templates in both view mode    |    |    | OK | OK | OK |
 | Sort templates in both view mode      |    |    | OK | OK | OK |
 | Create Template from local ISO        |    |    | OK | OK | OK |
-| Create Template from local img        |    |    |    | OK | OK |
+| Create Template from local img        |    |    | OK | OK | OK |
 | Create Template from remote URL       | (disabled) | OK | OK | OK | OK |
 | Create netboot Template               |    |    | OK | OK | OK |
-| Shallow scan choose file              |    |    |    | OK | OK |
-| Shallow scan choose link              |    |    |    | OK | OK |
+| Shallow scan choose file              |    |    | OK | OK | OK |
+| Shallow scan choose link              |    |    | OK | OK | OK |
 | Deep scan                             |    |    | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
 | Filter ISO/IMG when creating Template |    |    | OK | OK | OK |
 | Update template (all fields)          |    |    | OK | OK | OK |
@@ -92,14 +92,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | View guests in Gallery view                  |    |    | OK | OK | OK |
 | Filter guests in both view mode              |    |    | OK | OK | OK |
 | Create VM based on local ISO                 |    |    | OK | OK | OK |
-| Create VM based on local IMG                 |    |    |    | OK | OK |
+| Create VM based on local IMG                 |    |    | OK | OK | OK |
 | Create VM based on remote ISO                | (disabled) |    | OK | OK | OK |
 | Create VM based on netboot Template          |    |    | OK | OK | OK |
 | Start VM (for each template type)            |    |    | OK | OK | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
 | Stop VM                                      |    |    | OK | OK | OK |
 | Delete VM                                    |    |    | OK | OK | OK |
 | Restart VM                                   |    |    | OK | OK | OK |
-| Clone VM (for each template type)            |    |    |    | OK | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
+| Clone VM (for each template type)            |    |    | OK | OK | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
 | Pause/Resume VM                              |    |    | OK | OK | OK |
 | Old/Live Migrate VM (for each template type) |    |    | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |
 | Screenshot (Gallery view)                    |    |    | OK | OK | OK |
