@@ -51,12 +51,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create iSCSI pool       |    | N/A | N/A | N/A | OK |
 | Create SCSI FC pool     |    | N/A | N/A | N/A | N/A |
 | Extend a logical pool   | [#521](https://github.com/kimchi-project/kimchi/issues/521) |[#521](https://github.com/kimchi-project/kimchi/issues/521)| OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | [#521](https://github.com/kimchi-project/kimchi/issues/521) |
-| Deactivate/Activate pool (for each pool type) | OK |    | OK | OK | OK |
-| Filter storage pool view                      | OK |    | OK | OK | OK |
-| List storage volumes - List view (for each pool type)    | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) |  | OK | OK | OK |
-| List storage volumes - Gallery view (for each pool type) | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) |    | OK | OK | OK |
-| Filter storage volumes in both view mode          | OK |    | OK | OK | OK |
-| Delete pool (for each pool type)                  | [#695](https://github.com/kimchi-project/kimchi/issues/695) |    | OK | OK | OK |
+| Deactivate/Activate pool (for each pool type) | OK | OK | OK | OK | OK |
+| Filter storage pool view                      | OK | OK | OK | OK | OK |
+| List storage volumes - List view (for each pool type)    | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) | OK | OK | OK | OK |
+| List storage volumes - Gallery view (for each pool type) | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) | OK | OK | OK | OK |
+| Filter storage volumes in both view mode          | OK | OK | OK | OK | OK |
+| Delete pool (for each pool type)                  | [#695](https://github.com/kimchi-project/kimchi/issues/695) |[#1042](https://github.com/kimchi-project/kimchi/issues/1042)| OK | OK | OK |
 | Add new volume (remote URL) to DIR pool           | OK |    | OK | OK | OK |
 | Add new volume (upload file) to DIR pool          | OK |    | OK | OK | OK |
 | Add new volume (remote URL) to NFS pool           | [#1035](https://github.com/kimchi-project/kimchi/issues/1035) |    | OK | OK | OK |
