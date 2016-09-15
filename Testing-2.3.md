@@ -81,11 +81,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create netboot Template               |    | OK | OK | OK | OK |
 | Shallow scan choose file              |    | OK | OK | OK | OK |
 | Shallow scan choose link              |    | OK | OK | OK | OK |
-| Deep scan                             |    |    | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
-| Filter ISO/IMG when creating Template |    |    | OK | OK | OK |
-| Update template (all fields)          |    |    | OK | OK | OK |
-| Clone template                        |    |    | OK | OK | OK |
-| Delete template                       |    |    | OK | OK | OK |
+| Deep scan                             |    | OK | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
+| Filter ISO/IMG when creating Template |    | OK | OK | OK | OK |
+| Update template (all fields)          |    | OK | OK | OK | OK |
+| Clone template                        |    | OK | OK | OK | OK |
+| Delete template                       |    | OK | OK | OK | OK |
 | **Guests Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               |    |    | OK | OK | OK |
 | View guests in List view                     |    |    | OK | OK | OK |
