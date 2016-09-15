@@ -83,9 +83,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Shallow scan choose link              | OK | OK | OK | OK | OK |
 | Deep scan                             | OK | OK | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
 | Filter ISO/IMG when creating Template | OK | OK | OK | OK | OK |
-| Update template (all fields)          | [#1040](https://github.com/kimchi-project/kimchi/issues/1040) | OK | OK | OK | OK |
-| Clone template                        |    | OK | OK | OK | OK |
-| Delete template                       |    | OK | OK | OK | OK |
+| Update template (all fields)          | [#1040](https://github.com/kimchi-project/kimchi/issues/1040) [#1041](https://github.com/kimchi-project/kimchi/issues/1041) | OK | OK | OK | OK |
+| Clone template                        | OK | OK | OK | OK | OK |
+| Delete template                       | OK | OK | OK | OK | OK |
 | **Guests Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               |    | OK | OK | OK | OK |
 | View guests in List view                     |    | OK | OK | OK | OK |
