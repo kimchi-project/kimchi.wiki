@@ -70,20 +70,20 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete storage volume (for each pool type)        | OK |    | OK | OK | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Perform action in multiple storage volumes        | OK |    | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
 | **Templates Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page                        |    | OK | OK | OK | OK |
-| View templates in List view           |    | OK | OK | OK | OK |
-| View templates in Gallery view        |    | OK | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
-| Filter templates in both view mode    |    | OK | OK | OK | OK |
-| Sort templates in both view mode      |    | OK | OK | OK | OK |
-| Create Template from local ISO        |    | OK | OK | OK | OK |
-| Create Template from local img        |    | OK | OK | OK | OK |
-| Create Template from remote URL       | (disabled) | OK | OK | OK | OK |
-| Create netboot Template               |    | OK | OK | OK | OK |
-| Shallow scan choose file              |    | OK | OK | OK | OK |
-| Shallow scan choose link              |    | OK | OK | OK | OK |
-| Deep scan                             |    | OK | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
-| Filter ISO/IMG when creating Template |    | OK | OK | OK | OK |
-| Update template (all fields)          |    | OK | OK | OK | OK |
+| View help page                        | OK | OK | OK | OK | OK |
+| View templates in List view           | OK | OK | OK | OK | OK |
+| View templates in Gallery view        | OK | OK | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
+| Filter templates in both view mode    | OK | OK | OK | OK | OK |
+| Sort templates in both view mode      | OK | OK | OK | OK | OK |
+| Create Template from local ISO        | OK | OK | OK | OK | OK |
+| Create Template from local img        | OK | OK | OK | OK | OK |
+| Create Template from remote URL       | OK | OK | OK | OK | OK |
+| Create netboot Template               | OK | OK | OK | OK | OK |
+| Shallow scan choose file              | OK | OK | OK | OK | OK |
+| Shallow scan choose link              | OK | OK | OK | OK | OK |
+| Deep scan                             | OK | OK | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
+| Filter ISO/IMG when creating Template | OK | OK | OK | OK | OK |
+| Update template (all fields)          | [#1040](https://github.com/kimchi-project/kimchi/issues/1040) | OK | OK | OK | OK |
 | Clone template                        |    | OK | OK | OK | OK |
 | Delete template                       |    | OK | OK | OK | OK |
 | **Guests Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
