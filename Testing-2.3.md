@@ -28,9 +28,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) [Wok #168](https://github.com/kimchi-project/wok/issues/168) |[#1002](https://github.com/kimchi-project/kimchi/issues/1002)| [#1031] (https://github.com/kimchi-project/kimchi/issues/1031) | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
 | make rpm from dist tarball    | OK |[#1034](https://github.com/kimchi-project/kimchi/issues/1034)| OK | OK | OK |
 | service wokd start            | [#1023](https://github.com/kimchi-project/kimchi/issues/1023) | OK | OK | OK | OK |
-| **Peers** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Peers** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Discover Kimchi peers         |      |      | [#1032] (https://github.com/kimchi-project/kimchi/issues/1032) |    |    |
-| **Network Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Network Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                  | OK | OK | OK | OK |
 | Create new isolated network     | OK | OK | OK | OK | OK |
 | Create new NAT network          | OK | OK | OK | OK | OK |
@@ -43,7 +43,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Edit network (for each network type)                  | [#1008](https://github.com/kimchi-project/kimchi/issues/1008) [#1030](https://github.com/kimchi-project/kimchi/issues/1030) [#1033](https://github.com/kimchi-project/kimchi/issues/1033) | OK | OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1006) [#1008](https://github.com/kimchi-project/kimchi/issues/1008) |
 | Delete network (for each network type)  | [#1030](https://github.com/kimchi-project/kimchi/issues/1030) | OK | OK | OK | OK |
 | Filter network view             | OK | OK | OK | OK | OK |
-| **Storage Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Storage Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page          | OK |    | OK | OK | OK |
 | Create DIR pool         | OK |    | OK | OK | OK |
 | Create NFS pool         | OK |    | OK | OK | OK |
@@ -69,7 +69,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Wipe storage volume (for each pool type)          | OK |    | OK | OK | OK |
 | Delete storage volume (for each pool type)        | OK |    | OK | OK | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Perform action in multiple storage volumes        | OK |    | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
-| **Templates Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Templates Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        |    | OK | OK | OK | OK |
 | View templates in List view           |    | OK | OK | OK | OK |
 | View templates in Gallery view        |    | OK | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
@@ -86,7 +86,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Update template (all fields)          |    | OK | OK | OK | OK |
 | Clone template                        |    | OK | OK | OK | OK |
 | Delete template                       |    | OK | OK | OK | OK |
-| **Guests Tab** | **RHEL 7.2** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Guests Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               |    | OK | OK | OK | OK |
 | View guests in List view                     |    | OK | OK | OK | OK |
 | View guests in Gallery view                  |    | OK | OK | OK | OK |
