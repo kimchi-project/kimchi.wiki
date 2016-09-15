@@ -44,13 +44,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete network (for each network type)  | [#1030](https://github.com/kimchi-project/kimchi/issues/1030) | OK | OK | OK | OK |
 | Filter network view             | OK | OK | OK | OK | OK |
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page          | OK |    | OK | OK | OK |
-| Create DIR pool         | OK |    | OK | OK | OK |
-| Create NFS pool         | OK |    | OK | OK | OK |
-| Create logical pool     | OK |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
-| Create iSCSI pool       |    |    | N/A | N/A | OK |
-| Create SCSI FC pool     |    |    | N/A | N/A | N/A |
-| Extend a logical pool   | [#521](https://github.com/kimchi-project/kimchi/issues/521) |    | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | [#521](https://github.com/kimchi-project/kimchi/issues/521) |
+| View help page          | OK | OK | OK | OK | OK |
+| Create DIR pool         | OK | OK | OK | OK | OK |
+| Create NFS pool         | OK | OK | OK | OK | OK |
+| Create logical pool     | OK | OK | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
+| Create iSCSI pool       |    | N/A | N/A | N/A | OK |
+| Create SCSI FC pool     |    | N/A | N/A | N/A | N/A |
+| Extend a logical pool   | [#521](https://github.com/kimchi-project/kimchi/issues/521) |[#521](https://github.com/kimchi-project/kimchi/issues/521)| OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | [#521](https://github.com/kimchi-project/kimchi/issues/521) |
 | Deactivate/Activate pool (for each pool type) | OK |    | OK | OK | OK |
 | Filter storage pool view                      | OK |    | OK | OK | OK |
 | List storage volumes - List view (for each pool type)    | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) |  | OK | OK | OK |
