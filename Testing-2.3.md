@@ -87,15 +87,15 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template                        | OK | OK | OK | OK | OK |
 | Delete template                       | OK | OK | OK | OK | OK |
 | **Guests Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| View help page                               |    | OK | OK | OK | OK |
+| View help page                               | OK | OK | OK | OK | OK |
 | View guests in List view                     |    | OK | OK | OK | OK |
 | View guests in Gallery view                  |    | OK | OK | OK | OK |
 | Filter guests in both view mode              |    | OK | OK | OK | OK |
-| Create VM based on local ISO                 |    | OK | OK | OK | OK |
-| Create VM based on local IMG                 |    | OK | OK | OK | OK |
-| Create VM based on remote ISO                | (disabled) | OK | OK | OK | OK |
-| Create VM based on netboot Template          |    | OK | OK | OK | OK |
-| Start VM (for each template type)            |    | OK | OK | OK | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
+| Create VM based on local ISO                 | OK | OK | OK | OK | OK |
+| Create VM based on local IMG                 | OK | OK | OK | OK | OK |
+| Create VM based on remote ISO                | OK | OK | OK | OK | OK |
+| Create VM based on netboot Template          | OK | OK | OK | OK | OK |
+| Start VM (for each template type)            | [#1043](https://github.com/kimchi-project/kimchi/issues/1043) | OK | OK | OK | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
 | Stop VM                                      |    | OK | OK | OK | OK |
 | Delete VM                                    |    | OK | OK | OK | OK |
 | Restart VM                                   |    | OK | OK | OK | OK |
