@@ -96,14 +96,14 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create VM based on remote ISO                | OK | OK | OK | OK | OK |
 | Create VM based on netboot Template          | OK | OK | OK | OK | OK |
 | Start VM (for each template type)            | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) | OK | OK | OK | [#1021](https://github.com/kimchi-project/kimchi/issues/1021) |
-| Stop VM                                      |    | OK | OK | OK | OK |
-| Delete VM                                    |    | OK | OK | OK | OK |
-| Restart VM                                   |    | OK | OK | OK | OK |
-| Clone VM (for each template type)            |    | OK | OK | OK | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
-| Pause/Resume VM                              |    | OK | OK | OK | OK |
+| Shutdown VM                                  | OK | OK | OK | OK | OK |
+| Delete VM                                    | OK | OK | OK | OK | OK |
+| Restart VM                                   | OK | OK | OK | OK | OK |
+| Clone VM (for each template type)            | OK | OK | OK | OK | [#1022](https://github.com/kimchi-project/kimchi/issues/1022) |
+| Pause/Resume VM                              | OK | OK | OK | OK | OK |
 | Old/Live Migrate VM (for each template type) |    |[#1007] (https://github.com/kimchi-project/kimchi/issues/1007)| [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |
 | Screenshot (Gallery view)                    |    | OK | OK | OK | OK |
-| VNC / Spice / Serial Console                 |    | OK | OK | OK | OK |
+| VNC / Spice / Serial Console                 | OK | OK | OK | OK | OK |
 | Processors utilization stats                 |    | OK | OK | OK | OK |
 | Memory utilization stats                     |    | OK | OK | OK | OK |
 | Storage IO stats                             |    | OK | OK | OK | OK |
