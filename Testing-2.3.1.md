@@ -14,6 +14,8 @@
 =======================
 Please, make sure to test on different browsers and also on mobile ones    
 
+This table is copied from 2.3. Please, make sure that old issues are solved.
+
 | Item                          | RHEL 7.2 Server | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | CentOS 7 |
 | ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:-----:|
 |         **Build/Install**         |
