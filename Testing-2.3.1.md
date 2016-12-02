@@ -21,7 +21,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 |         **Build/Install**         |
 | autogen                       | OK | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK | OK |
-| make check                    | [Wok #160](https://github.com/kimchi-project/wok/issues/160) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) | [#1031] (https://github.com/kimchi-project/kimchi/issues/1031) |    | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) |
+| make check                    | [Wok #160](https://github.com/kimchi-project/wok/issues/160) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) | [#1031] (https://github.com/kimchi-project/kimchi/issues/1031) |    | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) | [#1081](https://github.com/kimchi-project/kimchi/issues/1081) |
 | make rpm / make deb           | OK | OK | OK | OK | OK |
 | rpm / deb install             | OK | OK | OK | OK | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK | OK |
