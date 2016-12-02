@@ -52,7 +52,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Create logical pool     | OK | OK | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
 | Create iSCSI pool       |    | N/A | N/A | N/A | OK |
 | Create SCSI FC pool     |    | N/A | N/A | N/A | N/A |
-| Extend a logical pool   | [#521](https://github.com/kimchi-project/kimchi/issues/521) |[#521](https://github.com/kimchi-project/kimchi/issues/521)| OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | [#521](https://github.com/kimchi-project/kimchi/issues/521) |
+| Extend a logical pool   | [#521](https://github.com/kimchi-project/kimchi/issues/521) |[#521](https://github.com/kimchi-project/kimchi/issues/521)| OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
 | Deactivate/Activate pool (for each pool type) | OK | OK | OK | OK | OK |
 | Filter storage pool view                      | OK | OK | OK | OK | OK |
 | List storage volumes - List view (for each pool type)    | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) | OK | OK | OK | OK |
