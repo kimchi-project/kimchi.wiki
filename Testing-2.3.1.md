@@ -65,11 +65,11 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Add new volume (upload file) to NFS pool          | [#1035](https://github.com/kimchi-project/kimchi/issues/1035) | OK | OK | OK | OK |
 | Add new volume (remote URL) to logical  pool      | OK | OK | OK | OK | OK |
 | Add new volume (upload file) to logical pool      | [#1038](https://github.com/kimchi-project/kimchi/issues/1038) | OK | OK | OK | OK |
-| Increase storage volume size (for each pool type) | OK |[#1016](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018)| OK | OK | [#1016](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
-| Reduce storage volume size (for each pool type)   | OK |[#1016](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018)| OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018) [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
+| Increase storage volume size (for each pool type) | OK |[#1016](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018)| OK | OK | [#1016](https://github.com/kimchi-project/kimchi/issues/1016) |
+| Reduce storage volume size (for each pool type)   | OK |[#1016](https://github.com/kimchi-project/kimchi/issues/1016) [#1018](https://github.com/kimchi-project/kimchi/issues/1018)| OK | OK | [#1006](https://github.com/kimchi-project/kimchi/issues/1016) |
 | Clone storage volume (for each pool type)         | OK | OK | OK | OK | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
 | Wipe storage volume (for each pool type)          | OK | OK | OK | OK | OK |
-| Delete storage volume (for each pool type)        | OK | OK | OK | OK | [#1019](https://github.com/kimchi-project/kimchi/issues/1019) |
+| Delete storage volume (for each pool type)        | OK | OK | OK | OK | OK |
 | Perform action in multiple storage volumes        | OK | OK | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
 | **Templates Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        | OK | OK | OK | OK | OK |
