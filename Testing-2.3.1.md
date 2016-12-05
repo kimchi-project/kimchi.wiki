@@ -83,7 +83,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Create netboot Template               | OK | OK | OK | OK | OK |
 | Shallow scan choose file              | OK | OK | OK | OK | OK |
 | Shallow scan choose link              | OK | OK | OK | OK | OK |
-| Deep scan                             | OK | OK | OK | OK | [#1020](https://github.com/kimchi-project/kimchi/issues/1020) |
+| Deep scan                             | OK | OK | OK | OK | OK |
 | Filter ISO/IMG when creating Template | OK | OK | OK | OK | OK |
 | Update template (all fields)          | [#1040](https://github.com/kimchi-project/kimchi/issues/1040) [#1041](https://github.com/kimchi-project/kimchi/issues/1041) | OK | OK | OK | OK |
 | Clone template                        | OK | OK | OK | OK | OK |
