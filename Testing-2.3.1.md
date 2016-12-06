@@ -30,7 +30,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | make check from dist tarball  | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) [Wok #168](https://github.com/kimchi-project/wok/issues/168) |[#1002](https://github.com/kimchi-project/kimchi/issues/1002)| [#1031] (https://github.com/kimchi-project/kimchi/issues/1031) | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1081](https://github.com/kimchi-project/kimchi/issues/1081) |
 | make rpm from dist tarball    | OK |[#1034](https://github.com/kimchi-project/kimchi/issues/1034)| OK | OK | OK |
 | service wokd start            | [#1023](https://github.com/kimchi-project/kimchi/issues/1023) | OK | OK | OK | OK |
-| **Peers** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Peers** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Discover Kimchi peers         |      |      | [#1032] (https://github.com/kimchi-project/kimchi/issues/1032) |    |    |
 | **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                  | OK | OK | OK | OK |
@@ -88,7 +88,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Update template (all fields)          | [#1040](https://github.com/kimchi-project/kimchi/issues/1040) [#1041](https://github.com/kimchi-project/kimchi/issues/1041) | OK | OK | OK | OK |
 | Clone template                        | OK | OK | OK | OK | OK |
 | Delete template                       | OK | OK | OK | OK | OK |
-| **Guests Tab** | **RHEL 7.2 Server** | **Fedora 24** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Guests Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               | OK | OK | OK | OK | OK |
 | View guests in List view                     | OK | OK | OK | OK | OK |
 | View guests in Gallery view                  | OK | OK | OK | OK | OK |
