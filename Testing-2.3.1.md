@@ -58,7 +58,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | List storage volumes - List view (for each pool type)    | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) | OK | OK | OK | OK |
 | List storage volumes - Gallery view (for each pool type) | [#1036](https://github.com/kimchi-project/kimchi/issues/1036) | OK | OK | OK | OK |
 | Filter storage volumes in both view mode          | OK | OK | OK | OK | OK |
-| Delete pool (for each pool type)                  | [#695](https://github.com/kimchi-project/kimchi/issues/695) |[#1042](https://github.com/kimchi-project/kimchi/issues/1042)| OK | OK | OK |
+| Delete pool (for each pool type)                  | [#695](https://github.com/kimchi-project/kimchi/issues/695) |OK| OK | OK | OK |
 | Add new volume (remote URL) to DIR pool           | OK | OK | OK | OK | OK |
 | Add new volume (upload file) to DIR pool          | OK | OK | OK | OK | OK |
 | Add new volume (remote URL) to NFS pool           | [#1035](https://github.com/kimchi-project/kimchi/issues/1035) | OK | OK | OK | OK |
