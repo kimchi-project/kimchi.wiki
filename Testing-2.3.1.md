@@ -48,7 +48,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page          | OK | OK | OK | OK | OK |
 | Create DIR pool         | OK | OK | OK | OK | OK |
-| Create NFS pool         | OK | OK | OK | OK | OK |
+| Create NFS pool         | OK | [#1082](https://github.com/kimchi-project/kimchi/issues/1082) | OK | OK | OK |
 | Create logical pool     | OK | OK | OK | [#1011](https://github.com/kimchi-project/kimchi/issues/1011) | OK |
 | Create iSCSI pool       |    | N/A | N/A | N/A | OK |
 | Create SCSI FC pool     |    | N/A | N/A | N/A | N/A |
