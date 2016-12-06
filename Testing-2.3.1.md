@@ -103,7 +103,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Restart VM                                   | OK | OK | OK | OK | OK |
 | Clone VM (for each template type)            | OK | OK | OK | OK | OK |
 | Pause/Resume VM                              | OK | OK | OK | OK | OK |
-| Old/Live Migrate VM (for each template type) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007)| [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |[#1007] (https://github.com/kimchi-project/kimchi/issues/1007)| [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) | [#1007] (https://github.com/kimchi-project/kimchi/issues/1007) |
+| Old/Live Migrate VM (for each template type) | OK | OK | OK | OK | OK |
 | Screenshot (Gallery view)                    | OK | OK | OK | OK | OK |
 | VNC / Spice / Serial Console                 | OK | OK | OK | OK | OK |
 | Processors utilization stats                 | OK | OK | OK | OK | OK |
