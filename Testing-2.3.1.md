@@ -73,8 +73,8 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Perform action in multiple storage volumes        | OK | OK | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
 | **Templates Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        | OK | OK | OK | OK | OK |
-| View templates in List view           | OK | OK | OK | OK | OK |
-| View templates in Gallery view        | OK | OK | OK | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
+| View templates in List view           | OK | OK | [#1084](https://github.com/kimchi-project/kimchi/issues/1084) | OK | OK |
+| View templates in Gallery view        | OK | OK | [#1084](https://github.com/kimchi-project/kimchi/issues/1084) | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
 | Filter templates in both view mode    | OK | OK | OK | OK | OK |
 | Sort templates in both view mode      | OK | OK | OK | OK | OK |
 | Create Template from local ISO        | OK | OK | OK | OK | OK |
