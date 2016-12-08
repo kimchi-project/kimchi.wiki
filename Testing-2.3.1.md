@@ -32,7 +32,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | service wokd start            | [#1023](https://github.com/kimchi-project/kimchi/issues/1023) | OK | OK | OK | OK |
 | **Peers** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | Discover Kimchi peers         |      |      | [#1032] (https://github.com/kimchi-project/kimchi/issues/1032) |    |    |
-| **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                  | OK | OK | OK | OK |
 | Create new isolated network     | OK | OK | OK | OK | OK |
 | Create new NAT network          | OK | OK | OK | OK | OK |
@@ -45,7 +45,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Edit network (for each network type)                  | [#1008](https://github.com/kimchi-project/kimchi/issues/1008) [#1030](https://github.com/kimchi-project/kimchi/issues/1030) [#1033](https://github.com/kimchi-project/kimchi/issues/1033) | OK | OK | OK | OK |
 | Delete network (for each network type)  | [#1030](https://github.com/kimchi-project/kimchi/issues/1030) | OK | OK | OK | OK |
 | Filter network view             | OK | OK | OK | OK | OK |
-| **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Storage Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page          | OK | OK | OK | OK | OK |
 | Create DIR pool         | OK | OK | OK | OK | OK |
 | Create NFS pool         | OK | [#1082](https://github.com/kimchi-project/kimchi/issues/1082) | OK | OK | OK |
@@ -71,7 +71,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Wipe storage volume (for each pool type)          | OK | OK | OK | OK | OK |
 | Delete storage volume (for each pool type)        | OK | OK | OK | OK | OK |
 | Perform action in multiple storage volumes        | OK | OK | OK | [#1025](https://github.com/kimchi-project/kimchi/issues/1025)   | OK |
-| **Templates Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Templates Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                        | OK | OK | OK | OK | OK |
 | View templates in List view           | OK | OK | [#1084](https://github.com/kimchi-project/kimchi/issues/1084) | OK | OK |
 | View templates in Gallery view        | OK | OK | [#1084](https://github.com/kimchi-project/kimchi/issues/1084) | [#1027](https://github.com/kimchi-project/kimchi/issues/1027) | OK |
@@ -88,7 +88,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Update template (all fields)          | [#1040](https://github.com/kimchi-project/kimchi/issues/1040) [#1041](https://github.com/kimchi-project/kimchi/issues/1041) | OK | OK | OK | OK |
 | Clone template                        | OK | OK | OK | OK | OK |
 | Delete template                       | OK | OK | OK | OK | OK |
-| **Guests Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.04** | **openSUSE 42.1 LEAP** | **CentOS 7** |
+| **Guests Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                               | OK | OK | OK | OK | OK |
 | View guests in List view                     | OK | OK | OK | OK | OK |
 | View guests in Gallery view                  | OK | OK | OK | OK | OK |
