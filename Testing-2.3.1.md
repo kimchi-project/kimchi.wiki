@@ -110,7 +110,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | Memory utilization stats                     | OK | OK | OK | OK | OK |
 | Storage IO stats                             | OK | OK | OK | OK | OK |
 | Disk IO stats                                | OK | OK | OK | OK | OK |
-| Edit running VM (all fields)                 | [#1029](https://github.com/kimchi-project/kimchi/issues/1029) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | [#1039](https://github.com/kimchi-project/kimchi/issues/1039) | OK | OK | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) |
+| Edit running VM (all fields)                 | [#1029](https://github.com/kimchi-project/kimchi/issues/1029) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | [#1039](https://github.com/kimchi-project/kimchi/issues/1039) | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | OK | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1029](https://github.com/kimchi-project/kimchi/issues/1029) |
 | Edit powered off VM (all fields)             | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) | OK | OK | OK | [#1026](https://github.com/kimchi-project/kimchi/issues/1026) |
 
 *1: [Safari issue #1037](https://github.com/kimchi-project/kimchi/issues/1037)
