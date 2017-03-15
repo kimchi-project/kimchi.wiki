@@ -4,7 +4,7 @@ Please, make sure to test on different browsers and also on mobile ones
 
 | Item                          | Fedora 25 | Ubuntu 16 10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:------------------:|:--------:|
-|         Build/Install         |
+|         **Build/Install**         |
 | autogen                       |  |  |  |  |
 | make                          |  |  |  |  |
 | make check                    |  |  |  |  |
@@ -16,9 +16,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  |  |  |  |  |  
 | make rpm from dist tarball    |  |  |  |  |
 | service wokd start            |  |  |  |  |  
-| Peers |
+| **Peers** |
 | Discover Kimchi peers         |  |  |  |  |
-| Network Tab | 
+| **Network Tab** | 
 | View help page                  |  |  |  |  |
 | Create new isolated network     |  |  |  |  |
 | Create new NAT network          |  |  |  |  |
@@ -31,7 +31,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Edit network  |  |  |  |  |
 | Delete network  |  |  |  |  |
 | Filter network view          |  |  |  |  |
-| Storage Tab |
+| **Storage Tab** |
 | View help page |  |  |  |  | 
 | Create DIR pool |  |  |  |  |
 | Create NFS pool |  |  |  |  |
@@ -57,7 +57,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Wipe storage volume   |  |  |  |  |
 | Delete storage volume |  |  |  |  |        
 | Perform action in multiple storage volumes        |  |  |  |  |
-| Templates Tab | 
+| **Templates Tab** | 
 | View help page  |  |  |  |  |
 | View templates in List view  |  |  |  |  |
 | View templates in Gallery view   |  |  |  |  |
