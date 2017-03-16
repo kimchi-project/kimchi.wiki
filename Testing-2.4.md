@@ -32,7 +32,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete network  |  |  | OK |  |
 | Filter network view          |  |  | OK |  |
 | **Storage Tab** |
-| View help page |  |  |  |  | 
+| View help page |  |  | OK |  | 
 | Create DIR pool |  |  |  |  |
 | Create NFS pool |  |  |  |  |
 | Create logical pool |  |  |  |  |
