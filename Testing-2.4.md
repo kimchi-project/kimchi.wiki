@@ -20,16 +20,16 @@ Please, make sure to test on different browsers and also on mobile ones
 | Discover Kimchi peers         |  |  |  |  |
 | **Network Tab** | 
 | View help page                  |  |  | OK |  |
-| Create new isolated network     |  |  |  |  |
-| Create new NAT network          |  |  |  |  |
+| Create new isolated network     |  |  | OK |  |
+| Create new NAT network          |  |  | OK  |  |
 | Create new macvtap network      |  |  |  |  |
 | Create new passthrough network  |  |  |  |  |
-| Create new VEPA network         |  |  |  |  |
-| Create new bridged network      |  |  |  |  |
-| Create new VLAN bridged network |  |  |  |  |
-| Deactivate/Activate network    |  |  |  |  |
-| Edit network  |  |  |  |  |
-| Delete network  |  |  |  |  |
+| Create new VEPA network         |  |  | OK |  |
+| Create new bridged network      |  |  | OK |  |
+| Create new VLAN bridged network |  |  | OK |  |
+| Deactivate/Activate network    |  |  | OK |  |
+| Edit network  |  |  | OK  |  |
+| Delete network  |  |  | OK |  |
 | Filter network view          |  |  | OK |  |
 | **Storage Tab** |
 | View help page |  |  |  |  | 
