@@ -5,8 +5,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16 10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:------------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |  |  | OK |  |
-| make                          |  |  | OK |  |
+| autogen                       |  |  | OK | OK |
+| make                          |  |  | OK | OK |
 | make check                    |  |  |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | | 
 | make rpm / make deb           |  |  | OK |  |
 | rpm / deb install             |  |  | OK |  |
