@@ -5,21 +5,21 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16 10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:------------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |  |  |  |  |
-| make                          |  |  |  |  |
+| autogen                       |  |  | OK |  |
+| make                          |  |  | OK |  |
 | make check                    |  |  |  |  |
-| make rpm / make deb           |  |  |  |  |
-| rpm / deb install             |  |  |  |  |
-| rpm / deb uninstall           |  |  |  |  |
+| make rpm / make deb           |  |  | OK |  |
+| rpm / deb install             |  |  | OK |  |
+| rpm / deb uninstall           |  |  | OK |  |
 | autogen from dist tarball     |  |  |  |  |
 | make from dist tarball        |  |  |  |  |
 | make check from dist tarball  |  |  |  |  |  
 | make rpm from dist tarball    |  |  |  |  |
-| service wokd start            |  |  |  |  |  
+| service wokd start            |  |  | OK |  |  
 | **Peers** |
 | Discover Kimchi peers         |  |  |  |  |
 | **Network Tab** | 
-| View help page                  |  |  |  |  |
+| View help page                  |  |  | OK |  |
 | Create new isolated network     |  |  |  |  |
 | Create new NAT network          |  |  |  |  |
 | Create new macvtap network      |  |  |  |  |
@@ -30,7 +30,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Deactivate/Activate network    |  |  |  |  |
 | Edit network  |  |  |  |  |
 | Delete network  |  |  |  |  |
-| Filter network view          |  |  |  |  |
+| Filter network view          |  |  | OK |  |
 | **Storage Tab** |
 | View help page |  |  |  |  | 
 | Create DIR pool |  |  |  |  |
@@ -58,7 +58,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete storage volume |  |  |  |  |        
 | Perform action in multiple storage volumes        |  |  |  |  |
 | **Templates Tab** | 
-| View help page  |  |  |  |  |
+| View help page  |  |  | OK |  |
 | View templates in List view  |  |  |  |  |
 | View templates in Gallery view   |  |  |  |  |
 | Filter templates in both view mode  |  |  |  |  |
