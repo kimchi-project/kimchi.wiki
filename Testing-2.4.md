@@ -63,38 +63,38 @@ Please, make sure to test on different browsers and also on mobile ones
 | View templates in Gallery view   |  |  |  |  |
 | Filter templates in both view mode  |  |  |  |  |
 | Sort templates in both view mode  |  |  |  |  |
-| Create Template from local ISO    |  |  |  |  |
-| Create Template from local img    |  |  |  |  |
-| Create Template from remote URL   |  |  |  |  |
-| Create netboot Template           |  |  |  |  |
-| Shallow scan choose file          |  |  |  |  |
-| Shallow scan choose link          |  |  |  |  |
+| Create Template from local ISO    |  |  | OK |  |
+| Create Template from local img    |  |  | OK |  |
+| Create Template from remote URL   |  |  | OK |  |
+| Create netboot Template           |  |  | OK |  |
+| Shallow scan choose file          |  |  | OK |  |
+| Shallow scan choose link          |  |  | OK |  |
 | Deep scan                         |  |  |  |  |
 | Filter ISO/IMG when creating Template |  |  |  |  |
-| Update template |  |  |  |  |
-| Clone template  |  |  |  |  |
-| Delete template |  |  |  |  |
+| Update template |  |  | OK |  |
+| Clone template  |  |  | OK |  |
+| Delete template |  |  | OK |  |
 | Guests Tab | 
-| View help page  |  |  |  |  |
-| View guests in List view   |  |  |  |  |
-| View guests in Gallery view   |  |  |  |  |
-| Filter guests in both view mode   |  |  |  |  |
-| Create VM based on local ISO      |  |  |  |  |
+| View help page  |  |  | OK |  |
+| View guests in List view   |  |  | OK |  |
+| View guests in Gallery view   |  |  | OK |  |
+| Filter guests in both view mode   |  |  | OK |  |
+| Create VM based on local ISO      |  |  | OK  |  |
 | Create VM based on local IMG      |  |  |  |  |
-| Create VM based on remote ISO     |  |  |  |  |
+| Create VM based on remote ISO     |  |  | OK |  |
 | Create VM based on netboot Template    |  |  |  |  |
-| Start VM |  |  |  |  |
-| Shutdown VM    |  |  |  |  |
-| Delete VM      |  |  |  |  |
-| Restart VM     |  |  |  |  |
-| Clone VM       |  |  |  |  |
-| Pause/Resume VM   |  |  |  |  |
+| Start VM |  |  | OK |  |
+| Shutdown VM    |  |  | OK |  |
+| Delete VM      |  |  | OK |  |
+| Restart VM     |  |  | OK |  |
+| Clone VM       |  |  | OK |  |
+| Pause/Resume VM   |  |  | OK |  |
 | Old/Live Migrate VM |  |  |  |  |
 | Screenshot          |  |  |  |  |
-| VNC / Spice / Serial Console   |  |  |  |  |
-| Processors utilization stats   |  |  |  |  |
-| Memory utilization stats       |  |  |  |  |
-| Storage IO stats               |  |  |  |  |
-| Disk IO stats                  |  |  |  |  |
-| Edit running VM  |  |  |  |  |
-| Edit powered off VM  |  |  |  |  |
+| VNC / Spice / Serial Console   |  |  | OK |  |
+| Processors utilization stats   |  |  | OK |  |
+| Memory utilization stats       |  |  | OK |  |
+| Storage IO stats               |  |  | OK |  |
+| Disk IO stats                  |  |  | OK |  |
+| Edit running VM  |  |  | OK |  |
+| Edit powered off VM  |  |  | OK |  |
