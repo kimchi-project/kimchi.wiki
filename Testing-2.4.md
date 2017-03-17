@@ -59,12 +59,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Perform action in multiple storage volumes        |  |  |  |  |
 | **Templates Tab** | 
 | View help page  |  | OK | OK |  |
-| View templates in List view  |  |  | OK |  |
+| View templates in List view  |  | OK | OK |  |
 | View templates in Gallery view   |  | OK |  |  |
 | Filter templates in both view mode  |  | OK |  |  |
 | Sort templates in both view mode  |  | OK |  |  |
 | Create Template from local ISO    |  | OK | OK |  |
-| Create Template from local img    |  |  | OK |  |
+| Create Template from local img    |  | OK | OK |  |
 | Create Template from remote URL   |  | OK | OK |  |
 | Create netboot Template           |  | OK | OK |  |
 | Shallow scan choose file          |  | OK | OK |  |
@@ -80,7 +80,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | View guests in Gallery view   |  | OK | OK |  |
 | Filter guests in both view mode   |  | OK | OK |  |
 | Create VM based on local ISO      |  | OK | OK  |  |
-| Create VM based on local IMG      |  |  |  |  |
+| Create VM based on local IMG      |  | OK |  |  |
 | Create VM based on remote ISO     |  | OK | OK |  |
 | Create VM based on netboot Template    |  | OK |  |  |
 | Start VM |  | OK | OK |  |
