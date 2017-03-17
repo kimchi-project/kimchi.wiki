@@ -10,10 +10,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check                    |  | [#1031](https://github.com/kimchi-project/kimchi/issues/1031) |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | 
 | make rpm / make deb           |  | OK | OK | OK |
 | rpm / deb install             |  | OK  | OK | OK |
-| rpm / deb uninstall           |  |  | OK | OK |
+| rpm / deb uninstall           |  | OK  | OK | OK |
 | autogen from dist tarball     |  | OK | OK | OK |
 | make from dist tarball        |  | OK | OK | OK |
-| make check from dist tarball  |  |  | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) |[#1116](https://github.com/kimchi-project/kimchi/issues/1116)|  
+| make check from dist tarball  |  | [#1117](https://github.com/kimchi-project/kimchi/issues/1117) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) |[#1116](https://github.com/kimchi-project/kimchi/issues/1116)|  
 | make rpm / deb from dist tarball    |  | OK | OK | OK |
 | service wokd start            |  | OK | OK | OK |  
 | **Peers** |
