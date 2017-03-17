@@ -19,11 +19,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | **Peers** |
 | Discover Kimchi peers         |  |  |  |  |
 | **Network Tab** | 
-| View help page                  |  | OK | OK |  |
-| Create new isolated network     |  | OK | OK |  |
-| Create new NAT network          |  | OK | OK  |  |
-| Create new macvtap network      |  | OK |  |  |
-| Create new passthrough network  |  | OK |  |  |
+| View help page                  |  | OK | OK | OK |
+| Create new isolated network     |  | OK | OK | OK |
+| Create new NAT network          |  | OK | OK  | OK |
+| Create new macvtap network      |  | OK |  | OK |
+| Create new passthrough network  |  | OK |  | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
 | Create new VEPA network         |  | OK | OK |  |
 | Create new bridged network      |  | OK | OK |  |
 | Create new VLAN bridged network |  | OK | OK |  |
