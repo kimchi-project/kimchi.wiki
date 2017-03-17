@@ -21,13 +21,13 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 |         **Build/Install**         |
 | autogen                       | OK | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK | OK |
-| make check                    | [Wok #160](https://github.com/kimchi-project/wok/issues/160) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) | [#1031] (https://github.com/kimchi-project/kimchi/issues/1031) |  [#1003](https://github.com/kimchi-project/kimchi/issues/1003) | [#1081](https://github.com/kimchi-project/kimchi/issues/1081) |
+| make check                    | [Wok #160](https://github.com/kimchi-project/wok/issues/160) | [#1002](https://github.com/kimchi-project/kimchi/issues/1002) | [#1031](https://github.com/kimchi-project/kimchi/issues/1031) |  [#1003](https://github.com/kimchi-project/kimchi/issues/1003) | [#1081](https://github.com/kimchi-project/kimchi/issues/1081) |
 | make rpm / make deb           | OK | OK | OK | OK | OK |
 | rpm / deb install             | OK | OK | OK | OK | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK | OK |
 | autogen from dist tarball     | OK | OK | OK | OK | OK |
 | make from dist tarball        | OK | OK | OK | OK | OK |
-| make check from dist tarball  | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) [Wok #168](https://github.com/kimchi-project/wok/issues/168) |[#1002](https://github.com/kimchi-project/kimchi/issues/1002)| [#1031] (https://github.com/kimchi-project/kimchi/issues/1031) | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1081](https://github.com/kimchi-project/kimchi/issues/1081) |
+| make check from dist tarball  | [#1003](https://github.com/kimchi-project/kimchi/issues/1003) [Wok #168](https://github.com/kimchi-project/wok/issues/168) |[#1002](https://github.com/kimchi-project/kimchi/issues/1002)| [#1031](https://github.com/kimchi-project/kimchi/issues/1031) | [#1004](https://github.com/kimchi-project/kimchi/issues/1004) | [#1081](https://github.com/kimchi-project/kimchi/issues/1081) |
 | make rpm from dist tarball    | OK |[#1034](https://github.com/kimchi-project/kimchi/issues/1034)| OK | OK | OK |
 | service wokd start            | [#1023](https://github.com/kimchi-project/kimchi/issues/1023) | OK | OK | OK | OK |
 | **Peers** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
