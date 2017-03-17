@@ -75,26 +75,26 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template  |  | OK | OK |  |
 | Delete template |  | OK | OK |  |
 | **Guests Tab** | 
-| View help page  |  |  | OK |  |
-| View guests in List view   |  |  | OK |  |
-| View guests in Gallery view   |  |  | OK |  |
-| Filter guests in both view mode   |  |  | OK |  |
-| Create VM based on local ISO      |  |  | OK  |  |
+| View help page  |  | OK | OK |  |
+| View guests in List view   |  | OK | OK |  |
+| View guests in Gallery view   |  | OK | OK |  |
+| Filter guests in both view mode   |  | OK | OK |  |
+| Create VM based on local ISO      |  | OK | OK  |  |
 | Create VM based on local IMG      |  |  |  |  |
-| Create VM based on remote ISO     |  |  | OK |  |
-| Create VM based on netboot Template    |  |  |  |  |
-| Start VM |  |  | OK |  |
-| Shutdown VM    |  |  | OK |  |
-| Delete VM      |  |  | OK |  |
-| Restart VM     |  |  | OK |  |
-| Clone VM       |  |  | OK |  |
-| Pause/Resume VM   |  |  | OK |  |
+| Create VM based on remote ISO     |  | OK | OK |  |
+| Create VM based on netboot Template    |  | OK |  |  |
+| Start VM |  | OK | OK |  |
+| Shutdown VM    |  | OK | OK |  |
+| Delete VM      |  | OK | OK |  |
+| Restart VM     |  | OK | OK |  |
+| Clone VM       |  | OK | OK |  |
+| Pause/Resume VM   |  | OK | OK |  |
 | Old/Live Migrate VM |  |  |  |  |
 | Screenshot          |  |  |  |  |
-| VNC / Spice / Serial Console   |  |  | OK |  |
-| Processors utilization stats   |  |  | OK |  |
-| Memory utilization stats       |  |  | OK |  |
-| Storage IO stats               |  |  | OK |  |
-| Disk IO stats                  |  |  | OK |  |
+| VNC / Spice / Serial Console   |  | OK | OK |  |
+| Processors utilization stats   |  | OK | OK |  |
+| Memory utilization stats       |  | OK | OK |  |
+| Storage IO stats               |  | OK | OK |  |
+| Disk IO stats                  |  | OK | OK |  |
 | Edit running VM  |  |  | OK |  |
 | Edit powered off VM  |  |  | OK |  |
