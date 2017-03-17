@@ -74,7 +74,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Update template |  |  | OK |  |
 | Clone template  |  |  | OK |  |
 | Delete template |  |  | OK |  |
-| Guests Tab | 
+| **Guests Tab** | 
 | View help page  |  |  | OK |  |
 | View guests in List view   |  |  | OK |  |
 | View guests in Gallery view   |  |  | OK |  |
