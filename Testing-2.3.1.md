@@ -31,7 +31,7 @@ This table was copied from 2.3. Please, make sure that old issues are solved.
 | make rpm from dist tarball    | OK |[#1034](https://github.com/kimchi-project/kimchi/issues/1034)| OK | OK | OK |
 | service wokd start            | [#1023](https://github.com/kimchi-project/kimchi/issues/1023) | OK | OK | OK | OK |
 | **Peers** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
-| Discover Kimchi peers         |      |      | [#1032] (https://github.com/kimchi-project/kimchi/issues/1032) |    |    |
+| Discover Kimchi peers         |      |      | [#1032](https://github.com/kimchi-project/kimchi/issues/1032) |    |    |
 | **Network Tab** | **RHEL 7.2 Server** | **Fedora 25** | **Ubuntu 16.10** | **openSUSE 42.1 LEAP** | **CentOS 7** |
 | View help page                  | OK | OK | OK | OK |
 | Create new isolated network     | OK | OK | OK | OK | OK |
