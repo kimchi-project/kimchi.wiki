@@ -5,10 +5,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16 10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:------------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |  |  | OK | OK |
-| make                          |  |  | OK | OK |
-| make check                    |  |  |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | 
-| make rpm / make deb           |  |  | OK | OK |
+| autogen                       |  | OK | OK | OK |
+| make                          |  | OK | OK | OK |
+| make check                    |  | [#1031](https://github.com/kimchi-project/kimchi/issues/1031) |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | 
+| make rpm / make deb           |  | OK | OK | OK |
 | rpm / deb install             |  |  | OK | OK |
 | rpm / deb uninstall           |  |  | OK | OK |
 | autogen from dist tarball     |  |  | OK | OK |
