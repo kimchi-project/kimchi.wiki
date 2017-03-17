@@ -19,18 +19,18 @@ Please, make sure to test on different browsers and also on mobile ones
 | **Peers** |
 | Discover Kimchi peers         |  |  |  |  |
 | **Network Tab** | 
-| View help page                  |  |  | OK |  |
-| Create new isolated network     |  |  | OK |  |
-| Create new NAT network          |  |  | OK  |  |
-| Create new macvtap network      |  |  |  |  |
-| Create new passthrough network  |  |  |  |  |
-| Create new VEPA network         |  |  | OK |  |
-| Create new bridged network      |  |  | OK |  |
-| Create new VLAN bridged network |  |  | OK |  |
+| View help page                  |  | OK | OK |  |
+| Create new isolated network     |  | OK | OK |  |
+| Create new NAT network          |  | OK | OK  |  |
+| Create new macvtap network      |  | OK |  |  |
+| Create new passthrough network  |  | OK |  |  |
+| Create new VEPA network         |  | OK | OK |  |
+| Create new bridged network      |  | OK | OK |  |
+| Create new VLAN bridged network |  | OK | OK |  |
 | Deactivate/Activate network    |  |  | OK |  |
-| Edit network  |  |  | OK  |  |
-| Delete network  |  |  | OK |  |
-| Filter network view          |  |  | OK |  |
+| Edit network  |  | [#1033](https://github.com/kimchi-project/kimchi/issues/1033) [#1087](https://github.com/kimchi-project/kimchi/issues/1087) | OK  |  |
+| Delete network  |  | OK | OK |  |
+| Filter network view          |  | OK | OK |  |
 | **Storage Tab** |
 | View help page |  |  | OK |  | 
 | Create DIR pool |  |  |  |  |
