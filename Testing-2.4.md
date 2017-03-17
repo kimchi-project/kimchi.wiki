@@ -24,7 +24,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new NAT network          |  | OK | OK  | OK |
 | Create new macvtap network      |  | OK |  | OK |
 | Create new passthrough network  |  | OK |  | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
-| Create new VEPA network         |  | OK | OK |  |
+| Create new VEPA network         |  | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
 | Create new bridged network      |  | OK | OK |  |
 | Create new VLAN bridged network |  | OK | OK |  |
 | Deactivate/Activate network    |  |  | OK |  |
