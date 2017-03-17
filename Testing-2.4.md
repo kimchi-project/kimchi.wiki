@@ -9,13 +9,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                          |  | OK | OK | OK |
 | make check                    |  | [#1031](https://github.com/kimchi-project/kimchi/issues/1031) |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | 
 | make rpm / make deb           |  | OK | OK | OK |
-| rpm / deb install             |  |  | OK | OK |
+| rpm / deb install             |  | OK  | OK | OK |
 | rpm / deb uninstall           |  |  | OK | OK |
-| autogen from dist tarball     |  |  | OK | OK |
-| make from dist tarball        |  |  | OK | OK |
+| autogen from dist tarball     |  | OK | OK | OK |
+| make from dist tarball        |  | OK | OK | OK |
 | make check from dist tarball  |  |  | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) |[#1116](https://github.com/kimchi-project/kimchi/issues/1116)|  
-| make rpm from dist tarball    |  |  | OK | OK |
-| service wokd start            |  |  | OK | OK |  
+| make rpm / deb from dist tarball    |  | OK | OK | OK |
+| service wokd start            |  | OK | OK | OK |  
 | **Peers** |
 | Discover Kimchi peers         |  |  |  |  |
 | **Network Tab** | 
