@@ -90,11 +90,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone VM       |  | OK | OK |  |
 | Pause/Resume VM   |  | OK | OK |  |
 | Old/Live Migrate VM |  | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  |  |
-| Screenshot          |  |  |  |  |
+| Screenshot          |  | OK |  |  |
 | VNC / Spice / Serial Console   |  | OK | OK |  |
 | Processors utilization stats   |  | OK | OK |  |
 | Memory utilization stats       |  | OK | OK |  |
 | Storage IO stats               |  | OK | OK |  |
 | Disk IO stats                  |  | OK | OK |  |
-| Edit running VM  |  |  | OK |  |
-| Edit powered off VM  |  |  | OK |  |
+| Edit running VM  |  | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | OK |  |
+| Edit powered off VM  |  | OK | OK |  |
