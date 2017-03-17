@@ -89,7 +89,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Restart VM     |  | OK | OK |  |
 | Clone VM       |  | OK | OK |  |
 | Pause/Resume VM   |  | OK | OK |  |
-| Old/Live Migrate VM |  |  |  |  |
+| Old/Live Migrate VM |  | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  |  |
 | Screenshot          |  |  |  |  |
 | VNC / Spice / Serial Console   |  | OK | OK |  |
 | Processors utilization stats   |  | OK | OK |  |
