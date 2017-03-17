@@ -61,7 +61,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | View help page  |  | OK | OK |  |
 | View templates in List view  |  |  | OK |  |
 | View templates in Gallery view   |  | OK |  |  |
-| Filter templates in both view mode  | OK |  |  |  |
+| Filter templates in both view mode  |  | OK |  |  |
 | Sort templates in both view mode  |  | OK |  |  |
 | Create Template from local ISO    |  | OK | OK |  |
 | Create Template from local img    |  |  | OK |  |
@@ -70,7 +70,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Shallow scan choose file          |  | OK | OK |  |
 | Shallow scan choose link          |  | OK | OK |  |
 | Deep scan                         |  | OK |  |  |
-| Filter ISO/IMG when creating Template | OK |  |  |  |
+| Filter ISO/IMG when creating Template |  | OK |  |  |
 | Update template |  | OK | OK |  |
 | Clone template  |  | OK | OK |  |
 | Delete template |  | OK | OK |  |
