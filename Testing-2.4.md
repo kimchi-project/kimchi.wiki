@@ -32,54 +32,54 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete network  |  | OK | OK | OK |
 | Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
-| View help page |  |  | OK | OK | 
-| Create DIR pool |  |  |  | OK |
-| Create NFS pool |  |  |  | OK |
-| Create logical pool |  |  |  | OK |
-| Create iSCSI pool   |  |  |  | OK |
-| Create SCSI FC pool |  |  |  | OK |
-| Extend a logical pool |  |  |  | OK |
-| Deactivate/Activate pool |  |  |  | OK |
-| Filter storage pool view |  |  |  | OK |
-| List storage volumes - List view |  |  |  | OK |
-| List storage volumes - Gallery view |  |  |  | OK |
-| Filter storage volumes in both view mode  |  |  |  | OK |
-| Delete pool |  |  |  | OK |
-| Add new volume  to DIR pool   |  |  |  | OK |  
-| Add new volume  to DIR pool   |  |  |  | OK |  
-| Add new volume  |  |  |  | OK |
-| Add new volume  |  |  |  | OK |
-| Add new volume  to logical  pool   |  |  |  | OK |
-| Add new volume  |  |  |  | OK |
-| Increase storage volume size |  |  |  | OK |
-| Reduce storage volume size   |  |  |  | OK |
-| Clone storage volume  |  |  |  | OK |
-| Wipe storage volume   |  |  |  | OK |
-| Delete storage volume |  |  |  | OK |        
-| Perform action in multiple storage volumes        |  |  |  | OK |
+| View help page | OK |  | OK | OK | 
+| Create DIR pool | OK |  |  | OK |
+| Create NFS pool | OK |  |  | OK |
+| Create logical pool | OK |  |  | OK |
+| Create iSCSI pool   | OK |  |  | OK |
+| Create SCSI FC pool | OK |  |  | OK |
+| Extend a logical pool | OK |  |  | OK |
+| Deactivate/Activate pool | OK |  |  | OK |
+| Filter storage pool view | OK |  |  | OK |
+| List storage volumes - List view | OK |  |  | OK |
+| List storage volumes - Gallery view | OK |  |  | OK |
+| Filter storage volumes in both view mode  | OK |  |  | OK |
+| Delete pool | OK |  |  | OK |
+| Add new volume  to DIR pool   | OK |  |  | OK |  
+| Add new volume  to DIR pool   | OK |  |  | OK |  
+| Add new volume  | OK |  |  | OK |
+| Add new volume  | OK |  |  | OK |
+| Add new volume  to logical  pool   | OK |  |  | OK |
+| Add new volume  | OK |  |  | OK |
+| Increase storage volume size | OK |  |  | OK |
+| Reduce storage volume size   | OK |  |  | OK |
+| Clone storage volume  | OK |  |  | OK |
+| Wipe storage volume   | OK |  |  | OK |
+| Delete storage volume | OK |  |  | OK |        
+| Perform action in multiple storage volumes        | OK |  |  | OK |
 | **Templates Tab** | 
-| View help page  |  | OK | OK | OK |
-| View templates in List view  |  | OK | OK | OK |
-| View templates in Gallery view   |  | OK |  | OK |
-| Filter templates in both view mode  |  | OK |  | OK |
-| Sort templates in both view mode  |  | OK |  | OK |
-| Create Template from local ISO    |  | OK | OK | OK |
-| Create Template from local img    |  | OK | OK | OK |
-| Create Template from remote URL   |  | OK | OK | OK |
-| Create netboot Template           |  | OK | OK | OK |
-| Shallow scan choose file          |  | OK | OK | OK |
-| Shallow scan choose link          |  | OK | OK | OK |
-| Deep scan                         |  | OK |  | OK |
-| Filter ISO/IMG when creating Template |  | OK |  | OK |
-| Update template |  | OK | OK | OK |
-| Clone template  |  | OK | OK | OK |
-| Delete template |  | OK | OK | OK |
+| View help page  | OK | OK | OK | OK |
+| View templates in List view  | OK | OK | OK | OK |
+| View templates in Gallery view   | OK | OK |  | OK |
+| Filter templates in both view mode  | OK | OK |  | OK |
+| Sort templates in both view mode  | OK | OK |  | OK |
+| Create Template from local ISO    | OK | OK | OK | OK |
+| Create Template from local img    | OK | OK | OK | OK |
+| Create Template from remote URL   | OK | OK | OK | OK |
+| Create netboot Template           | OK | OK | OK | OK |
+| Shallow scan choose file          | OK | OK | OK | OK |
+| Shallow scan choose link          | OK | OK | OK | OK |
+| Deep scan                         | OK | OK |  | OK |
+| Filter ISO/IMG when creating Template | OK | OK |  | OK |
+| Update template | OK | OK | OK | OK |
+| Clone template  | OK | OK | OK | OK |
+| Delete template | OK | OK | OK | OK |
 | **Guests Tab** | 
-| View help page  |  | OK | OK | OK |
-| View guests in List view   |  | OK | OK | OK |
-| View guests in Gallery view   |  | OK | OK | OK |
-| Filter guests in both view mode   |  | OK | OK | OK |
-| Create VM based on local ISO      |  | OK | OK  | OK |
+| View help page  | OK | OK | OK | OK |
+| View guests in List view   | OK | OK | OK | OK |
+| View guests in Gallery view   | OK | OK | OK | OK |
+| Filter guests in both view mode   | OK | OK | OK | OK |
+| Create VM based on local ISO      | OK | OK | OK  | OK |
 | Create VM based on local IMG      |  | OK |  | OK |
 | Create VM based on remote ISO     |  | OK | OK | OK |
 | Create VM based on netboot Template    |  | OK |  | OK |
