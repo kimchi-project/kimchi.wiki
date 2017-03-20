@@ -27,33 +27,33 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new VEPA network         | OK | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
 | Create new bridged network      | OK | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
 | Create new VLAN bridged network | OK | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
-| Deactivate/Activate network    | OK |  | OK | OK |
+| Deactivate/Activate network    | OK | OK | OK | OK |
 | Edit network  | OK | [#1033](https://github.com/kimchi-project/kimchi/issues/1033) [#1087](https://github.com/kimchi-project/kimchi/issues/1087) | OK  | OK |
 | Delete network  |  | OK | OK | OK |
 | Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
-| View help page | OK |  | OK | OK | 
-| Create DIR pool | OK |  |  | OK |
-| Create NFS pool | OK |  |  | OK |
-| Create logical pool | OK |  |  | OK |
-| Create iSCSI pool   | OK |  |  | OK |
-| Create SCSI FC pool | OK |  |  | OK |
+| View help page | OK | OK | OK | OK | 
+| Create DIR pool | OK | OK |  | OK |
+| Create NFS pool | OK | OK |  | OK |
+| Create logical pool | OK | OK |  | OK |
+| Create iSCSI pool   | OK | N/A |  | OK |
+| Create SCSI FC pool | OK | N/A |  | OK |
 | Extend a logical pool | OK |  |  | OK |
-| Deactivate/Activate pool | OK |  |  | OK |
-| Filter storage pool view | OK |  |  | OK |
-| List storage volumes - List view | OK |  |  | OK |
-| List storage volumes - Gallery view | OK |  |  | OK |
-| Filter storage volumes in both view mode  | OK |  |  | OK |
-| Delete pool | OK |  |  | OK |
+| Deactivate/Activate pool | OK | OK |  | OK |
+| Filter storage pool view | OK | OK |  | OK |
+| List storage volumes - List view | OK | OK |  | OK |
+| List storage volumes - Gallery view | OK | OK |  | OK |
+| Filter storage volumes in both view mode  | OK | OK |  | OK |
+| Delete pool | OK | OK |  | OK |
 | Add new volume  to DIR pool   | OK |  |  | OK |  
 | Add new volume  to DIR pool   | OK |  |  | OK |  
 | Add new volume  | OK |  |  | OK |
 | Add new volume  | OK |  |  | OK |
-| Add new volume  to logical  pool   | OK |  |  | OK |
+| Add new volume  to logical  pool   | OK | OK |  | OK |
 | Add new volume  | OK |  |  | OK |
 | Increase storage volume size | OK |  |  | OK |
 | Reduce storage volume size   | OK |  |  | OK |
-| Clone storage volume  | OK |  |  | OK |
+| Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) |  | OK |
 | Wipe storage volume   | OK |  |  | OK |
 | Delete storage volume | OK |  |  | OK |        
 | Perform action in multiple storage volumes        | OK |  |  | OK |
