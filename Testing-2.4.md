@@ -76,25 +76,25 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete template |  | OK | OK | OK |
 | **Guests Tab** | 
 | View help page  |  | OK | OK | OK |
-| View guests in List view   |  | OK | OK |  |
-| View guests in Gallery view   |  | OK | OK |  |
-| Filter guests in both view mode   |  | OK | OK |  |
-| Create VM based on local ISO      |  | OK | OK  |  |
-| Create VM based on local IMG      |  | OK |  |  |
-| Create VM based on remote ISO     |  | OK | OK |  |
-| Create VM based on netboot Template    |  | OK |  |  |
-| Start VM |  | OK | OK |  |
-| Shutdown VM    |  | OK | OK |  |
-| Delete VM      |  | OK | OK |  |
-| Restart VM     |  | OK | OK |  |
-| Clone VM       |  | OK | OK |  |
+| View guests in List view   |  | OK | OK | OK |
+| View guests in Gallery view   |  | OK | OK | OK |
+| Filter guests in both view mode   |  | OK | OK | OK |
+| Create VM based on local ISO      |  | OK | OK  | OK |
+| Create VM based on local IMG      |  | OK |  | OK |
+| Create VM based on remote ISO     |  | OK | OK | OK |
+| Create VM based on netboot Template    |  | OK |  | OK |
+| Start VM |  | OK | OK | OK |
+| Shutdown VM    |  | OK | OK | OK |
+| Delete VM      |  | OK | OK | OK |
+| Restart VM     |  | OK | OK | OK |
+| Clone VM       |  | OK | OK | OK |
 | Pause/Resume VM   |  | OK | OK |  |
-| Old/Live Migrate VM |  | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  |  |
-| Screenshot          |  | OK |  |  |
-| VNC / Spice / Serial Console   |  | OK | OK |  |
-| Processors utilization stats   |  | OK | OK |  |
-| Memory utilization stats       |  | OK | OK |  |
-| Storage IO stats               |  | OK | OK |  |
-| Disk IO stats                  |  | OK | OK |  |
-| Edit running VM  |  | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | OK |  |
-| Edit powered off VM  |  | OK | OK |  |
+| Old/Live Migrate VM |  | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  | OK |
+| Screenshot          |  | OK |  | OK |
+| VNC / Spice / Serial Console   |  | OK | OK | OK |
+| Processors utilization stats   |  | OK | OK | OK |
+| Memory utilization stats       |  | OK | OK | OK |
+| Storage IO stats               |  | OK | OK | OK |
+| Disk IO stats                  |  | OK | OK | OK |
+| Edit running VM  |  | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | OK | OK |
+| Edit powered off VM  |  | OK | OK | OK |
