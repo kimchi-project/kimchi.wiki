@@ -27,10 +27,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create new VEPA network         |  | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
 | Create new bridged network      |  | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
 | Create new VLAN bridged network |  | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
-| Deactivate/Activate network    |  |  | OK |  |
-| Edit network  |  | [#1033](https://github.com/kimchi-project/kimchi/issues/1033) [#1087](https://github.com/kimchi-project/kimchi/issues/1087) | OK  |  |
-| Delete network  |  | OK | OK |  |
-| Filter network view          |  | OK | OK |  |
+| Deactivate/Activate network    |  |  | OK | OK |
+| Edit network  |  | [#1033](https://github.com/kimchi-project/kimchi/issues/1033) [#1087](https://github.com/kimchi-project/kimchi/issues/1087) | OK  | OK |
+| Delete network  |  | OK | OK | OK |
+| Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
 | View help page |  |  | OK |  | 
 | Create DIR pool |  |  |  |  |
