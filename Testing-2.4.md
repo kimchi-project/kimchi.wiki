@@ -88,7 +88,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete VM      |  | OK | OK | OK |
 | Restart VM     |  | OK | OK | OK |
 | Clone VM       |  | OK | OK | OK |
-| Pause/Resume VM   |  | OK | OK |  |
+| Pause/Resume VM   |  | OK | OK | OK |
 | Old/Live Migrate VM |  | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  | OK |
 | Screenshot          |  | OK |  | OK |
 | VNC / Spice / Serial Console   |  | OK | OK | OK |
