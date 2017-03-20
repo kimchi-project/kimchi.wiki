@@ -17,7 +17,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / deb from dist tarball    | OK | OK | OK | OK |
 | service wokd start            | OK | OK | OK | OK |  
 | **Peers** |
-| Discover Kimchi peers         |  |  |  |  |
+| Discover Kimchi peers         |  | [#1123](https://github.com/kimchi-project/kimchi/issues/1123) |  |  |
 | **Network Tab** | 
 | View help page                  | OK | OK | OK | OK |
 | Create new isolated network     | OK | OK | OK | OK |
