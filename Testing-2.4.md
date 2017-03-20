@@ -38,7 +38,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create logical pool | OK | OK |  | OK |
 | Create iSCSI pool   | OK | N/A |  | OK |
 | Create SCSI FC pool | OK | N/A |  | OK |
-| Extend a logical pool | OK |  |  | OK |
+| Extend a logical pool | OK | OK |  | OK |
 | Deactivate/Activate pool | OK | OK |  | OK |
 | Filter storage pool view | OK | OK |  | OK |
 | List storage volumes - List view | OK | OK |  | OK |
@@ -51,12 +51,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | Add new volume (download) | OK |  |  | OK |
 | Add new volume to logical pool (upload) | OK | OK |  | OK |
 | Add new volume to logical pool (download) | OK |  |  | OK |
-| Increase storage volume size | OK |  |  | OK |
+| Increase storage volume size | OK | OK |  | OK |
 | Reduce storage volume size   | OK |  |  | OK |
 | Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) |  | OK |
-| Wipe storage volume   | OK |  |  | OK |
+| Wipe storage volume   | OK | [#1122](https://github.com/kimchi-project/kimchi/issues/1122) |  | OK |
 | Delete storage volume | OK |  |  | OK |        
-| Perform action in multiple storage volumes        | OK |  |  | OK |
+| Perform action in multiple storage volumes        | OK | OK |  | OK |
 | **Templates Tab** | 
 | View help page  | OK | OK | OK | OK |
 | View templates in List view  | OK | OK | OK | OK |
