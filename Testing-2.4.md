@@ -44,19 +44,19 @@ Please, make sure to test on different browsers and also on mobile ones
 | List storage volumes - List view |  |  |  | OK |
 | List storage volumes - Gallery view |  |  |  | OK |
 | Filter storage volumes in both view mode  |  |  |  | OK |
-| Delete pool |  |  |  |  |
-| Add new volume  to DIR pool   |  |  |  |  |  
-| Add new volume  to DIR pool   |  |  |  |  |  
-| Add new volume  |  |  |  |  |
-| Add new volume  |  |  |  |  |
-| Add new volume  to logical  pool   |  |  |  |  |
-| Add new volume  |  |  |  |  |
-| Increase storage volume size |  |  |  |  |
-| Reduce storage volume size   |  |  |  |  |
-| Clone storage volume  |  |  |  |  |
-| Wipe storage volume   |  |  |  |  |
-| Delete storage volume |  |  |  |  |        
-| Perform action in multiple storage volumes        |  |  |  |  |
+| Delete pool |  |  |  | OK |
+| Add new volume  to DIR pool   |  |  |  | OK |  
+| Add new volume  to DIR pool   |  |  |  | OK |  
+| Add new volume  |  |  |  | OK |
+| Add new volume  |  |  |  | OK |
+| Add new volume  to logical  pool   |  |  |  | OK |
+| Add new volume  |  |  |  | OK |
+| Increase storage volume size |  |  |  | OK |
+| Reduce storage volume size   |  |  |  | OK |
+| Clone storage volume  |  |  |  | OK |
+| Wipe storage volume   |  |  |  | OK |
+| Delete storage volume |  |  |  | OK |        
+| Perform action in multiple storage volumes        |  |  |  | OK |
 | **Templates Tab** | 
 | View help page  |  | OK | OK | OK |
 | View templates in List view  |  | OK | OK | OK |
