@@ -80,10 +80,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | View guests in Gallery view   | OK | OK | OK | OK |
 | Filter guests in both view mode   | OK | OK | OK | OK |
 | Create VM based on local ISO      | OK | OK | OK  | OK |
-| Create VM based on local IMG      |  | OK |  | OK |
-| Create VM based on remote ISO     |  | OK | OK | OK |
-| Create VM based on netboot Template    |  | OK |  | OK |
-| Start VM |  | OK | OK | OK |
+| Create VM based on local IMG      | OK | OK |  | OK |
+| Create VM based on remote ISO     | OK | OK | OK | OK |
+| Create VM based on netboot Template    | OK | OK |  | OK |
+| Start VM | OK | OK | OK | OK |
 | Shutdown VM    | OK | OK | OK | OK |
 | Delete VM      | OK | OK | OK | OK |
 | Restart VM     | OK | OK | OK | OK |
