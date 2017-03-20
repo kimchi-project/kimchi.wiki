@@ -52,10 +52,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Add new volume to logical pool (upload) | OK | OK |  | OK |
 | Add new volume to logical pool (download) | OK |  |  | OK |
 | Increase storage volume size | OK | OK |  | OK |
-| Reduce storage volume size   | OK |  |  | OK |
+| Reduce storage volume size   | OK | OK |  | OK |
 | Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) |  | OK |
-| Wipe storage volume   | OK | [#1122](https://github.com/kimchi-project/kimchi/issues/1122) |  | OK |
-| Delete storage volume | OK |  |  | OK |        
+| Wipe storage volume   | OK | OK |  | OK |
+| Delete storage volume | OK | [#1122](https://github.com/kimchi-project/kimchi/issues/1122) |  | OK |        
 | Perform action in multiple storage volumes        | OK | OK |  | OK |
 | **Templates Tab** | 
 | View help page  | OK | OK | OK | OK |
