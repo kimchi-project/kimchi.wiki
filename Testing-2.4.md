@@ -33,17 +33,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
 | View help page |  |  | OK | OK | 
-| Create DIR pool |  |  |  |  |
-| Create NFS pool |  |  |  |  |
-| Create logical pool |  |  |  |  |
-| Create iSCSI pool   |  |  |  |  |
-| Create SCSI FC pool |  |  |  |  |
-| Extend a logical pool |  |  |  |  |
-| Deactivate/Activate pool |  |  |  |  |
-| Filter storage pool view |  |  |  |  |
-| List storage volumes - List view |  |  |  |  |
-| List storage volumes - Gallery view |  |  |  |  |
-| Filter storage volumes in both view mode  |  |  |  |  |
+| Create DIR pool |  |  |  | OK |
+| Create NFS pool |  |  |  | OK |
+| Create logical pool |  |  |  | OK |
+| Create iSCSI pool   |  |  |  | OK |
+| Create SCSI FC pool |  |  |  | OK |
+| Extend a logical pool |  |  |  | OK |
+| Deactivate/Activate pool |  |  |  | OK |
+| Filter storage pool view |  |  |  | OK |
+| List storage volumes - List view |  |  |  | OK |
+| List storage volumes - Gallery view |  |  |  | OK |
+| Filter storage volumes in both view mode  |  |  |  | OK |
 | Delete pool |  |  |  |  |
 | Add new volume  to DIR pool   |  |  |  |  |  
 | Add new volume  to DIR pool   |  |  |  |  |  
