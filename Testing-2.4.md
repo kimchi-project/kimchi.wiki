@@ -5,30 +5,30 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16 10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:------------------:|:--------:|
 |         **Build/Install**         |
-| autogen                       |  | OK | OK | OK |
-| make                          |  | OK | OK | OK |
-| make check                    |  | [#1031](https://github.com/kimchi-project/kimchi/issues/1031) |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | 
-| make rpm / make deb           |  | OK | OK | OK |
-| rpm / deb install             |  | OK  | OK | OK |
-| rpm / deb uninstall           |  | OK  | OK | OK |
-| autogen from dist tarball     |  | OK | OK | OK |
-| make from dist tarball        |  | OK | OK | OK |
-| make check from dist tarball  |  | [#1117](https://github.com/kimchi-project/kimchi/issues/1117) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) |[#1116](https://github.com/kimchi-project/kimchi/issues/1116)|  
-| make rpm / deb from dist tarball    |  | OK | OK | OK |
-| service wokd start            |  | OK | OK | OK |  
+| autogen                       | OK | OK | OK | OK |
+| make                          | OK | OK | OK | OK |
+| make check                    | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1031](https://github.com/kimchi-project/kimchi/issues/1031) |  [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | 
+| make rpm / make deb           | OK | OK | OK | OK |
+| rpm / deb install             | OK | OK  | OK | OK |
+| rpm / deb uninstall           | OK | OK  | OK | OK |
+| autogen from dist tarball     | OK | OK | OK | OK |
+| make from dist tarball        | OK | OK | OK | OK |
+| make check from dist tarball  | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) | [#1117](https://github.com/kimchi-project/kimchi/issues/1117) | [#1116](https://github.com/kimchi-project/kimchi/issues/1116) |[#1116](https://github.com/kimchi-project/kimchi/issues/1116)|  
+| make rpm / deb from dist tarball    | OK | OK | OK | OK |
+| service wokd start            | OK | OK | OK | OK |  
 | **Peers** |
 | Discover Kimchi peers         |  |  |  |  |
 | **Network Tab** | 
-| View help page                  |  | OK | OK | OK |
-| Create new isolated network     |  | OK | OK | OK |
-| Create new NAT network          |  | OK | OK  | OK |
-| Create new macvtap network      |  | OK |  | OK |
-| Create new passthrough network  |  | OK |  | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
-| Create new VEPA network         |  | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
-| Create new bridged network      |  | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
-| Create new VLAN bridged network |  | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
-| Deactivate/Activate network    |  |  | OK | OK |
-| Edit network  |  | [#1033](https://github.com/kimchi-project/kimchi/issues/1033) [#1087](https://github.com/kimchi-project/kimchi/issues/1087) | OK  | OK |
+| View help page                  | OK | OK | OK | OK |
+| Create new isolated network     | OK | OK | OK | OK |
+| Create new NAT network          | OK | OK | OK  | OK |
+| Create new macvtap network      | OK | OK |  | OK |
+| Create new passthrough network  | OK | OK |  | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
+| Create new VEPA network         | OK | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
+| Create new bridged network      | OK | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
+| Create new VLAN bridged network | OK | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
+| Deactivate/Activate network    | OK |  | OK | OK |
+| Edit network  | OK | [#1033](https://github.com/kimchi-project/kimchi/issues/1033) [#1087](https://github.com/kimchi-project/kimchi/issues/1087) | OK  | OK |
 | Delete network  |  | OK | OK | OK |
 | Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
