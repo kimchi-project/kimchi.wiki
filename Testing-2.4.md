@@ -32,7 +32,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete network  |  | OK | OK | OK |
 | Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
-| View help page |  |  | OK |  | 
+| View help page |  |  | OK | OK | 
 | Create DIR pool |  |  |  |  |
 | Create NFS pool |  |  |  |  |
 | Create logical pool |  |  |  |  |
@@ -58,7 +58,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete storage volume |  |  |  |  |        
 | Perform action in multiple storage volumes        |  |  |  |  |
 | **Templates Tab** | 
-| View help page  |  | OK | OK |  |
+| View help page  |  | OK | OK | OK |
 | View templates in List view  |  | OK | OK |  |
 | View templates in Gallery view   |  | OK |  |  |
 | Filter templates in both view mode  |  | OK |  |  |
@@ -75,7 +75,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Clone template  |  | OK | OK |  |
 | Delete template |  | OK | OK |  |
 | **Guests Tab** | 
-| View help page  |  | OK | OK |  |
+| View help page  |  | OK | OK | OK |
 | View guests in List view   |  | OK | OK |  |
 | View guests in Gallery view   |  | OK | OK |  |
 | Filter guests in both view mode   |  | OK | OK |  |
