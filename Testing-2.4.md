@@ -46,11 +46,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Filter storage volumes in both view mode  | OK | OK |  | OK |
 | Delete pool | OK | OK |  | OK |
 | Add new volume  to DIR pool (upload)  | OK | OK |  | OK |  
-| Add new volume  to DIR pool (download)  | OK |  |  | OK |  
+| Add new volume  to DIR pool (download)  | OK | OK |  | OK |  
 | Add new volume (upload)  | OK | OK |  | OK |
-| Add new volume (download) | OK |  |  | OK |
+| Add new volume (download) | OK | OK |  | OK |
 | Add new volume to logical pool (upload) | OK | OK |  | OK |
-| Add new volume to logical pool (download) | OK |  |  | OK |
+| Add new volume to logical pool (download) | OK | OK |  | OK |
 | Increase storage volume size | OK | OK |  | OK |
 | Reduce storage volume size   | OK | OK |  | OK |
 | Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) |  | OK |
