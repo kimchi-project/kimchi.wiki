@@ -84,17 +84,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create VM based on remote ISO     |  | OK | OK | OK |
 | Create VM based on netboot Template    |  | OK |  | OK |
 | Start VM |  | OK | OK | OK |
-| Shutdown VM    |  | OK | OK | OK |
-| Delete VM      |  | OK | OK | OK |
-| Restart VM     |  | OK | OK | OK |
-| Clone VM       |  | OK | OK | OK |
-| Pause/Resume VM   |  | OK | OK | OK |
-| Old/Live Migrate VM |  | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  | OK |
-| Screenshot          |  | OK |  | OK |
-| VNC / Spice / Serial Console   |  | OK | OK | OK |
-| Processors utilization stats   |  | OK | OK | OK |
-| Memory utilization stats       |  | OK | OK | OK |
-| Storage IO stats               |  | OK | OK | OK |
-| Disk IO stats                  |  | OK | OK | OK |
-| Edit running VM  |  | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | OK | OK |
-| Edit powered off VM  |  | OK | OK | OK |
+| Shutdown VM    | OK | OK | OK | OK |
+| Delete VM      | OK | OK | OK | OK |
+| Restart VM     | OK | OK | OK | OK |
+| Clone VM       | OK | OK | OK | OK |
+| Pause/Resume VM   | OK | OK | OK | OK |
+| Old/Live Migrate VM | OK | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  | OK |
+| Screenshot          | OK | OK |  | OK |
+| VNC / Spice / Serial Console   | OK | OK | OK | OK |
+| Processors utilization stats   | OK | OK | OK | OK |
+| Memory utilization stats       | OK | OK | OK | OK |
+| Storage IO stats               | OK | OK | OK | OK |
+| Disk IO stats                  | OK | OK | OK | OK |
+| Edit running VM  | OK | [#1024](https://github.com/kimchi-project/kimchi/issues/1024) [#1028](https://github.com/kimchi-project/kimchi/issues/1028) [#1044](https://github.com/kimchi-project/kimchi/issues/1044) | OK | OK |
+| Edit powered off VM  | OK | OK | OK | OK |
