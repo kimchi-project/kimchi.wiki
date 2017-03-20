@@ -63,17 +63,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | View templates in Gallery view   |  | OK |  | OK |
 | Filter templates in both view mode  |  | OK |  | OK |
 | Sort templates in both view mode  |  | OK |  | OK |
-| Create Template from local ISO    |  | OK | OK |  |
-| Create Template from local img    |  | OK | OK |  |
-| Create Template from remote URL   |  | OK | OK |  |
-| Create netboot Template           |  | OK | OK |  |
-| Shallow scan choose file          |  | OK | OK |  |
-| Shallow scan choose link          |  | OK | OK |  |
-| Deep scan                         |  | OK |  |  |
-| Filter ISO/IMG when creating Template |  | OK |  |  |
-| Update template |  | OK | OK |  |
-| Clone template  |  | OK | OK |  |
-| Delete template |  | OK | OK |  |
+| Create Template from local ISO    |  | OK | OK | OK |
+| Create Template from local img    |  | OK | OK | OK |
+| Create Template from remote URL   |  | OK | OK | OK |
+| Create netboot Template           |  | OK | OK | OK |
+| Shallow scan choose file          |  | OK | OK | OK |
+| Shallow scan choose link          |  | OK | OK | OK |
+| Deep scan                         |  | OK |  | OK |
+| Filter ISO/IMG when creating Template |  | OK |  | OK |
+| Update template |  | OK | OK | OK |
+| Clone template  |  | OK | OK | OK |
+| Delete template |  | OK | OK | OK |
 | **Guests Tab** | 
 | View help page  |  | OK | OK | OK |
 | View guests in List view   |  | OK | OK |  |
