@@ -38,7 +38,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Create logical pool | OK | OK | OK  | OK |
 | Create iSCSI pool   | OK | N/A | OK | OK |
 | Create SCSI FC pool | OK | N/A | OK | OK |
-| Extend a logical pool | OK | OK |  | OK |
+| Extend a logical pool | OK | OK | OK | OK |
 | Deactivate/Activate pool | OK | OK | OK | OK |
 | Filter storage pool view | OK | OK | OK | OK |
 | List storage volumes - List view | OK | OK | OK  | OK |
