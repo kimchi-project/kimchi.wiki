@@ -17,13 +17,13 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / deb from dist tarball    | OK | OK | OK | OK |
 | service wokd start            | OK | OK | OK | OK |  
 | **Peers** |
-| Discover Kimchi peers         |  | [#1123](https://github.com/kimchi-project/kimchi/issues/1123) |  |  |
+| Discover Kimchi peers         |  | [#1123](https://github.com/kimchi-project/kimchi/issues/1123) | [#1123](https://github.com/kimchi-project/kimchi/issues/1123) |  |
 | **Network Tab** | 
 | View help page                  | OK | OK | OK | OK |
 | Create new isolated network     | OK | OK | OK | OK |
 | Create new NAT network          | OK | OK | OK  | OK |
-| Create new macvtap network      | OK | OK |  | OK |
-| Create new passthrough network  | OK | OK |  | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
+| Create new macvtap network      | OK | OK | OK  | OK |
+| Create new passthrough network  | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
 | Create new VEPA network         | OK | OK | OK | [#1118](https://github.com/kimchi-project/kimchi/issues/1118) |
 | Create new bridged network      | OK | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
 | Create new VLAN bridged network | OK | OK | OK | [#1119](https://github.com/kimchi-project/kimchi/issues/1119) |
@@ -33,27 +33,27 @@ Please, make sure to test on different browsers and also on mobile ones
 | Filter network view          |  | OK | OK | OK |
 | **Storage Tab** |
 | View help page | OK | OK | OK | OK | 
-| Create DIR pool | OK | OK |  | OK |
-| Create NFS pool | OK | OK |  | OK |
-| Create logical pool | OK | OK |  | OK |
-| Create iSCSI pool   | OK | N/A |  | OK |
-| Create SCSI FC pool | OK | N/A |  | OK |
+| Create DIR pool | OK | OK | OK | OK |
+| Create NFS pool | OK | OK | OK | OK |
+| Create logical pool | OK | OK | OK  | OK |
+| Create iSCSI pool   | OK | N/A | OK | OK |
+| Create SCSI FC pool | OK | N/A | OK | OK |
 | Extend a logical pool | OK | OK |  | OK |
-| Deactivate/Activate pool | OK | OK |  | OK |
-| Filter storage pool view | OK | OK |  | OK |
-| List storage volumes - List view | OK | OK |  | OK |
-| List storage volumes - Gallery view | OK | OK |  | OK |
-| Filter storage volumes in both view mode  | OK | OK |  | OK |
-| Delete pool | OK | OK |  | OK |
-| Add new volume  to DIR pool (upload)  | OK | OK |  | OK |  
-| Add new volume  to DIR pool (download)  | OK | OK |  | OK |  
-| Add new volume (upload)  | OK | OK |  | OK |
-| Add new volume (download) | OK | OK |  | OK |
-| Add new volume to logical pool (upload) | OK | OK |  | OK |
-| Add new volume to logical pool (download) | OK | OK |  | OK |
-| Increase storage volume size | OK | OK |  | OK |
-| Reduce storage volume size   | OK | OK |  | OK |
-| Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) |  | OK |
+| Deactivate/Activate pool | OK | OK | OK | OK |
+| Filter storage pool view | OK | OK | OK | OK |
+| List storage volumes - List view | OK | OK | OK  | OK |
+| List storage volumes - Gallery view | OK | OK | OK | OK |
+| Filter storage volumes in both view mode  | OK | OK | OK | OK |
+| Delete pool | OK | OK | OK  | OK |
+| Add new volume  to DIR pool (upload)  | OK | OK | OK | OK |  
+| Add new volume  to DIR pool (download)  | OK | OK | OK | OK |  
+| Add new volume (upload)  | OK | OK | OK | OK |
+| Add new volume (download) | OK | OK | OK | OK |
+| Add new volume to logical pool (upload) | OK | OK | OK | OK |
+| Add new volume to logical pool (download) | OK | OK | OK | OK |
+| Increase storage volume size | OK | OK | OK | OK |
+| Reduce storage volume size   | OK | OK | OK | OK |
+| Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) | OK |
 | Wipe storage volume   | OK | OK |  | OK |
 | Delete storage volume | OK | [#1122](https://github.com/kimchi-project/kimchi/issues/1122) |  | OK |        
 | Perform action in multiple storage volumes        | OK | OK |  | OK |
