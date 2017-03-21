@@ -54,23 +54,23 @@ Please, make sure to test on different browsers and also on mobile ones
 | Increase storage volume size | OK | OK | OK | OK |
 | Reduce storage volume size   | OK | OK | OK | OK |
 | Clone storage volume  | OK | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) | [#1121](https://github.com/kimchi-project/kimchi/issues/1121) | OK |
-| Wipe storage volume   | OK | OK |  | OK |
-| Delete storage volume | OK | [#1122](https://github.com/kimchi-project/kimchi/issues/1122) |  | OK |        
-| Perform action in multiple storage volumes        | OK | OK |  | OK |
+| Wipe storage volume   | OK | OK | OK | OK |
+| Delete storage volume | OK | [#1122](https://github.com/kimchi-project/kimchi/issues/1122) | OK | OK |        
+| Perform action in multiple storage volumes        | OK | OK | OK  | OK |
 | **Templates Tab** | 
 | View help page  | OK | OK | OK | OK |
 | View templates in List view  | OK | OK | OK | OK |
-| View templates in Gallery view   | OK | OK |  | OK |
-| Filter templates in both view mode  | OK | OK |  | OK |
-| Sort templates in both view mode  | OK | OK |  | OK |
+| View templates in Gallery view   | OK | OK | OK | OK |
+| Filter templates in both view mode  | OK | OK | OK  | OK |
+| Sort templates in both view mode  | OK | OK | OK | OK |
 | Create Template from local ISO    | OK | OK | OK | OK |
 | Create Template from local img    | OK | OK | OK | OK |
 | Create Template from remote URL   | OK | OK | OK | OK |
 | Create netboot Template           | OK | OK | OK | OK |
 | Shallow scan choose file          | OK | OK | OK | OK |
 | Shallow scan choose link          | OK | OK | OK | OK |
-| Deep scan                         | OK | OK |  | OK |
-| Filter ISO/IMG when creating Template | OK | OK |  | OK |
+| Deep scan                         | OK | OK | OK | OK |
+| Filter ISO/IMG when creating Template | OK | OK | OK | OK |
 | Update template | OK | OK | OK | OK |
 | Clone template  | OK | OK | OK | OK |
 | Delete template | OK | OK | OK | OK |
@@ -80,17 +80,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | View guests in Gallery view   | OK | OK | OK | OK |
 | Filter guests in both view mode   | OK | OK | OK | OK |
 | Create VM based on local ISO      | OK | OK | OK  | OK |
-| Create VM based on local IMG      | OK | OK |  | OK |
+| Create VM based on local IMG      | OK | OK | OK | OK |
 | Create VM based on remote ISO     | OK | OK | OK | OK |
-| Create VM based on netboot Template    | OK | OK |  | OK |
+| Create VM based on netboot Template    | OK | OK | OK | OK |
 | Start VM | OK | OK | OK | OK |
 | Shutdown VM    | OK | OK | OK | OK |
 | Delete VM      | OK | OK | OK | OK |
 | Restart VM     | OK | OK | OK | OK |
 | Clone VM       | OK | OK | OK | OK |
 | Pause/Resume VM   | OK | OK | OK | OK |
-| Old/Live Migrate VM | OK | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) |  | OK |
-| Screenshot          | OK | OK |  | OK |
+| Old/Live Migrate VM | OK | [#1120](https://github.com/kimchi-project/kimchi/issues/1120) | OK | OK |
+| Screenshot          | OK | OK | OK | OK |
 | VNC / Spice / Serial Console   | OK | OK | OK | OK |
 | Processors utilization stats   | OK | OK | OK | OK |
 | Memory utilization stats       | OK | OK | OK | OK |
