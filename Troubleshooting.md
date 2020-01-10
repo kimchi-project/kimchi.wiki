@@ -1,7 +1,7 @@
 * [Virtualization tab was not loaded](#virtualization-tab-was-not-loaded)
 * [Template configuration](#template-configuration)
-  * [Default Network](#default-network)
-  * [Default Storage pool](#default-storage-pool)
+  * [Default network](#default-network)
+  * [Default storage pool](#default-storage-pool)
 
 # Virtualization tab was not loaded
 
@@ -62,7 +62,7 @@ If you don't see any network created in your system, you can create one by using
 
 Otherwise, change `/etc/kimchi/template.conf` to point to a different network name rather than `default`
 
-## Default Storage pool
+## Default storage pool
 
 If you are not able to get Virtualization tab loaded and see the following message:
 
