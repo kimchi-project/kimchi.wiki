@@ -9,7 +9,7 @@ There are several ways to communicate with the Kimchi team:
      * kimchi-users: http://lists.ovirt.org/mailman/listinfo/kimchi-users
 
 ### Slack
-  * htttp://kimchi-project.slack.com
+  * http://kimchi-project.slack.com
   * To register:  https://bit.ly/2MZpqNw
 
 ### IRC
